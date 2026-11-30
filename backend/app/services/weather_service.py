@@ -5,12 +5,14 @@ Data semantics: past-hours values returned by the forecast endpoint are model an
 Open-Meteo data is CC BY 4.0; the free tier is for non-commercial use - attribute and respect rate limits."""
 from __future__ import annotations
 import logging, time
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 import httpx
 from ..core.config import get_settings
 
 log = logging.getLogger(__name__)
 _cache: dict[tuple, tuple[float, dict]] = {}
+_rate_limited_until = 0.0
 
 class WeatherUnavailable(RuntimeError):
     pass
@@ -20,6 +22,7 @@ def _check_coords(lat: float, lon: float):
         raise ValueError("Invalid coordinates")
 
 def _get(url: str, params: dict, ttl: int | None = None, retries: int = 2) -> dict:
+    global _rate_limited_until
     s = get_settings()
     ttl = s.weather_cache_seconds if ttl is None else ttl
     key = (url, tuple(sorted(params.items())))
@@ -30,9 +33,27 @@ def _get(url: str, params: dict, ttl: int | None = None, retries: int = 2) -> di
         params = {**params, "apikey": s.open_meteo_api_key}
     last = None
     for attempt in range(retries + 1):
+        if time.monotonic() < _rate_limited_until:
+            raise WeatherUnavailable("Open-Meteo cooldown active after HTTP 429")
         try:
             r = httpx.get(url, params=params, timeout=s.http_timeout_seconds)
             if r.status_code == 429:
+                delay = 1800.0
+                retry_after = r.headers.get("Retry-After")
+                if retry_after:
+                    try:
+                        delay = max(delay, float(retry_after))
+                    except ValueError:
+                        try:
+                            dt = parsedate_to_datetime(retry_after)
+                            delay = max(delay, dt.timestamp() - time.time())
+                        except (ValueError, TypeError, OverflowError):
+                            pass
+                _rate_limited_until = max(
+                    _rate_limited_until,
+                    time.monotonic() + delay
+                )
+                log.warning("Open-Meteo cooldown activated")
                 raise WeatherUnavailable("Open-Meteo rate limit reached (HTTP 429)")
             r.raise_for_status()
             data = r.json()

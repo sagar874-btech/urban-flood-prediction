@@ -1,3 +1,14 @@
+
+## 🌐 Live Demo
+
+[![Launch FloodWatch AI](https://img.shields.io/badge/Launch-FloodWatch_AI-00897B?style=for-the-badge&logo=render)](https://floodwatch-ai-862w.onrender.com)
+
+- **Live Website:** https://floodwatch-ai-862w.onrender.com
+- **Backend API:** https://urban-flood-prediction-1.onrender.com
+- **API Documentation:** https://urban-flood-prediction-1.onrender.com/docs
+
+> Academic research prototype. Experimental flood predictions are not validated operational warnings.
+
 > **Historical notes:** the current release is described in START_HERE.md and docs/EXAMINER_CORRECTIONS.md. Older statements about active models or data availability are superseded.
 
 > **Latest consolidated release:** Read [START_HERE.md](START_HERE.md) for Windows execution. The [historical report research experiment](docs/HISTORICAL_REPORT_RESEARCH.md) uses real-source weak date-level labels and is separate from the synthetic 3-hour model. The Research tab displays its held-out results.

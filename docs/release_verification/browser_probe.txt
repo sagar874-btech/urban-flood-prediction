@@ -1,0 +1,4 @@
+BLOCKED: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at data:text/html,<h1>QA browser probe</h1>
+Call log:
+  - navigating to "data:text/html,<h1>QA browser probe</h1>", waiting until "load"
+

@@ -1,0 +1,62 @@
+{
+  "source": "https://data.opencity.in/dataset/bengaluru-urban-annual-rainfall-taluks-and-hoblis",
+  "annual_files": [
+    {
+      "year": 2017,
+      "filename": "9e24e558-4196-4737-a363-1090ce01fab8.csv",
+      "sha256": "b1897a51dae444ed2a241ea9a2fcb513ed4b7aa7fcabebf8355d45eda2afc6de",
+      "rows": 5
+    },
+    {
+      "year": 2018,
+      "filename": "bdd00f0e-7849-44c8-9d8c-7898dabb3ab9.csv",
+      "sha256": "c70ffeb1c71c1ad6cccb30830e7d2e0bce3ff420e8d2907f63a0505f05567974",
+      "rows": 5
+    },
+    {
+      "year": 2019,
+      "filename": "895d6f1b-d1d9-4c69-9c6e-d57de3062d32.csv",
+      "sha256": "21bc5ed235a328364a747d4dcdd956a6101b4947472d7e8790d384273c38ac40",
+      "rows": 5
+    },
+    {
+      "year": 2020,
+      "filename": "f324ff93-bfa5-49bb-8266-65682aff73ff.csv",
+      "sha256": "1766fcd30e8c87d4f929f8b825422999eb5db3117f9b543f0d1fa63d703d5210",
+      "rows": 55
+    },
+    {
+      "year": 2021,
+      "filename": "6c40a9df-eded-4b16-aa53-4023a4d21d73.csv",
+      "sha256": "1227ef9e80eef626630d18e4d5cf9469240f8ff955ae5643739b938424f33b97",
+      "rows": 55
+    },
+    {
+      "year": 2022,
+      "filename": "15eac2cb-1741-4580-a29e-2b1959c7abfb.csv",
+      "sha256": "2f871bd2c5e31738332f04f0d93d2c6706c1575364495e2f63b37b2fc702fe0d",
+      "rows": 47
+    },
+    {
+      "year": 2023,
+      "filename": "bc33b4f3-325c-4687-b345-e80229191d15.csv",
+      "sha256": "5e6f8a4e7f0fe0a61bde97984e814c1fefd31ece3100852f9814281f5d1c56c7",
+      "rows": 55
+    },
+    {
+      "year": 2024,
+      "filename": "e668a9a6-9255-40a4-8281-ad55686b8794.csv",
+      "sha256": "a18882d70416e6f1b4c06b3d5d5d3ce8bcd19ded096afeee8be80a0025256f45",
+      "rows": 55
+    }
+  ],
+  "annual_rows": 282,
+  "station_rows": 191,
+  "station_source_sha256": "6d139a9f63574469b69b7fd61013f7bc1f52490f7da0ead6c6a855de06ae6f1c",
+  "berlin_excluded": {
+    "filename": "open-meteo-52.55N13.41E38m.csv",
+    "sha256": "6a7c14074718d488bcfff44aa6c62569223f8619e7e7255667b0ca992087d8c3",
+    "reason": "52.54833N 13.407822E, Germany, not Bengaluru"
+  },
+  "caution": "2021 resource metadata identifies year despite district total 1082 inconsistent with annual state report 1128; no values overwritten. 2018 year inferred pending resource confirmation. Annual station aggregates are not hourly flood labels."
+}

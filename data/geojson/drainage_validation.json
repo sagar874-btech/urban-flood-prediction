@@ -1,0 +1,79 @@
+{
+  "source": "https://data.opencity.in/dataset/bengaluru-stormwater-drains-maps",
+  "crs": "WGS84 EPSG:4326 (longitude, latitude); lengths and distances EPSG:32643",
+  "files": {
+    "primary": {
+      "filename": "03eea514-d4bf-4cd9-8c7b-f904b1ea83f2.kml",
+      "placemarks": 163,
+      "categories": {
+        "primary": 163
+      },
+      "valid_line_parts": 163,
+      "rejected": {},
+      "sha256": "43063312663ee6080817bda73166ee3cb88e78a37b48869504a8751093388004"
+    },
+    "secondary": {
+      "filename": "7033efa5-2382-4e4a-8884-5715698eac71.kml",
+      "placemarks": 870,
+      "categories": {
+        "secondary": 870
+      },
+      "valid_line_parts": 870,
+      "rejected": {},
+      "sha256": "57bbe5346eb2e482e8e611a2f4a0411468921dfe5c05dbe247c1e6a9a16550c1"
+    },
+    "tertiary": {
+      "filename": "79494624-2682-4f31-a0e5-2fa26b867304.kml",
+      "placemarks": 5806,
+      "categories": {
+        "tertiary": 5806
+      },
+      "valid_line_parts": 5811,
+      "rejected": {},
+      "sha256": "6cc55e74b965b4543adb2489c31dbd0160e4af2161323833babfae5c9bb9e2f3"
+    },
+    "combined": {
+      "filename": "e42be0cb-1bf4-4a7b-9c78-0c0dbdae3237.kml",
+      "placemarks": 6839,
+      "categories": {
+        "primary": 163,
+        "secondary": 870,
+        "tertiary": 5806
+      },
+      "valid_line_parts": 6848,
+      "rejected": {},
+      "sha256": "f6d58112c467e6efd55a4a74e6225c68ac3d15457fa989d40faf1cc1c230865e"
+    }
+  },
+  "disclaimer": "Geometric QA only; no survey/current hydraulic capacity validation. Sample zone centroids remain approximate.",
+  "combined_exact_duplicates_removed": 0,
+  "retained": {
+    "primary": {
+      "line_parts": 163,
+      "length_km": 328.464
+    },
+    "secondary": {
+      "line_parts": 870,
+      "length_km": 438.811
+    },
+    "tertiary": {
+      "line_parts": 5815,
+      "length_km": 1221.2
+    }
+  },
+  "total_retained_parts": 6848,
+  "total_mapped_length_km": 1988.475,
+  "bounds_lon_lat": [
+    77.4606772,
+    12.8377844,
+    77.7814057,
+    13.1421022509159
+  ],
+  "display_validation": {
+    "line_parts": 6848,
+    "valid_nonzero_parts": 6848,
+    "rounding_fallbacks": 0,
+    "simplification_tolerance_m": 5
+  },
+  "separate_vs_combined_note": "Combined source includes 4 more tertiary line parts than separate source despite same placemark counts; used combined alone, no claim of identical geometry."
+}

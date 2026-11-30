@@ -1,0 +1,488 @@
+{
+ "type": "FeatureCollection",
+ "name": "floodwatch_sample_zones",
+ "crs_note": "EPSG:4326 (lon,lat)",
+ "description": "ILLUSTRATIVE sample: 3 km squares around approximate area centroids with invented terrain/land-use attributes. Not survey data; not official boundaries.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.6645747603103,
+       12.916834424005645
+      ],
+      [
+       77.69222523968969,
+       12.916834424005645
+      ],
+      [
+       77.69222523968969,
+       12.943965575994357
+      ],
+      [
+       77.6645747603103,
+       12.943965575994357
+      ],
+      [
+       77.6645747603103,
+       12.916834424005645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Bellandur",
+    "elevation_m": 887,
+    "slope_deg": 0.8,
+    "drain_dist_km": 0.3,
+    "impervious_pct": 78,
+    "hist_flood_freq": 0.85,
+    "static_risk_class": "high",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.72717425598746,
+       12.925934424005645
+      ],
+      [
+       77.75482574401254,
+       12.925934424005645
+      ],
+      [
+       77.75482574401254,
+       12.953065575994357
+      ],
+      [
+       77.72717425598746,
+       12.953065575994357
+      ],
+      [
+       77.72717425598746,
+       12.925934424005645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Varthur",
+    "elevation_m": 884,
+    "slope_deg": 0.9,
+    "drain_dist_km": 0.4,
+    "impervious_pct": 62,
+    "hist_flood_freq": 0.75,
+    "static_risk_class": "high",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.60897546350105,
+       12.904134424005644
+      ],
+      [
+       77.63662453649894,
+       12.904134424005644
+      ],
+      [
+       77.63662453649894,
+       12.931265575994356
+      ],
+      [
+       77.60897546350105,
+       12.931265575994356
+      ],
+      [
+       77.60897546350105,
+       12.904134424005644
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Silk Board",
+    "elevation_m": 892,
+    "slope_deg": 1.2,
+    "drain_dist_km": 0.6,
+    "impervious_pct": 88,
+    "hist_flood_freq": 0.7,
+    "static_risk_class": "high",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.68317137788038,
+       12.977734424005645
+      ],
+      [
+       77.71082862211962,
+       12.977734424005645
+      ],
+      [
+       77.71082862211962,
+       13.004865575994357
+      ],
+      [
+       77.68317137788038,
+       13.004865575994357
+      ],
+      [
+       77.68317137788038,
+       12.977734424005645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Mahadevapura",
+    "elevation_m": 889,
+    "slope_deg": 1.0,
+    "drain_dist_km": 0.7,
+    "impervious_pct": 82,
+    "hist_flood_freq": 0.65,
+    "static_risk_class": "high",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.61067449434191,
+       12.921634424005644
+      ],
+      [
+       77.63832550565809,
+       12.921634424005644
+      ],
+      [
+       77.63832550565809,
+       12.948765575994356
+      ],
+      [
+       77.61067449434191,
+       12.948765575994356
+      ],
+      [
+       77.61067449434191,
+       12.921634424005644
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Koramangala",
+    "elevation_m": 900,
+    "slope_deg": 1.5,
+    "drain_dist_km": 0.5,
+    "impervious_pct": 85,
+    "hist_flood_freq": 0.55,
+    "static_risk_class": "moderate",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.63357580098722,
+       12.898034424005644
+      ],
+      [
+       77.66122419901279,
+       12.898034424005644
+      ],
+      [
+       77.66122419901279,
+       12.925165575994356
+      ],
+      [
+       77.63357580098722,
+       12.925165575994356
+      ],
+      [
+       77.63357580098722,
+       12.898034424005644
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "HSR Layout",
+    "elevation_m": 896,
+    "slope_deg": 1.4,
+    "drain_dist_km": 0.8,
+    "impervious_pct": 80,
+    "hist_flood_freq": 0.45,
+    "static_risk_class": "moderate",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.68727329060431,
+       12.943334424005643
+      ],
+      [
+       77.71492670939568,
+       12.943334424005643
+      ],
+      [
+       77.71492670939568,
+       12.970465575994355
+      ],
+      [
+       77.68727329060431,
+       12.970465575994355
+      ],
+      [
+       77.68727329060431,
+       12.943334424005643
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Marathahalli",
+    "elevation_m": 893,
+    "slope_deg": 1.1,
+    "drain_dist_km": 0.9,
+    "impervious_pct": 84,
+    "hist_flood_freq": 0.5,
+    "static_risk_class": "moderate",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.583168895389,
+       13.022234424005644
+      ],
+      [
+       77.610831104611,
+       13.022234424005644
+      ],
+      [
+       77.610831104611,
+       13.049365575994356
+      ],
+      [
+       77.583168895389,
+       13.049365575994356
+      ],
+      [
+       77.583168895389,
+       13.022234424005644
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Hebbal",
+    "elevation_m": 905,
+    "slope_deg": 2.0,
+    "drain_dist_km": 0.5,
+    "impervious_pct": 74,
+    "hist_flood_freq": 0.4,
+    "static_risk_class": "moderate",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.58246525829394,
+       13.087134424005644
+      ],
+      [
+       77.61013474170606,
+       13.087134424005644
+      ],
+      [
+       77.61013474170606,
+       13.114265575994356
+      ],
+      [
+       77.58246525829394,
+       13.114265575994356
+      ],
+      [
+       77.58246525829394,
+       13.087134424005644
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Yelahanka",
+    "elevation_m": 915,
+    "slope_deg": 2.2,
+    "drain_dist_km": 1.4,
+    "impervious_pct": 55,
+    "hist_flood_freq": 0.25,
+    "static_risk_class": "low",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.68217049751364,
+       12.993534424005643
+      ],
+      [
+       77.70982950248636,
+       12.993534424005643
+      ],
+      [
+       77.70982950248636,
+       13.020665575994355
+      ],
+      [
+       77.68217049751364,
+       13.020665575994355
+      ],
+      [
+       77.68217049751364,
+       12.993534424005643
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "KR Puram",
+    "elevation_m": 885,
+    "slope_deg": 1.3,
+    "drain_dist_km": 0.6,
+    "impervious_pct": 79,
+    "hist_flood_freq": 0.45,
+    "static_risk_class": "moderate",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.73617257397895,
+       12.956234424005643
+      ],
+      [
+       77.76382742602105,
+       12.956234424005643
+      ],
+      [
+       77.76382742602105,
+       12.983365575994355
+      ],
+      [
+       77.73617257397895,
+       12.983365575994355
+      ],
+      [
+       77.73617257397895,
+       12.956234424005643
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Whitefield",
+    "elevation_m": 897,
+    "slope_deg": 1.6,
+    "drain_dist_km": 1.5,
+    "impervious_pct": 58,
+    "hist_flood_freq": 0.3,
+    "static_risk_class": "low",
+    "is_sample": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       77.57997505939655,
+       12.911434424005645
+      ],
+      [
+       77.60762494060346,
+       12.911434424005645
+      ],
+      [
+       77.60762494060346,
+       12.938565575994357
+      ],
+      [
+       77.57997505939655,
+       12.938565575994357
+      ],
+      [
+       77.57997505939655,
+       12.911434424005645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Jayanagar",
+    "elevation_m": 910,
+    "slope_deg": 2.4,
+    "drain_dist_km": 2.0,
+    "impervious_pct": 83,
+    "hist_flood_freq": 0.15,
+    "static_risk_class": "low",
+    "is_sample": true
+   }
+  }
+ ]
+}

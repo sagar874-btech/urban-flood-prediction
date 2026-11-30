@@ -1,0 +1,13 @@
+area,latitude,longitude,location_provenance,primary_distance_m,secondary_distance_m,tertiary_distance_m,nearest_mapped_drain_m
+Bellandur,12.9304,77.6784,illustrative zone centroid,38.91,244.58,9.1,9.1
+Varthur,12.939499999999999,77.74100000000001,illustrative zone centroid,602.46,714.7,104.12,104.12
+Silk Board,12.9177,77.6228,illustrative zone centroid,45.98,280.62,154.5,45.98
+Mahadevapura,12.9913,77.697,illustrative zone centroid,52.37,456.13,113.53,52.37
+Koramangala,12.935199999999998,77.6245,illustrative zone centroid,526.78,318.17,121.65,121.65
+HSR Layout,12.9116,77.64740000000002,illustrative zone centroid,1060.63,399.49,79.62,79.62
+Marathahalli,12.9569,77.7011,illustrative zone centroid,1154.31,1286.67,230.56,230.56
+Hebbal,13.0358,77.597,illustrative zone centroid,212.62,1188.81,568.97,212.62
+Yelahanka,13.100700000000002,77.5963,illustrative zone centroid,417.67,481.92,123.37,123.37
+KR Puram,13.0071,77.696,illustrative zone centroid,996.57,56.66,71.3,56.66
+Whitefield,12.969800000000001,77.75,illustrative zone centroid,902.11,791.8,487.47,487.47
+Jayanagar,12.925000000000002,77.5938,illustrative zone centroid,948.79,444.54,173.03,173.03

@@ -1,0 +1,57 @@
+{
+  "source": "ESA_WorldCover_10m_2021_v200_N12E075_Map.tif",
+  "sha256": "f9269901e07d86c2e180d661d0e8924e3ee57dd589f7433b9874861b3c65a978",
+  "metadata": {
+    "algorithm_version": "V2.0.0",
+    "copyright": "ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+    "creation_time": "2022-10-21 07:35:40.236136",
+    "legend": "10  Tree cover\n20  Shrubland\n30  Grassland\n40  Cropland\n50  Built-up\n60  Bare/sparse vegetation\n70  Snow and ice\n80  Permanent water bodies\n90  Herbaceous wetland\n95  Mangroves\n100 Moss and lichen\n",
+    "license": "CC-BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+    "product_crs": "EPSG:4326",
+    "product_grid": "3x3 degree tiling grid",
+    "product_tile": "N12E075",
+    "product_type": "LandCover Map",
+    "product_version": "V2.0.0",
+    "reference": "https://esa-worldcover.org",
+    "time_end": "2021-12-31T23:59:59Z",
+    "time_start": "2021-01-01T00:00:00Z",
+    "title": "ESA WorldCover product at 10m resolution for year 2021",
+    "AREA_OR_POINT": "Area"
+  },
+  "crop_shape": [
+    3831,
+    4011
+  ],
+  "ward_count": 369,
+  "complete_wards": 369,
+  "monitoring_points": 12,
+  "total_ward_pixels": 8594439,
+  "class_pixel_totals": {
+    "tree_cover": 1703856,
+    "shrubland": 497289,
+    "grassland": 223734,
+    "cropland": 756179,
+    "built_up": 5227469,
+    "bare_sparse": 94633,
+    "snow_ice": 0,
+    "permanent_water": 88122,
+    "herbaceous_wetland": 3157,
+    "mangroves": 0,
+    "moss_lichen": 0
+  },
+  "class_pixel_pct": {
+    "tree_cover": 19.825098531736625,
+    "shrubland": 5.786171732675047,
+    "grassland": 2.6032414681167673,
+    "cropland": 8.798468404976752,
+    "built_up": 60.82385365699844,
+    "bare_sparse": 1.1010957201511349,
+    "snow_ice": 0.0,
+    "permanent_water": 1.0253374304012164,
+    "herbaceous_wetland": 0.036733054944016706,
+    "mangroves": 0.0,
+    "moss_lichen": 0.0
+  },
+  "method": "native geographic pixel-centre inclusion; approximate area fractions; 2021 land cover over Dec 2025 wards; not measured imperviousness",
+  "model_updated": false
+}

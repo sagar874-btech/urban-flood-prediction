@@ -1,0 +1,13 @@
+sample_zone,longitude,latitude,ward_name,ward_id,corporation,match_count,worldcover_point_class,worldcover_point_label,built_up_pct,tree_cover_pct,permanent_water_pct
+Bellandur,77.6784,12.9304,Yamalur,46,East,1,50,built_up,27.820696,31.17702,0.195204
+Varthur,77.74100000000001,12.9395,Varthur,40,East,1,30,grassland,28.684242,10.09821,0.364754
+Silk Board,77.6228,12.9177,Jakkasandra,30,South,1,50,built_up,89.040952,10.001053,0.0
+Mahadevapura,77.697,12.9913,Garudachar Palya,35,East,1,40,cropland,88.246162,7.243422,0.751736
+Koramangala,77.6245,12.935199999999998,Kormangala East,28,South,1,50,built_up,75.215486,19.963477,0.186267
+HSR Layout,77.64740000000002,12.9116,Agara,71,South,1,50,built_up,87.165199,8.817185,0.0
+Marathahalli,77.7011,12.9569,Marathahalli,45,East,1,50,built_up,88.025052,4.559499,0.0
+Hebbal,77.597,13.0358,Hebbal,56,North,1,50,built_up,83.664308,12.83573,0.0
+Yelahanka,77.5963,13.100700000000002,Raja Kempegowda ward,1,North,1,50,built_up,64.578503,25.044051,0.004637
+KR Puram,77.696,13.0071,K.R Pura,14,East,1,50,built_up,66.45653,31.125329,0.0
+Whitefield,77.75,12.9698,Hagaduru,39,East,1,50,built_up,31.451021,42.092993,0.007195
+Jayanagar,77.5938,12.925000000000002,Tilak Nagara,8,South,1,50,built_up,81.257228,18.602346,0.0

@@ -1,0 +1,218 @@
+{
+  "target": "Date-level Groundsource report onset in a monitoring ward (retrospective)",
+  "data_kind": "real-source weak labels; not confirmed flood/no-flood observations",
+  "weather": {
+    "unique_files": 12,
+    "temperature_humidity_grid_pairs": 6,
+    "rainfall_series": 2
+  },
+  "selection": "Validation average precision; F1 threshold on validation only",
+  "selected_model": "Weather logistic",
+  "splits": {
+    "train": {
+      "rows": 8676,
+      "positive": 419,
+      "start": "2022-01-01",
+      "end": "2023-12-24"
+    },
+    "validation": {
+      "rows": 4308,
+      "positive": 388,
+      "start": "2024-01-01",
+      "end": "2024-12-24"
+    },
+    "test": {
+      "rows": 4380,
+      "positive": 487,
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    }
+  },
+  "test_prevalence": 0.11118721461187214,
+  "models": [
+    {
+      "model": "Seasonal logistic",
+      "features": [
+        "season_sin",
+        "season_cos"
+      ],
+      "threshold": 0.04,
+      "validation": {
+        "average_precision": 0.16114786288497984,
+        "roc_auc": 0.6982695139911634,
+        "precision": 0.15595903165735567,
+        "recall": 0.8634020618556701,
+        "f1": 0.26419558359621453,
+        "brier": 0.08125754998653861,
+        "confusion_matrix": {
+          "tn": 2107,
+          "fp": 1813,
+          "fn": 53,
+          "tp": 335
+        }
+      },
+      "test": {
+        "average_precision": 0.19585812701048297,
+        "roc_auc": 0.7231014335739766,
+        "precision": 0.19180633147113593,
+        "recall": 0.8459958932238193,
+        "f1": 0.3127134724857685,
+        "brier": 0.09916347961866985,
+        "confusion_matrix": {
+          "tn": 2157,
+          "fp": 1736,
+          "fn": 75,
+          "tp": 412
+        }
+      }
+    },
+    {
+      "model": "Weather logistic",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos"
+      ],
+      "threshold": 0.08,
+      "validation": {
+        "average_precision": 0.18419614828823108,
+        "roc_auc": 0.7207000841573743,
+        "precision": 0.18584070796460178,
+        "recall": 0.6494845360824743,
+        "f1": 0.2889908256880734,
+        "brier": 0.07987554250081103,
+        "confusion_matrix": {
+          "tn": 2816,
+          "fp": 1104,
+          "fn": 136,
+          "tp": 252
+        }
+      },
+      "test": {
+        "average_precision": 0.22352091007257208,
+        "roc_auc": 0.713949008671912,
+        "precision": 0.2175925925925926,
+        "recall": 0.19301848049281314,
+        "f1": 0.2045701849836779,
+        "brier": 0.09990120247971229,
+        "confusion_matrix": {
+          "tn": 3555,
+          "fp": 338,
+          "fn": 393,
+          "tp": 94
+        }
+      }
+    },
+    {
+      "model": "Weather + GIS logistic",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m"
+      ],
+      "threshold": 0.08,
+      "validation": {
+        "average_precision": 0.17179155453872735,
+        "roc_auc": 0.7176493793393646,
+        "precision": 0.18261504747991233,
+        "recall": 0.6443298969072165,
+        "f1": 0.28457598178713717,
+        "brier": 0.07994200132137569,
+        "confusion_matrix": {
+          "tn": 2801,
+          "fp": 1119,
+          "fn": 138,
+          "tp": 250
+        }
+      },
+      "test": {
+        "average_precision": 0.2138128689708626,
+        "roc_auc": 0.7142451754874093,
+        "precision": 0.2505307855626327,
+        "recall": 0.24229979466119098,
+        "f1": 0.24634655532359082,
+        "brier": 0.0999249482112216,
+        "confusion_matrix": {
+          "tn": 3540,
+          "fp": 353,
+          "fn": 369,
+          "tp": 118
+        }
+      }
+    },
+    {
+      "model": "Weather + GIS random forest",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m"
+      ],
+      "threshold": 0.08,
+      "validation": {
+        "average_precision": 0.14484387715497443,
+        "roc_auc": 0.6696333236903008,
+        "precision": 0.16636029411764705,
+        "recall": 0.46649484536082475,
+        "f1": 0.24525745257452575,
+        "brier": 0.08142693960444278,
+        "confusion_matrix": {
+          "tn": 3013,
+          "fp": 907,
+          "fn": 207,
+          "tp": 181
+        }
+      },
+      "test": {
+        "average_precision": 0.20913248322674452,
+        "roc_auc": 0.7112977486574914,
+        "precision": 0.23737373737373738,
+        "recall": 0.3860369609856263,
+        "f1": 0.2939796716184519,
+        "brier": 0.09883229546113072,
+        "confusion_matrix": {
+          "tn": 3289,
+          "fp": 604,
+          "fn": 299,
+          "tp": 188
+        }
+      }
+    }
+  ],
+  "sklearn_version": "1.8.0",
+  "limitations": [
+    "Zero means no intersecting report onset, not verified absence of flooding.",
+    "Historical reanalysis is not a live forecast; all weather features use prior local dates.",
+    "Regional pooled weather avoids unconfirmed zone-to-file assignments; only two distinct rainfall series.",
+    "2025 ward geography and later drainage mapping are retrospective; eight ward boundary differences remain unresolved, including Yelahanka.",
+    "WorldCover 2021 built-up fraction is not imperviousness. No spatial holdout or external validation.",
+    "Report polygons may overlap and multiple reports may describe the same incident; ward-days are not independent.",
+    "Not an operational model, not a three-hour flood forecast; never used for live alerts."
+  ]
+}

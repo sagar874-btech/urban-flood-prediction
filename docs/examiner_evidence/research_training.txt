@@ -1,0 +1,40 @@
+{
+  "selected": "Weather LR",
+  "test": {
+    "average_precision": 0.22352091007257208,
+    "roc_auc": 0.713949008671912,
+    "precision": 0.23521505376344087,
+    "recall": 0.3593429158110883,
+    "f1": 0.2843216896831844,
+    "brier": 0.1012355317517298,
+    "confusion_matrix": {
+      "tn": 3324,
+      "fp": 569,
+      "fn": 312,
+      "tp": 175
+    },
+    "f2": 0.325037147102526,
+    "uncalibrated_brier": 0.09990120247971229
+  },
+  "validation": {
+    "average_precision": 0.18419614828823108,
+    "roc_auc": 0.7207000841573743,
+    "precision": 0.16445916114790288,
+    "recall": 0.7680412371134021,
+    "f1": 0.27090909090909093,
+    "brier": 0.08082536195206022,
+    "confusion_matrix": {
+      "tn": 2406,
+      "fp": 1514,
+      "fn": 90,
+      "tp": 298
+    },
+    "f2": 0.44292508917954815,
+    "uncalibrated_brier": 0.07987554250081103
+  },
+  "spatial_folds": 6,
+  "score_distinction": {
+    "minimum": 1,
+    "maximum": 1
+  }
+}

@@ -1,0 +1,26 @@
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Startup Error [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯⎯[39m
+Error: Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:599:34
+    at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs:9:49
+    ... 4 lines matching cause stack trace ...
+    at async CAC.run (file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/vitest/dist/chunks/cac.BYbt0aJp.js:2358:2) {
+  cause: Error: Cannot find module '@rolldown/binding-wasm32-wasi'
+  Require stack:
+  - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+      at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+      ... 8 lines matching cause stack trace ...
+      at async CAC.run (file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/vitest/dist/chunks/cac.BYbt0aJp.js:2358:2) {
+    cause: Error: Cannot find module './rolldown-binding.wasi.cjs'
+    Require stack:
+    - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+        at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+        ... 8 lines matching cause stack trace ...
+        at async CAC.run (file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/vitest/dist/chunks/cac.BYbt0aJp.js:2358:2) {
+      cause: [Error]
+    }
+  }
+}
+
+
+

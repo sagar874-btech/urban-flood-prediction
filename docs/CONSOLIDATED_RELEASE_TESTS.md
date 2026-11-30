@@ -1,0 +1,6 @@
+# Consolidated release verification
+
+- Linux Python 3.13.5: backend pytest 61 passed; original active synthetic model inference smoke check passed; historical research training and independent reproduction of saved test scores passed.
+- Node 22.16.0: TypeScript no-emit check passed with cached dependencies. Cached Vite 8.3.5/Vitest 5.1.0 differ from manifest. Full build and Vitest blocked by missing Linux-native Rolldown binding (cached Windows node_modules); not claimed as passed. Windows setup, browser rendering, live weather, email/SMS and npm audit not verified.
+- All processed Bengaluru evidence from the preceding release retained, including source KML and ward GeoJSON, historical weather (corrected and incomplete), Groundsource Bengaluru extract and overlays, terrain, WorldCover crop and reference comparisons. Large full-size WorldCover tile, original Copernicus tiles and annual report PDFs are not duplicated in this ZIP; cropped/aligned products and extracted annual rainfall tables are included. Original global Groundsource parquet was never uploaded; the supplied Bengaluru extract is included. Unrelated Berlin weather and wrong-location DEM are excluded.
+- Weather-to-zone mapping and reference ward discrepancies remain unresolved. No hourly ground truth or verified negative coverage supplied. Do not use either model for operational warnings.

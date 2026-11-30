@@ -1,0 +1,94 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{url}
+\usepackage{xcolor}
+\begin{document}
+\title{GIS-Integrated Machine Learning Framework for Urban Flood Prediction and Real-Time Alert System: Research Prototype and Retrospective Evaluation\\[1.2ex]{\normalfont\normalsize\itshape Under the guidance of: Ms. Pathan Tasneem Farhana, Assistant Professor, Department of CSE, Presidency University}}
+\author{\IEEEauthorblockN{Sagar. P}\IEEEauthorblockA{20221COM0119 \\ \relax Department of CSE \\ \relax Presidency University \\ \relax Bengaluru, India} \and \IEEEauthorblockN{Duddukuri Sri Aditya}\IEEEauthorblockA{20221COM0087 \\ \relax Department of CSE \\ \relax Presidency University \\ \relax Bengaluru, India}}
+\maketitle
+\begin{abstract}
+FloodWatch AI integrates Bengaluru geographical data, historical weather and a retrospective machine-learning experiment on reported flood onset. The dataset contains 5,476 intersecting Groundsource report polygons, 369 wards and 12 monitoring locations. A date-level experiment uses 17,364 ward-days and compares eight candidate models, including GIS-only, weather-only and combined models. Selection uses 2023 and 2024 results, and 2025 is a reused retrospective evaluation. The selected Weather LR attains average precision 0.224, ROC-AUC 0.714, recall 35.93\% and precision 23.52\%. GIS candidates do not establish improved predictive skill. The separate three-hour synthetic demonstration is disabled by default. Neither experiment validates physical flood forecasts or operational warnings. The prototype delivers provenance-aware mapping, historical report inventory and weather-based demonstration rules; verified timed flood and non-flood observations remain necessary.
+\end{abstract}
+\begin{IEEEkeywords}
+urban flooding, GIS, weak labels, retrospective evaluation, data provenance, machine learning
+\end{IEEEkeywords}
+\section{Introduction}
+Urban waterlogging requires spatial and temporal evidence at the scale of urban drainage. The study investigates whether mapped terrain, land cover and drainage improve retrospective report-onset prediction. Prior flood ML work demonstrates many algorithms but evaluation varies across datasets \cite{mosavi,roberts}. The original three-hour objective is retained as a future validation goal, not a demonstrated capability. The current contribution is a reproducible research prototype and transparent negative results.
+
+\section{Data Sources and Geographical Analysis}
+Groundsource \cite{groundsource} provides date intervals and reported polygons, not hourly flood observations. Of 6,007 broad Bengaluru bounding-box candidates, 5,476 intersect supplied GBA wards. Overlapping reports are deduplicated to one positive per ward-start-date; a zero is absence of a matched report, not confirmed dry conditions. December 2025 boundaries \cite{wards} are used retrospectively. Reference comparisons identify eight boundary discrepancies and one monitoring identifier mismatch, retained pending authoritative reconciliation.
+
+Open-Meteo historical reanalysis \cite{weather} provides twelve unique ten-year weather CSVs, but only two distinct rainfall series. Requested neighbourhood-to-file mapping is unconfirmed, so regional series are pooled without pretending to have independent gauges. The daily features use prior complete local days only. Static GIS includes projected elevation and slope, mapped drains \cite{drains}, and ESA WorldCover 2021 \cite{worldcover} built-up fraction; built-up fraction is not impervious area. Copernicus DEM \cite{copernicus} agrees with the existing DEM with 2.25 m mean absolute difference, not a survey-grade error measure.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/elevation.png}
+\caption{Elevation derived from supplied DEM tiles; ward coverage is complete.}
+\end{figure}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/slope.png}
+\caption{Slope derived from the projected DEM; not a flood-risk map.}
+\end{figure}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/drains.png}
+\caption{Actual mapped primary, secondary and tertiary drainage network; no capacity observations.}
+\end{figure}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/landcover.png}
+\caption{WorldCover 2021 land-cover classes inside the study region.}
+\end{figure}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/reports.png}
+\caption{Historical report-polygon counts by retrospective ward; not physical event frequency.}
+\end{figure}
+Additional features include clipped unioned drain length per ward area, local terrain relief, priority-flood depression fill depth, D8 contributing cell count and a topographic wetness proxy. The cropped 30 m DEM treats edges as outlets and lacks pipe connectivity and hydraulic capacities. Fill depth is not inundation depth. These exploratory features cannot substitute for field measurements.
+
+\section{Methodology}
+The real-source target is one date-level report onset per monitoring ward. The train interval ends 24 December 2023, validation spans 1 January to 24 December 2024, and the evaluation uses 2025. Seven-day gaps protect lag windows. Candidate screening uses 2022-to-2023 rolling and 2024 validation average precision. A sigmoid calibration is learned from out-of-time 2023 predictions; the operating threshold maximises F2 on 2024. The 2025 set was examined in the prior release, so it is not a fresh blind test. Corporation holdouts provide supplementary spatial checks; 7-day date-block bootstrapping describes sampling uncertainty with shared dates and wards. Feature permutation analysis uses validation data. Class weighting and regularisation are compared.
+
+\section{Results}
+\begin{table}[!t]
+\caption{Retrospective model comparison (2025 reused)}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lRRR}
+\hline
+\textbf{Model} & \textbf{Val. AP} & \textbf{2025 AP} & \textbf{Recall} \\ \hline
+Seasonal LR & 0.161 & 0.196 & 89.9\% \\
+Rainfall logistic & 0.130 & 0.170 & 100.0\% \\
+GIS only & 0.089 & 0.107 & 100.0\% \\
+Weather LR & 0.184 & 0.224 & 35.9\% \\
+GIS + weather LR & 0.173 & 0.216 & 35.5\% \\
+GIS + weather LR weighted & 0.168 & 0.212 & 42.9\% \\
+GIS + weather LR regularized & 0.152 & 0.207 & 41.7\% \\
+GIS + weather RF weighted & 0.168 & 0.208 & 73.9\% \\
+\hline
+\end{tabular}
+\end{table}
+The selected model detects 175 of 487 positive report-days and misses 312; 569 unmatched-report days are flagged. Recall increases from the previous 19.30\% to 35.93\% on the reused set, but remains inadequate for flood warning. The selected pooled-weather score is identical across wards on the same date. A separate GIS + weather LR comparator produces differentiated ward scores; its validation AP is 0.173, below the selected model. Thus GIS adds interpretability and geographical context, not demonstrated predictive improvement. The 7-day block interval for recall is 18.26\% to 53.84\%. Calibration against reports is not calibration against flood occurrence.
+
+The independent synthetic three-hour demonstration uses chronological 60/20/20 with 26h gaps. Synthetic test recall 92.17\%, precision 82.73\%, AP 0.9362, and 884 false negatives reflect simulated rule recovery only. The synthetic model is disabled by default and not activated for operational warnings.
+
+\section{Software Architecture and Validation}
+The FastAPI backend and React/Leaflet frontend expose live weather, neutral GIS layers, a historical report database and archived retrospective research scores. Synthetic demo mode is explicitly enabled only for controlled demonstrations; the default mode excludes sample incidents and refuses synthetic inference. The map suppresses stale or experimental risk colouring. Report retrieval is paginated; a separate research endpoint returns archived scores and never triggers alerts. The current release includes 66 passing backend tests and a successful TypeScript check. Full frontend build, browser execution, security audit and real notification delivery remain unverified. Rainfall thresholds are demonstration rules, not official warnings.
+
+\section{Limitations and Conclusion}
+Verified hourly flood and non-flood observation coverage, independent ground truth, spatially resolved gauges and authoritative boundaries remain missing. News-derived report labels are incomplete and correlated, with changing reporting practices. No claim of validated three-hour flood forecasting, operational safety or GIS predictive gain is supported. The next stage requires KSNDMC sensor observations, a new independent evaluation period and local execution evidence. This manuscript is a research draft for review with the project supervisor, not a publication or an academic approval.
+
+\begin{thebibliography}{99}
+\bibitem{mosavi} A. Mosavi et al., ``Flood prediction using machine learning models: literature review,'' Water, vol. 10, no. 11, 1536, 2018. doi:10.3390/w10111536.
+\bibitem{roberts} D. R. Roberts et al., ``Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure,'' Ecography, vol. 40, 2017. doi:10.1111/ecog.02881.
+\bibitem{groundsource} Groundsource dataset, Zenodo, record 18647054. https://zenodo.org/records/18647054
+\bibitem{wards} NOTF / user-supplied Bengaluru ward boundaries, Dec. 2025. https://github.com/urbanmorph/notf
+\bibitem{weather} Open-Meteo, Historical Weather API documentation. https://open-meteo.com/en/docs/historical-weather-api
+\bibitem{drains} OpenCity, Bengaluru Stormwater Drains Maps. https://data.opencity.in/dataset/bengaluru-stormwater-drains-maps
+\bibitem{worldcover} ESA WorldCover, 2021 v200. https://esa-worldcover.org/en/data-access
+\bibitem{copernicus} Copernicus DEM GLO-30, public data product. https://dataspace.copernicus.eu/
+\end{thebibliography}
+\end{document}

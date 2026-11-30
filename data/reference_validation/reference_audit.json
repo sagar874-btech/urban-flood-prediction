@@ -1,0 +1,47 @@
+{
+  "inputs": [
+    {
+      "file": "Copernicus_DSM_COG_10_N12_00_E077_00_DEM.tif",
+      "sha256": "a58736cc901e3baca38721d0dd4b1048bf2a67328592e93420c7413d5012ae02"
+    },
+    {
+      "file": "Copernicus_DSM_COG_10_N13_00_E077_00_DEM.tif",
+      "sha256": "3bacdbc63c1a0b95f570893578ed4a6b93c9e5ed2d6783f9caf6fc5bdd43c1f1"
+    },
+    {
+      "file": "1c5bbd4e-006c-4130-b278-fd6680fef91b.kml",
+      "sha256": "83ef157474a60708df41a3b97e3a2b06d8356313485b90a8c7f6bf107833474f"
+    }
+  ],
+  "boundaries": {
+    "project_wards": 369,
+    "reference_wards": 369,
+    "matched": 369,
+    "reference_placemarks_with_invalid_polygon": 9,
+    "missing_project_keys": [],
+    "extra_reference_keys": [],
+    "names_match": 357,
+    "iou_min": 0.0,
+    "iou_median": 1.0,
+    "iou_ge_0_99": 361,
+    "symmetric_difference_total_m2": 17148216.765025854
+  },
+  "elevation": {
+    "n": 796912,
+    "mean_difference_m": -0.8652459103865775,
+    "mae_m": 2.2497096685815894,
+    "rmse_m": 2.934493141005087,
+    "median_difference_m": -0.9117431640625,
+    "p95_absolute_difference_m": 5.679010009765619,
+    "ward_pixels": 796912,
+    "coverage_pct": 100.0,
+    "correlation": 0.9955656833977541
+  },
+  "limits": [
+    "Comparison is not surveyed truth; source lineage may overlap.",
+    "No vertical datum adjustment: existing HGT underlying DEM and vertical datum not independently verified.",
+    "Both products can include surface features; differences include interpolation, reference datum and acquisition dates.",
+    "Ward KML and NOTF GeoJSON may share source; boundary agreement does not prove independent accuracy.",
+    "No change to training data, active model or flood labels."
+  ]
+}

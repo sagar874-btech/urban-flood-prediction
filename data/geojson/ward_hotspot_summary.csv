@@ -1,0 +1,370 @@
+id,corporation,ward_id,ward_name,boundary_vintage,source,geometry_repaired,area_km2,flood_prone,low_lying,flood_vulnerable
+ward_369_final.1,West,25,Vinayaka Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.5752,0,1,3
+ward_369_final.2,North,2,Aerocity,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,10.2591,0,1,2
+ward_369_final.3,North,3,Chowdeshwari ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,6.4303,0,0,0
+ward_369_final.17,East,15,Ramamurthy Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8023,1,1,2
+ward_369_final.4,North,58,Nagashettyhalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9554,0,0,0
+ward_369_final.5,North,21,Kogilu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,11.4483,0,0,0
+ward_369_final.6,East,46,Yamalur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.0554,0,0,0
+ward_369_final.7,Central,24,Agaram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,11.0432,0,2,0
+ward_369_final.8,North,72,Dasarahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7421,0,0,0
+ward_369_final.67,Central,11,Old Baiyappanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5486,0,0,0
+ward_369_final.9,East,16,Kotthur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2354,0,0,2
+ward_369_final.10,North,69,Bagalagunte,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.515,0,1,3
+ward_369_final.20,North,34,Subbayanapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4792,0,0,1
+ward_369_final.11,North,68,Mallasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1895,0,0,0
+ward_369_final.12,North,70,Manjunatha Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4905,0,0,0
+ward_369_final.21,South,2,Kadirenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6531,0,0,0
+ward_369_final.13,North,60,Jalahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9791,0,0,0
+ward_369_final.14,East,14,K.R Pura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.887,0,0,1
+ward_369_final.22,West,20,Kengeri Kote ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,15.2291,1,0,0
+ward_369_final.25,South,39,Gottigere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.0589,0,0,0
+ward_369_final.15,South,36,Beguru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.8906,0,2,0
+ward_369_final.16,Central,41,V.V Puram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0779,0,0,1
+ward_369_final.129,North,35,Kammanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5132,0,0,0
+ward_369_final.18,South,7,Byrasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,1.1436,1,0,1
+ward_369_final.19,South,8,Tilak Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0081,1,0,0
+ward_369_final.23,North,63,J.P PARK,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8332,0,0,0
+ward_369_final.24,Central,51,Old Guddadahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2116,0,0,0
+ward_369_final.26,East,4,Babusab Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.8347,0,0,0
+ward_369_final.27,South,4,Banashankari Temple Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3955,0,0,0
+ward_369_final.28,North,71,Nele Maheshwaramma Temple Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5902,0,1,0
+ward_369_final.48,East,45,Marathahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9997,0,0,1
+ward_369_final.29,South,45,Konanakunte,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.6458,0,0,0
+ward_369_final.30,South,13,Marenahalli South,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7579,1,0,0
+ward_369_final.31,South,44,Harinagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7727,0,0,0
+ward_369_final.32,East,2,Horamavu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.8244,0,0,0
+ward_369_final.33,North,50,Dinnur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5089,0,1,0
+ward_369_final.54,East,25,L.B Shastri Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4205,0,0,0
+ward_369_final.34,North,66,Kammagondanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3898,0,0,0
+ward_369_final.35,South,10,Abdul Kalam Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.409,0,0,2
+ward_369_final.130,North,45,Kushal Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2768,0,0,0
+ward_369_final.36,East,11,Krishnanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2298,0,1,0
+ward_369_final.37,South,43,Bheereshwara Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,0.833,0,1,0
+ward_369_final.212,South,3,Yarab nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2835,0,0,0
+ward_369_final.38,South,42,RBI Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.0179,0,1,0
+ward_369_final.39,East,1,K Narayanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.7689,0,0,0
+ward_369_final.40,East,39,Hagaduru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.7997,0,0,0
+ward_369_final.41,Central,13,Krishnaiahnapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1873,0,0,1
+ward_369_final.42,South,1,Padmanabhanagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8971,0,0,0
+ward_369_final.106,South,48,Vasanthapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5791,0,0,0
+ward_369_final.43,South,6,Gowdanapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9103,0,0,0
+ward_369_final.44,Central,63,Okalipuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4245,0,0,1
+ward_369_final.45,South,5,Kane Muneshwara Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1333,0,1,0
+ward_369_final.46,Central,9,Hoysala Nagara Central,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9714,1,0,0
+ward_369_final.47,South,52,Talagattapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,18.0663,0,0,4
+ward_369_final.49,South,50,Sarvabhouma Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.017,0,1,0
+ward_369_final.131,North,25,Govindapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5635,0,1,0
+ward_369_final.50,Central,53,Rayapuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2098,0,0,0
+ward_369_final.51,South,40,Anjanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,12.1649,0,0,0
+ward_369_final.52,South,59,Vijaya Bank Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.2343,0,0,0
+ward_369_final.53,North,41,Periyar Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.248,0,0,0
+ward_369_final.55,Central,52,Padarayanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2321,2,0,1
+ward_369_final.64,South,46,Yelachenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9223,0,2,0
+ward_369_final.56,North,59,Geddalahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4574,0,1,1
+ward_369_final.57,South,51,Subramanyapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.7059,0,0,0
+ward_369_final.58,West,35,Goraguntepalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1143,1,0,0
+ward_369_final.59,West,28,Kottegepalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.3959,1,1,0
+ward_369_final.60,North,62,Brundavana Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6712,1,2,1
+ward_369_final.61,North,5,Yelahanka Satellite Town,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.9072,0,1,0
+ward_369_final.62,West,22,Bangarappa Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,6.7598,1,0,1
+ward_369_final.63,South,49,Uttarahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1534,0,2,0
+ward_369_final.66,North,64,Yeshwanthpura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3502,0,0,0
+ward_369_final.65,South,37,Yelenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.0388,1,0,0
+ward_369_final.68,Central,17,Kaggadasapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1533,0,0,0
+ward_369_final.71,South,38,Doddakammanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.8837,0,1,0
+ward_369_final.72,East,28,Byrathi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.7429,0,0,0
+ward_369_final.69,South,41,Kothanur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.4509,0,0,0
+ward_369_final.73,East,19,K.S. Nissar Ahmed Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8374,0,1,1
+ward_369_final.70,North,57,Bhoopasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.6408,0,0,2
+ward_369_final.74,South,15,Shakambarinagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7255,0,0,1
+ward_369_final.75,North,56,Hebbal,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0955,1,0,1
+ward_369_final.76,North,52,Vishwanatha Nagenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9687,0,0,0
+ward_369_final.77,Central,4,Sampangirama Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.6763,2,1,0
+ward_369_final.83,East,10,Basavanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.9408,0,2,0
+ward_369_final.78,South,35,Vishwapriya Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.3303,0,3,1
+ward_369_final.79,Central,8,Halasuru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5141,0,0,1
+ward_369_final.80,South,33,Naganathapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.3537,0,2,0
+ward_369_final.92,West,49,Aramane Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8752,0,0,0
+ward_369_final.81,Central,12,Kasturi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.508,0,0,0
+ward_369_final.82,West,79,Nagarbhavi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1816,0,2,1
+ward_369_final.224,East,41,Munnenkolalu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4842,0,1,1
+ward_369_final.84,South,34,Chikkathoguru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.7854,0,1,0
+ward_369_final.85,North,6,Doddabettahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.0848,0,1,0
+ward_369_final.86,North,55,Ganganagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7437,1,0,0
+ward_369_final.250,East,17,Vijinapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3272,0,0,1
+ward_369_final.87,Central,49,Kasturbha Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3705,0,0,0
+ward_369_final.94,North,1,Raja Kempegowda ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7994,0,0,0
+ward_369_final.88,South,11,Jayanagar East,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4583,0,0,0
+ward_369_final.89,Central,33,Dharmaraya Swamy Temple Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7614,1,0,0
+ward_369_final.90,Central,38,Kanakanapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9701,0,0,0
+ward_369_final.91,Central,62,Swatantra Palya Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3586,0,0,0
+ward_369_final.93,North,54,Gangenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0773,0,0,0
+ward_369_final.95,South,14,J.P Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2705,0,0,2
+ward_369_final.172,South,9,N.A.L Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3451,1,1,0
+ward_369_final.96,South,27,Sri Lakshmi Devi Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7241,1,1,2
+ward_369_final.97,North,4,Nyayanga Badavane,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.552,0,1,1
+ward_369_final.98,North,65,Abbigere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.5836,0,0,0
+ward_369_final.99,South,18,Viswamanava Kuvempu Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3897,0,1,1
+ward_369_final.100,East,42,Priyadarshini Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5959,0,0,1
+ward_369_final.101,North,67,Shettihalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.7049,0,0,2
+ward_369_final.102,South,21,Chikka Adugodi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7157,0,0,0
+ward_369_final.103,North,7,Attur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.5281,0,0,0
+ward_369_final.104,South,19,New Tavarekere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.548,0,0,1
+ward_369_final.105,South,70,Iblur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.7979,0,0,0
+ward_369_final.107,North,61,HMT Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.1739,0,0,0
+ward_369_final.108,North,51,Manorayanapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.531,1,0,0
+ward_369_final.116,South,65,Garvebavi Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2708,0,0,1
+ward_369_final.109,South,32,Kudlu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.3557,0,1,1
+ward_369_final.110,South,25,National Games Village,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5143,1,0,0
+ward_369_final.132,North,16,Amruthahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.316,0,0,0
+ward_369_final.111,South,22,S.G Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2407,0,0,1
+ward_369_final.133,North,32,Banaswadi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.017,0,0,0
+ward_369_final.112,Central,36,Someshwara Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6155,0,0,0
+ward_369_final.117,South,12,Pattabhirama Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4964,0,0,0
+ward_369_final.113,North,49,Jaya Chamarajendra Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6648,0,1,0
+ward_369_final.120,South,71,Agara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.8577,1,0,2
+ward_369_final.114,South,23,Lakkasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6865,0,0,0
+ward_369_final.115,Central,27,Ambedkarnagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,0.3915,0,0,2
+ward_369_final.125,North,13,Kodigehalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3463,0,3,1
+ward_369_final.118,West,33,Lakshmi Devi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5242,0,0,0
+ward_369_final.126,North,37,Jeevanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5273,0,0,0
+ward_369_final.119,South,31,Kasavanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.6855,0,0,0
+ward_369_final.127,North,39,Kaval Byrasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7268,0,0,0
+ward_369_final.121,South,17,N.S Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7217,0,0,0
+ward_369_final.122,South,55,Puttenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0372,0,0,0
+ward_369_final.123,South,56,Doresanipalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.5182,0,0,0
+ward_369_final.128,North,42,Aruna Asif Ali Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3536,0,0,0
+ward_369_final.124,North,53,R.T Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6284,0,0,2
+ward_369_final.134,North,47,Pulakeshi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2968,1,0,0
+ward_369_final.137,North,15,Byatarayanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.0901,0,0,0
+ward_369_final.135,South,28,Kormangala East,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.2854,1,0,2
+ward_369_final.141,North,46,Sagayapuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6612,0,0,0
+ward_369_final.136,North,24,HBR Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7856,0,0,0
+ward_369_final.138,North,48,S.K Garden,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9873,0,0,0
+ward_369_final.146,North,14,Rajiv Gandhi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.8899,1,1,0
+ward_369_final.139,North,28,Venkateshpuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3638,0,0,0
+ward_369_final.140,North,36,Maruthi Seva Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1993,0,0,0
+ward_369_final.142,Central,50,JJR Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5325,0,0,0
+ward_369_final.158,South,64,Hongasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4989,0,1,0
+ward_369_final.143,South,66,Singasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.8619,0,0,0
+ward_369_final.144,South,67,Bandepalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7643,0,2,1
+ward_369_final.145,North,38,Shampura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8678,0,0,0
+ward_369_final.159,North,22,Nagavara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9615,0,0,1
+ward_369_final.147,North,23,Hennur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.93,0,0,2
+ward_369_final.160,Central,34,D.V Gundappa Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7115,0,0,0
+ward_369_final.148,South,26,Ejipura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5078,0,1,0
+ward_369_final.149,North,44,Doddanna Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4567,1,0,0
+ward_369_final.150,North,8,Singapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4435,0,0,0
+ward_369_final.161,Central,10,Cox Town,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.244,1,0,0
+ward_369_final.151,South,72,HSR Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.6675,0,0,2
+ward_369_final.164,West,65,Manjunath Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2847,0,0,0
+ward_369_final.152,North,10,Vidyaranyapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.748,0,1,0
+ward_369_final.153,South,61,Kodi Chikkanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,1.1283,0,0,2
+ward_369_final.154,South,60,Bilekahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4786,0,0,3
+ward_369_final.155,North,29,Lingarajpura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9248,0,1,0
+ward_369_final.156,North,33,HRBR Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7419,0,0,0
+ward_369_final.157,North,30,Kacharakanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4172,0,0,1
+ward_369_final.162,Central,30,Vinayakanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2783,0,0,2
+ward_369_final.165,West,66,Sane Guruvana Halli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3527,0,1,1
+ward_369_final.191,South,53,Jaraganahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.86,0,0,0
+ward_369_final.163,South,24,A Adugodi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,1.7377,0,1,0
+ward_369_final.166,West,77,Maruthi Mandira Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5515,0,1,0
+ward_369_final.167,West,71,Thimmenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6928,0,0,0
+ward_369_final.168,Central,31,Shanthinagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5379,0,1,3
+ward_369_final.169,South,29,Kormangala West,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4448,0,0,1
+ward_369_final.170,South,54,Kengal Hanumanthaiah South,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.835,0,2,0
+ward_369_final.171,South,20,Madiwala,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,0.6894,0,0,0
+ward_369_final.173,West,48,Mathikere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6724,1,0,0
+ward_369_final.174,South,62,Devarachikkanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1897,0,1,0
+ward_369_final.175,West,34,Peenya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.9991,0,0,2
+ward_369_final.177,West,7,Rajagopala Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0014,0,0,1
+ward_369_final.176,North,18,Kempapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.3125,0,2,6
+ward_369_final.178,West,93,Avalahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4524,0,0,0
+ward_369_final.183,West,87,K.P Agrahara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.337,0,0,0
+ward_369_final.179,North,43,Varalakshmi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.6789,0,0,0
+ward_369_final.180,West,88,Sangolli Rayanna Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.1966,0,0,1
+ward_369_final.181,North,20,Sampigehalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,8.7893,0,0,0
+ward_369_final.192,South,57,Hulimavu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3327,0,1,3
+ward_369_final.182,North,12,Thindlu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.4084,0,0,1
+ward_369_final.184,East,21,Uday Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7764,0,0,0
+ward_369_final.185,West,9,Srigandhanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7518,0,0,0
+ward_369_final.186,West,102,Hanumanthanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6832,0,0,0
+ward_369_final.187,North,19,Thanisandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.728,0,1,0
+ward_369_final.188,North,17,Jakkur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.8076,0,0,1
+ward_369_final.189,West,54,Subedarpalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5281,0,1,0
+ward_369_final.190,West,3,Nelagadaranahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1677,0,0,0
+ward_369_final.193,North,9,Kuvempunagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.4818,0,0,1
+ward_369_final.194,South,47,Chandranagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6135,0,1,0
+ward_369_final.196,East,5,Hoysala Nagara East,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.6146,0,1,1
+ward_369_final.265,West,58,Dayanand Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2713,0,0,0
+ward_369_final.195,North,11,Doddabommasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.2095,0,0,0
+ward_369_final.197,East,8,Anandapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.2128,0,1,0
+ward_369_final.198,West,72,Kaveripura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.015,0,0,0
+ward_369_final.199,South,58,Arakere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2626,1,1,1
+ward_369_final.200,East,47,Bellanduru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9134,0,0,0
+ward_369_final.201,East,20,A Narayanapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3021,0,0,0
+ward_369_final.202,East,27,Vibhootipura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.7159,1,0,0
+ward_369_final.203,East,33,S.M Krishna Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.9144,0,1,2
+ward_369_final.204,West,29,Chowdeshwari Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1748,0,0,1
+ward_369_final.205,East,49,Shivanasamudra Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.5748,0,0,1
+ward_369_final.206,East,18,Dooravaninagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2458,0,0,0
+ward_369_final.208,South,68,Mangammana Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5916,0,1,0
+ward_369_final.209,South,16,Sarakki,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6796,0,0,0
+ward_369_final.207,East,29,Hoodi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.1902,0,0,0
+ward_369_final.210,Central,19,Jeevan Bhimanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4047,0,0,1
+ward_369_final.211,West,38,Nandini Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.371,0,1,0
+ward_369_final.213,South,69,Hosapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3164,0,0,0
+ward_369_final.214,West,57,Kuvempu Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4677,0,0,0
+ward_369_final.215,East,23,Sangama Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9909,0,3,0
+ward_369_final.216,East,32,Channasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.2738,0,0,0
+ward_369_final.221,West,81,Nayanda Halli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8779,0,0,1
+ward_369_final.217,West,73,Dr. Vishnuvardhan Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8946,0,0,0
+ward_369_final.218,West,107,Dharmagiri Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6352,0,0,0
+ward_369_final.219,West,27,Srigandada Kaval,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.2429,0,1,0
+ward_369_final.222,Central,58,Chickpete,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6146,0,0,0
+ward_369_final.220,East,31,Kadugodi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.5106,0,1,0
+ward_369_final.223,East,40,Varthur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,9.1542,0,0,1
+ward_369_final.225,West,69,Agrahara Dasarahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5238,0,0,0
+ward_369_final.226,East,36,Bharath Aikya Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.9361,0,0,0
+ward_369_final.227,East,35,Garudachar Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3108,0,0,1
+ward_369_final.260,Central,26,Vannarpet,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5199,1,0,0
+ward_369_final.228,West,86,Vidyaranyanagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3054,1,0,1
+ward_369_final.229,East,37,Kundalahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.6514,0,0,1
+ward_369_final.230,East,34,Kaveri Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.8828,0,1,1
+ward_369_final.231,Central,28,Neelasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2647,0,0,0
+ward_369_final.232,East,22,Mahadevapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.7084,0,2,1
+ward_369_final.261,Central,55,Bhuvaneshwari Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2367,0,0,0
+ward_369_final.233,East,38,Whitefield,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.4516,0,1,3
+ward_369_final.234,South,30,Jakkasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.793,0,1,0
+ward_369_final.235,East,50,Gunjur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,12.7404,0,0,1
+ward_369_final.236,East,13,Rajarajeshwari Temple ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3574,0,0,0
+ward_369_final.237,East,43,Dodda Nekkundi,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.6404,0,0,1
+ward_369_final.238,East,9,Bhattarahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.5659,0,0,0
+ward_369_final.254,West,4,Parvathi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4641,0,0,0
+ward_369_final.239,East,26,Jagadish Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4153,0,0,0
+ward_369_final.258,Central,20,Kodihalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2955,1,0,1
+ward_369_final.240,East,12,Devasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2884,0,0,0
+ward_369_final.241,South,63,Bommanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.885,0,0,1
+ward_369_final.242,East,3,Chellakere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.6738,0,1,1
+ward_369_final.243,West,26,Mallathahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.6192,0,1,0
+ward_369_final.244,East,44,Ashwath Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2723,0,0,0
+ward_369_final.245,East,30,Belathur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,7.6526,0,2,0
+ward_369_final.246,East,48,Panathur,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,8.662,0,0,3
+ward_369_final.247,West,41,Nagapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9685,0,0,0
+ward_369_final.248,East,6,Kalkere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.8427,0,0,0
+ward_369_final.259,Central,29,Austin Town,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4238,0,0,0
+ward_369_final.249,East,7,K Chennasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1215,0,0,1
+ward_369_final.264,Central,1,Ramaswamy Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6996,0,1,0
+ward_369_final.251,East,24,Vignananagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.3274,0,0,1
+ward_369_final.252,Central,46,Cheluvadi Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.216,0,1,2
+ward_369_final.253,Central,43,Devaraj Urs Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5331,0,0,0
+ward_369_final.255,West,15,Byadarahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.1579,0,0,0
+ward_369_final.256,Central,5,Shivajinagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1628,0,0,1
+ward_369_final.257,Central,23,Jogpalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0888,1,0,2
+ward_369_final.262,Central,14,Nagavarapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9624,0,0,0
+ward_369_final.263,West,60,Prakash Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3969,0,0,1
+ward_369_final.266,Central,35,Hombegowda Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9618,2,2,0
+ward_369_final.267,Central,7,K Kamaraj Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9848,0,1,1
+ward_369_final.268,Central,40,Ashoka Pillar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5471,0,0,1
+ward_369_final.269,Central,37,BHEL Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0588,1,0,1
+ward_369_final.270,Central,45,K.R Market,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.735,0,0,0
+ward_369_final.271,West,23,Rajarajeshwari Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.1299,2,2,8
+ward_369_final.279,Central,6,Bharathi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3363,0,0,0
+ward_369_final.272,Central,22,Domluru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.1559,1,0,0
+ward_369_final.273,Central,60,Seshadripuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3834,1,0,2
+ward_369_final.274,Central,39,Venkat Reddy Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2023,1,0,1
+ward_369_final.275,Central,25,Ashokanagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,3.926,2,0,2
+ward_369_final.287,West,97,Srinivasa Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.428,1,0,0
+ward_369_final.276,West,70,Dr Rajkumar Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9836,1,0,1
+ward_369_final.305,West,52,Kodandarampura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.501,0,0,0
+ward_369_final.277,West,14,Herohalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4963,0,0,1
+ward_369_final.278,West,59,Bandi Reddy Circle Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2588,0,0,0
+ward_369_final.310,West,12,Andrahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.5831,0,0,0
+ward_369_final.280,West,82,Attigupe,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8506,0,0,0
+ward_369_final.281,Central,61,Dattatreya Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4983,0,0,2
+ward_369_final.282,West,89,Bapuji Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3486,0,0,1
+ward_369_final.283,West,80,Chandra Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6738,0,0,0
+ward_369_final.284,West,95,Swamy Vivekananda Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5216,0,0,0
+ward_369_final.285,Central,42,Sunkenahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.5678,0,0,0
+ward_369_final.286,Central,32,SilverJubilee Park Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6265,1,0,3
+ward_369_final.288,West,83,Hampi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8997,0,0,0
+ward_369_final.289,West,63,Rajajinagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8793,0,0,0
+ward_369_final.290,West,21,Kengeri,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,6.1001,0,2,4
+ward_369_final.318,West,5,Rajeshwarinagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4708,0,0,0
+ward_369_final.291,West,68,Kamakshipalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6686,0,0,0
+ward_369_final.292,Central,44,Chamarajpet,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8872,0,0,2
+ward_369_final.293,Central,15,Indiranagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.9832,1,2,0
+ward_369_final.298,Central,3,Vasanth Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9458,0,0,0
+ward_369_final.294,West,19,Shivanapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.683,0,0,0
+ward_369_final.299,West,56,Gayathri Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4383,0,0,0
+ward_369_final.295,West,92,Muneshwara Block,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6348,0,2,0
+ward_369_final.296,Central,18,G.M Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8383,0,0,0
+ward_369_final.297,West,18,Kengal Hanumanthaiah West,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.3269,0,0,0
+ward_369_final.300,West,55,Subramanyanagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8296,0,0,0
+ward_369_final.303,Central,16,New Thippasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9802,1,0,0
+ward_369_final.301,West,13,Nada prabhu Kempegowda Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.2108,0,3,1
+ward_369_final.304,West,24,Jnana Bharathi Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,6.6166,0,2,0
+ward_369_final.302,Central,21,Konena Agrahara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4797,1,1,0
+ward_369_final.306,Central,2,Jayamahal,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4232,2,3,0
+ward_369_final.307,Central,59,Nehru Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.8004,2,0,0
+ward_369_final.308,West,16,Ullal,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,5.5843,0,0,3
+ward_369_final.309,West,64,Shivanagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2936,0,1,0
+ward_369_final.311,West,90,Krishnadevaraya ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4752,2,1,0
+ward_369_final.312,North,40,Shakthi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3335,0,0,0
+ward_369_final.313,West,10,Sunkadakatte,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7699,0,0,0
+ward_369_final.314,North,27,K.G.Halli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3999,0,1,0
+ward_369_final.315,West,51,Rajamahal,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4373,1,0,0
+ward_369_final.316,West,2,Chokkasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0898,0,1,0
+ward_369_final.317,West,31,Freedom Fighter Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4977,0,1,0
+ward_369_final.319,North,31,Kalyan Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.456,1,0,0
+ward_369_final.321,West,112,Hosakerehalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6473,0,0,1
+ward_369_final.320,West,11,Dodda Bidarakallu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.2406,0,2,2
+ward_369_final.322,West,32,Laggere,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5112,0,0,0
+ward_369_final.323,West,100,Srinagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.2926,0,0,0
+ward_369_final.324,West,74,Pattegar Palya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4231,0,0,0
+ward_369_final.325,North,26,Samadhana Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5733,0,1,0
+ward_369_final.326,West,96,Kathriguppe,2025-12 (source metadata),Supplied NOTF GBA ward dataset,True,1.0083,0,0,0
+ward_369_final.327,West,17,Nagadevanahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.4833,0,0,0
+ward_369_final.331,West,99,T.R Shamanna Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3504,0,0,0
+ward_369_final.328,West,103,N.R Colony,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0566,0,0,0
+ward_369_final.329,West,104,Thyagarajnagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4244,0,0,0
+ward_369_final.330,West,105,Yediyuru,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.0396,0,0,0
+ward_369_final.332,West,101,Kempambudhi Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.603,0,0,2
+ward_369_final.333,West,111,Ittamadu,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4587,0,0,1
+ward_369_final.351,West,75,Marenahalli West,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4862,0,0,0
+ward_369_final.334,West,109,Kamakya Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9464,0,0,0
+ward_369_final.335,West,110,Chikkalasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.386,0,0,0
+ward_369_final.336,West,106,Devagiri Temple Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8469,0,0,0
+ward_369_final.337,West,108,Ganesh Mandira Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4329,0,0,0
+ward_369_final.338,West,76,Moodalapalya,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4017,0,0,1
+ward_369_final.355,West,53,Malleshwaram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.1391,0,0,2
+ward_369_final.339,West,91,Gali Anjaneya Temple Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7749,1,1,2
+ward_369_final.340,West,40,Mahalakshmipuram,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5222,0,0,0
+ward_369_final.341,West,30,Kempegowda Layout,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6339,0,0,2
+ward_369_final.356,West,62,Rama Mandira,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6616,0,1,1
+ward_369_final.342,West,43,Kethamaranahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.4369,0,0,0
+ward_369_final.343,West,1,Nagasandra,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.9112,0,1,1
+ward_369_final.344,West,45,Shakthi Ganapathi Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.3934,0,0,0
+ward_369_final.345,West,78,Anubhava Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6187,0,0,0
+ward_369_final.346,West,94,Deepanjali Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7732,0,1,2
+ward_369_final.347,West,84,Hosahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.6284,0,0,0
+ward_369_final.348,West,6,Shivapura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,2.6824,1,1,0
+ward_369_final.349,West,42,Raja Mayura Varma Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4789,0,0,4
+ward_369_final.350,West,44,Shankar Mutt,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4991,0,0,0
+ward_369_final.352,West,36,Nalwadi Krishnaraja Wadiyar Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.7868,0,1,0
+ward_369_final.353,West,37,Dr. Puneeth Rajkumar Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5598,0,0,0
+ward_369_final.354,West,85,Adi Chunchanagiri Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7058,0,0,1
+ward_369_final.357,West,67,Basaveshwara Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.869,0,1,0
+ward_369_final.358,West,39,Jai Maruthi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9091,0,0,5
+ward_369_final.359,West,46,Kamalanagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4557,0,0,0
+ward_369_final.360,West,47,Vrishabhavathi Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5904,1,0,1
+ward_369_final.361,West,98,Ashoka Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.7261,1,0,0
+ward_369_final.362,West,8,Hegganahalli,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.8809,0,0,1
+ward_369_final.363,West,50,Sadashiva Nagara,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,4.9699,1,0,0
+ward_369_final.364,Central,48,Azad Nagar,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4065,0,0,0
+ward_369_final.365,Central,56,Gopalpura,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,1.2708,2,0,4
+ward_369_final.366,Central,57,Cottonpete,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.9556,2,1,2
+ward_369_final.367,Central,54,Binnypete,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4771,0,0,0
+ward_369_final.368,Central,47,IPD Salappa Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.4933,1,0,0
+ward_369_final.369,West,61,Da.Ra. Bendre Ward,2025-12 (source metadata),Supplied NOTF GBA ward dataset,False,0.5272,1,1,0

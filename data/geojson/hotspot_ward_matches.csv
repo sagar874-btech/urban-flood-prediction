@@ -1,0 +1,400 @@
+category,name,source_id,source_ward_name,source_ward_number,matched_ward,matched_ward_id,corporation,match_count,source,is_timed_event,longitude,latitude
+flood_prone,Bhadrappa layout,1,,,Rajiv Gandhi Nagar,14,North,1,KSRSAC via OpenCity (supplied KML),False,77.5760195323719,13.0484082909097
+flood_prone,Sampangiram Nagar,2,,,Seshadripuram,60,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5746801037001,12.9936285184412
+flood_prone,KEB Compound Maththikere,3,,,Mathikere,48,West,1,KSRSAC via OpenCity (supplied KML),False,77.5586167901292,13.0362993665224
+flood_prone,Gubbanna Layout,4,,,Da.Ra. Bendre Ward,61,West,1,KSRSAC via OpenCity (supplied KML),False,77.5556456666107,12.979208530649
+flood_prone,Minerva Mill,5,,,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5644641478985,12.9794524061035
+flood_prone,Binny Mill Tank Area,6,,,Cottonpete,57,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5680827922834,12.9687461731971
+flood_prone,Binny Mill Tank Area,7,,,Cottonpete,57,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5717029034626,12.9742403689976
+flood_prone,Kamakshipalya Tank Slum Area,8,,,Vrishabhavathi Nagar,47,West,1,KSRSAC via OpenCity (supplied KML),False,77.5270908138867,12.9886834477827
+flood_prone,Shivananda circle_Railway under pass,9,,,Nehru Nagar,59,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5778290177912,12.9877884559723
+flood_prone,Okalipuram Junction,10,,,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5689299545501,12.9826870750483
+flood_prone,Mekhri circle,11,,,Sadashiva Nagara,50,West,1,KSRSAC via OpenCity (supplied KML),False,77.5837934475058,13.0169907396307
+flood_prone,Railway underbridge near Kino theatre,12,,,Nehru Nagar,59,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5748676833932,12.9845070969248
+flood_prone,Jagajeevan ram nagar,13,,,Padarayanapura,52,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5506791839937,12.9655880581422
+flood_prone,Padarayan pura,14,,,Padarayanapura,52,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5496064708584,12.9645626214676
+flood_prone,Cotton pete,15,,,IPD Salappa Ward,47,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5654467948301,12.9666850889455
+flood_prone,City Market Area,16,,,Dharmaraya Swamy Temple Ward,33,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5841381432569,12.9652646790215
+flood_prone,Jayanagar 3rd Block LIC Colony,17,,,Byrasandra,7,South,1,KSRSAC via OpenCity (supplied KML),False,77.5895308406719,12.9297680655436
+flood_prone,Krishnappa Garden behind Byrasandra Tank D/s,18,,,BHEL Ward,37,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5984756164525,12.9299432220019
+flood_prone,Wilson Garden Area up to Bannerghatta Road,19,,,Hombegowda Nagara,35,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5971767211248,12.94803361376
+flood_prone,Arekempannahalli Area,20,,,Venkat Reddy Nagara,39,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5931066062809,12.9462654306049
+flood_prone,Marehahalli Tank,21,,,Marenahalli South,13,South,1,KSRSAC via OpenCity (supplied KML),False,77.5884362542258,12.9153014272189
+flood_prone,Bismillanagar – Agencies,22,,,N.A.L Layout,9,South,1,KSRSAC via OpenCity (supplied KML),False,77.6021990381511,12.9258533949181
+flood_prone,Ejipura,23,,,Sri Lakshmi Devi Ward,27,South,1,KSRSAC via OpenCity (supplied KML),False,77.6308201304403,12.938392303162
+flood_prone,Koramangala Slum,24,,,Kormangala East,28,South,1,KSRSAC via OpenCity (supplied KML),False,77.6279742060404,12.9248172689016
+flood_prone,Cholurpalya,25,,,Vidyaranyanagara,86,West,1,KSRSAC via OpenCity (supplied KML),False,77.549050659257,12.9720098012112
+flood_prone,Bapujinagar,26,,,Krishnadevaraya ward,90,West,1,KSRSAC via OpenCity (supplied KML),False,77.5397292977655,12.9567706596381
+flood_prone,Sanjaya Gandhi Slum Area,27,,,Tilak Nagara,8,South,1,KSRSAC via OpenCity (supplied KML),False,77.5924590296566,12.9272333443431
+flood_prone,NGV to HSR Layout,28,,,National Games Village,25,South,1,KSRSAC via OpenCity (supplied KML),False,77.6201472893617,12.9485540001667
+flood_prone,Shanthi Nagar,29,,,Hombegowda Nagara,35,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5932394856098,12.9542588171904
+flood_prone,Vidyapeeta circle,30,,,Ashoka Nagara,98,West,1,KSRSAC via OpenCity (supplied KML),False,77.560866420845,12.9333959675497
+flood_prone,Srinvas nagar,31,,,Srinivasa Nagara,97,West,1,KSRSAC via OpenCity (supplied KML),False,77.5547781949542,12.9355822257389
+flood_prone,KH Road,32,,,SilverJubilee Park Ward,32,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5920319676972,12.9554637045861
+flood_prone,Magadi Police station,33,,,Dr Rajkumar Ward,70,West,1,KSRSAC via OpenCity (supplied KML),False,77.5515100928131,12.9744908364828
+flood_prone,RPC layout,34,,,Krishnadevaraya ward,90,West,1,KSRSAC via OpenCity (supplied KML),False,77.5378980802288,12.9627817776568
+flood_prone,Ghali Anjaneya temple road,35,,,Gali Anjaneya Temple Ward,91,West,1,KSRSAC via OpenCity (supplied KML),False,77.5412892455988,12.9527270765932
+flood_prone,Brindavananagar below Matthikere Tank Market,36,,,Brundavana Nagara,62,North,1,KSRSAC via OpenCity (supplied KML),False,77.5551490591783,13.0348090486984
+flood_prone,Shankarappa Garden Gopalapura,37,,,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5230110502165,12.9216713081842
+flood_prone,Kamakshipalya Tank Slum Area,38,,,Kottegepalya,28,West,1,KSRSAC via OpenCity (supplied KML),False,77.5220423616625,12.9928063456362
+flood_prone,Yeshwanthpur Railway station,39,,,Goraguntepalya,35,West,1,KSRSAC via OpenCity (supplied KML),False,77.5503772276235,13.0237767512959
+flood_prone,BEML Layout in RR Nagar,40,,,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5196606016522,12.9077359056874
+flood_prone,Nayandahalli,41,,,Bangarappa Nagara,22,West,1,KSRSAC via OpenCity (supplied KML),False,77.5247623890697,12.9410926623963
+flood_prone,Kengeri Yellamma temple,42,,,Kengeri Kote ward,20,West,1,KSRSAC via OpenCity (supplied KML),False,77.4827357145787,12.8989117811536
+flood_prone,"Bhovi Colony, near Sane Guruvanahalli Tank",43,,,Ramamurthy Nagara,15,East,1,KSRSAC via OpenCity (supplied KML),False,77.6762073762645,13.0120970535359
+flood_prone,HAL Airport Road,44,,,Vibhootipura,27,East,1,KSRSAC via OpenCity (supplied KML),False,77.6822640125691,12.9545043770751
+flood_prone,Sulthan Palya Main Road,45,,,Manorayanapalya,51,North,1,KSRSAC via OpenCity (supplied KML),False,77.6047832157688,13.029909094329
+flood_prone,Pillappa Garden – Agencies,46,,,Ganganagar,55,North,1,KSRSAC via OpenCity (supplied KML),False,77.5911778338861,13.0259073108735
+flood_prone,Anandanagara,47,,,Hebbal,56,North,1,KSRSAC via OpenCity (supplied KML),False,77.5913121170567,13.0313282901683
+flood_prone,"Miller Tank,",48,,,Jayamahal,2,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5980641442409,12.9919937964763
+flood_prone,"Miller Tank,  Chinnappa Garden",49,,,Jayamahal,2,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6029722401728,13.0022055362563
+flood_prone,Saraswathipuram – Jogu Palya,50,,,Jogpalya,23,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6328895046426,12.9723832240064
+flood_prone,K R Garden,51,,,Konena Agrahara,21,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6561560190804,12.9540152394115
+flood_prone,Rudrappa Garden,52,,,Vannarpet,26,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6179956694604,12.9599637430321
+flood_prone,TV tower-Jaymahal extension,53,,,Rajamahal,51,West,1,KSRSAC via OpenCity (supplied KML),False,77.5919039680898,13.0080769194141
+flood_prone,hotel Chalukya Junction,54,,,Sampangirama Nagar,4,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5881613485635,12.9844988501416
+flood_prone,Dommlur,55,,,Domluru,22,Central,1,KSRSAC via OpenCity (supplied KML),False,77.638739052261,12.9609332364794
+flood_prone,Ulsoor,56,,,Hoysala Nagara Central,9,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6239676660707,12.9819583642869
+flood_prone,DJ Halli,57,,,Doddanna Nagar,44,North,1,KSRSAC via OpenCity (supplied KML),False,77.6102881503737,13.0092675390655
+flood_prone,KR circle Underpass,58,,,Sampangirama Nagar,4,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5873230437196,12.9754291432402
+flood_prone,"Ashok Nagar
+,museum road",59,,,Ashokanagar,25,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6047966021774,12.9707756363863
+flood_prone,UB city  road,60,,,Ashokanagar,25,Central,1,KSRSAC via OpenCity (supplied KML),False,77.596618073961,12.9713287895918
+flood_prone,New Thippasandra,61,,,New Thippasandra,16,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6541428920762,12.9720323148392
+flood_prone,Cox town,62,,,Cox Town,10,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6234084406428,12.9954416110413
+flood_prone,Thippasandra,63,,,Indiranagar,15,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6468109190841,12.9737073498141
+flood_prone,Indiranagar 80ft road,64,,,Kodihalli,20,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6477438290099,12.9688733328378
+flood_prone,Pulakeshinagara,65,,,Pulakeshi Nagar,47,North,1,KSRSAC via OpenCity (supplied KML),False,77.6099036344411,12.9968405532487
+flood_prone,Banaswadi,66,,,Kalyan Nagar,31,North,1,KSRSAC via OpenCity (supplied KML),False,77.6471286288786,13.0119037874296
+flood_prone,Sarjapur road,67,,,Shivapura,6,West,1,KSRSAC via OpenCity (supplied KML),False,77.4993792626398,13.0065860880774
+flood_prone,NGV to HSR Layout,68,,,Agara,71,South,1,KSRSAC via OpenCity (supplied KML),False,77.647667755358,12.9067696947654
+flood_prone,Kallena Agrahara in Arekere,69,,,Yelenahalli,37,South,1,KSRSAC via OpenCity (supplied KML),False,77.5935020858486,12.8709701779312
+flood_prone,RR Layout in Arekere & Hulimavu junction,70,,,Arakere,58,South,1,KSRSAC via OpenCity (supplied KML),False,77.5965807107272,12.8842403779908
+low_lying,"Gurudarshan Layout,Near Doddabommasandra",1,,,Vidyaranyapura,10,North,1,KSRSAC via OpenCity (supplied KML),False,77.5593241390377,13.0715371271425
+low_lying,Devi Nagara,2,,,Kodigehalli,13,North,1,KSRSAC via OpenCity (supplied KML),False,77.5730246337936,13.0520729036575
+low_lying,JRD Tata Nagar,3,,,Kodigehalli,13,North,1,KSRSAC via OpenCity (supplied KML),False,77.573363637155,13.0552790788261
+low_lying,"Bhadrappa Layout, Nagashettihalli",4,,,Kodigehalli,13,North,1,KSRSAC via OpenCity (supplied KML),False,77.5739608091609,13.0486685553505
+low_lying,Someshwara Nagar,5,,,Yelahanka Satellite Town,5,North,1,KSRSAC via OpenCity (supplied KML),False,77.5792967997007,13.0923268027641
+low_lying,EWS working colony 3rd stage,6,,,Nyayanga Badavane,4,North,1,KSRSAC via OpenCity (supplied KML),False,77.5824405738244,13.0935430976927
+low_lying,"Attur, Near Dairy Circle",7,,,Doddabettahalli,6,North,1,KSRSAC via OpenCity (supplied KML),False,77.5689946485051,13.107284706071
+low_lying,"Balaji Layout, Near Tata Nagar",8,,,Rajiv Gandhi Nagar,14,North,1,KSRSAC via OpenCity (supplied KML),False,77.576471832231,13.05400991038
+low_lying,"Shankrappa Layout,MAruthi nagar",9,,,Aerocity,2,North,1,KSRSAC via OpenCity (supplied KML),False,77.6051141303453,13.1036621250704
+low_lying,Kempapura,10,,,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.6048096524019,13.0484853586708
+low_lying,Mariyanna Palya,11,,,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.6153719042868,13.0513188409369
+low_lying,"Telecom layout,Ashwathnagar",12,,,Thanisandra,19,North,1,KSRSAC via OpenCity (supplied KML),False,77.6346562236285,13.0558438602303
+low_lying,Sanguruvanahalli,13,,,Basaveshwara Nagara,67,West,1,KSRSAC via OpenCity (supplied KML),False,77.5408666666729,12.9908666662383
+low_lying,"8TH CROSS 6TH BLOCK SANKARAPPA GARDEN ,RAJAJINAGAR",14,,,Rama Mandira,62,West,1,KSRSAC via OpenCity (supplied KML),False,77.5525326297742,12.9813991521908
+low_lying,BHAKSHI GARDEN,15,,,Cottonpete,57,Central,1,KSRSAC via OpenCity (supplied KML),False,77.566054909962,12.9684298800879
+low_lying,SANJEEVAPPA GARDEN,16,,,Brundavana Nagara,62,North,1,KSRSAC via OpenCity (supplied KML),False,77.5588053181909,13.0282233491054
+low_lying,"NAGANNA NAGAR,NEAR BINNIY MILL ROAD",17,,,Cheluvadi Palya,46,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5687506218599,12.9670968958218
+low_lying,KANTEERAVA NAGARA,18,,,Nalwadi Krishnaraja Wadiyar Ward,36,West,1,KSRSAC via OpenCity (supplied KML),False,77.5415463996097,13.0196048115791
+low_lying,KAMALANAGAR,19,,,Subedarpalya,54,West,1,KSRSAC via OpenCity (supplied KML),False,77.5578611429665,13.0226867408992
+low_lying,12th  cross gubbanalayout industrial area,20,,,Da.Ra. Bendre Ward,61,West,1,KSRSAC via OpenCity (supplied KML),False,77.5555462012644,12.9787048562282
+low_lying,SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI,21,,,Nagarbhavi,79,West,1,KSRSAC via OpenCity (supplied KML),False,77.5263786003369,12.9507786914149
+low_lying,"14TH CROSS P&T COLONY,CHOLARPALYA",22,,,Shivanagara,64,West,1,KSRSAC via OpenCity (supplied KML),False,77.5477410304143,12.9913230396652
+low_lying,"1ST MAIN 8TH CROSS N.R.GARDEN,CHOLARPALYA",23,,,Sane Guruvana Halli,66,West,1,KSRSAC via OpenCity (supplied KML),False,77.5435531792751,12.9929410729399
+low_lying,MUDALPALYA,24,,,Nandini Layout,38,West,1,KSRSAC via OpenCity (supplied KML),False,77.5313868890026,13.014326605879
+low_lying,"METRO LAYOUT-WARD NO 131,NEAR NAYANDHALLI",25,,,Maruthi Mandira Ward,77,West,1,KSRSAC via OpenCity (supplied KML),False,77.530223812323,12.9654374195325
+low_lying,bismillanagar,26,,,N.A.L Layout,9,South,1,KSRSAC via OpenCity (supplied KML),False,77.6031109926665,12.9269520831511
+low_lying,rudrappa garden,27,,,Muneshwara Block,92,West,1,KSRSAC via OpenCity (supplied KML),False,77.5475717608872,12.9563239937434
+low_lying,samrudhinagar,28,,,Muneshwara Block,92,West,1,KSRSAC via OpenCity (supplied KML),False,77.5468931526243,12.9526248968046
+low_lying,silkboardjunction,29,,,Kane Muneshwara Ward,5,South,1,KSRSAC via OpenCity (supplied KML),False,77.5598718344172,12.8966741990632
+low_lying,SARVABHOUMA NAGAR-WARD NO 131 NAYANDHALLI,30,,,Nagarbhavi,79,West,1,KSRSAC via OpenCity (supplied KML),False,77.5263786003369,12.9507786914149
+low_lying,SOMESHWARA COLONY NEAR SILK BOARD JUNCTION,31,,,Viswamanava Kuvempu Ward,18,South,1,KSRSAC via OpenCity (supplied KML),False,77.6159962568356,12.9155182467913
+low_lying,"MARUTHI NAGAR, SANKRAPPA LAYOUT",32,,,Jakkasandra,30,South,1,KSRSAC via OpenCity (supplied KML),False,77.628961332382,12.9178430901315
+low_lying,"VENKATAREDDY NAGAR,SIDDAPURA",33,,,Hombegowda Nagara,35,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5965047621556,12.9487522566802
+low_lying,"VITTALA NAGAR , NEAR KEMPEGOWDANAGAR",34,,,Gali Anjaneya Temple Ward,91,West,1,KSRSAC via OpenCity (supplied KML),False,77.5422852024616,12.9531080573237
+low_lying,"MARUTHI NAGARA ,NEAR BAPUJI NAGARA",35,,,Krishnadevaraya ward,90,West,1,KSRSAC via OpenCity (supplied KML),False,77.538395591297,12.9554968119099
+low_lying,"RANGANATHA LAYOUT,BHEL CIRCLE",36,,,Deepanjali Nagara,94,West,1,KSRSAC via OpenCity (supplied KML),False,77.5353843832805,12.9475113405221
+low_lying,PWD QUARTERS NEAR WISLSON GARDEN,37,,,Hombegowda Nagara,35,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5979684702579,12.9485943903588
+low_lying,ASHWINI LAYOUT,38,,,Sri Lakshmi Devi Ward,27,South,1,KSRSAC via OpenCity (supplied KML),False,77.6291898267498,12.9405389984356
+low_lying,EJIPURA,39,,,Ejipura,26,South,1,KSRSAC via OpenCity (supplied KML),False,77.6272964099633,12.9431092534146
+low_lying,LAKSHMAN RAO NAGARA,40,,,A Adugodi,24,South,1,KSRSAC via OpenCity (supplied KML),False,77.6146833451546,12.9490792579336
+low_lying,"Kengunta,Near Mallathalli",41,,,Mallathahalli,26,West,1,KSRSAC via OpenCity (supplied KML),False,77.499259070136,12.9592538035114
+low_lying,Sri Hari layout,42,,,Jnana Bharathi Ward,24,West,1,KSRSAC via OpenCity (supplied KML),False,77.4941712244285,12.9574379990271
+low_lying,Near Vidyanikethan School,43,,,Jnana Bharathi Ward,24,West,1,KSRSAC via OpenCity (supplied KML),False,77.4886975317529,12.9560321588592
+low_lying,"Vinayaka Layout,Near Nagarabhavi",44,,,Vinayaka Layout,25,West,1,KSRSAC via OpenCity (supplied KML),False,77.5148894417433,12.9647878349789
+low_lying,Bandemata-Near Kengeri,45,,,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.4885216619697,12.9131382566425
+low_lying,"Janapriya Apartments,Near Rajarajeshwari Temple",46,,,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5089051560258,12.9276328453853
+low_lying,Kenchenahalli,47,,,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.5094453240125,12.9304723356581
+low_lying,"Shivanna Layout,Near Halagevaddarahalli",48,,,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5190201065997,12.9204643601057
+low_lying,BRINDAVAN NAGAR,49,,,Brundavana Nagara,62,North,1,KSRSAC via OpenCity (supplied KML),False,77.5545798971634,13.0346251587191
+low_lying,CHICKKABIDRIKAL,50,,,Dodda Bidarakallu,11,West,1,KSRSAC via OpenCity (supplied KML),False,77.4905174317657,13.0445656358456
+low_lying,"ANJANA NAGARA ,NEAR ANJANEYA TEMPLE (WARD NO 72)",51,,,Nada prabhu Kempegowda Nagara,13,West,1,KSRSAC via OpenCity (supplied KML),False,77.4819589559286,12.9886740252605
+low_lying,"BYRAVESHWARA NAGARA , HAGGANAHALLI",52,,,Srigandada Kaval,27,West,1,KSRSAC via OpenCity (supplied KML),False,77.5042014204633,12.9893216008603
+low_lying,"CHOWDESHWARINAGAR,RAJIV GANDHI CIRCLE ,LAGGERE",53,,,Freedom Fighter Ward,31,West,1,KSRSAC via OpenCity (supplied KML),False,77.5269523740393,13.0097106932318
+low_lying,KALIKA NAGARA MAIN ROAD (WARD NO 41),54,,,Nada prabhu Kempegowda Nagara,13,West,1,KSRSAC via OpenCity (supplied KML),False,77.4919584197319,13.0099364369115
+low_lying,KOTTIGEPALYA,55,,,Kottegepalya,28,West,1,KSRSAC via OpenCity (supplied KML),False,77.5120418872617,12.9859703230919
+low_lying,RUKMINI NAGARA NEAR MAGADI ROAD (WARD NO 73),56,,,Dodda Bidarakallu,11,West,1,KSRSAC via OpenCity (supplied KML),False,77.4938813384294,13.0415863390777
+low_lying,SHIVANANDANAGARA,57,,,Nada prabhu Kempegowda Nagara,13,West,1,KSRSAC via OpenCity (supplied KML),False,77.4951423539782,13.0067812943811
+low_lying,KALLAPA LAYOUT NEAR BASAVANAGARA,58,,,Sangama Ward,23,East,1,KSRSAC via OpenCity (supplied KML),False,77.68690014911,12.9678401398011
+low_lying,TALA KAVERI LAYOUT NEAR HAL AIRPORT,59,,,Sangama Ward,23,East,1,KSRSAC via OpenCity (supplied KML),False,77.6862077155083,12.9604936418399
+low_lying,SJR DENTAL COLLEGE MAIN ROAD,60,,,Munnenkolalu,41,East,1,KSRSAC via OpenCity (supplied KML),False,77.7030290587202,12.948995700582
+low_lying,GANDHIPURAM NEAR WHITE FIELD,61,,,Whitefield,38,East,1,KSRSAC via OpenCity (supplied KML),False,77.7559353478791,12.9713155689837
+low_lying,UDAYANAGARA NEAR A NARAYANPURA,62,,,Mahadevapura,22,East,1,KSRSAC via OpenCity (supplied KML),False,77.6755986418536,12.9900814783436
+low_lying,PAI LAYOUT,63,,,K.S. Nissar Ahmed Ward,19,East,1,KSRSAC via OpenCity (supplied KML),False,77.6688288350888,12.9914150366501
+low_lying,CHINAPPA LAYOUT,64,,,Mahadevapura,22,East,1,KSRSAC via OpenCity (supplied KML),False,77.6855870790913,12.9853658544149
+low_lying,GARUDACHARPLAYA BASAVANAGARA,65,,,Kaveri Nagara,34,East,1,KSRSAC via OpenCity (supplied KML),False,77.7194865485595,12.9866177680058
+low_lying,PASTTANDUR AGRAHARA NEAR ITPL,66,,,S.M Krishna Ward,33,East,1,KSRSAC via OpenCity (supplied KML),False,77.7350766808123,12.9749466444273
+low_lying,SAI BABA ASHRAM KADUGODI,67,,,Belathur,30,East,1,KSRSAC via OpenCity (supplied KML),False,77.7541586165213,13.0015538942678
+low_lying,PATTALAMMA LAYOUT NEAR KADUGODI,68,,,Belathur,30,East,1,KSRSAC via OpenCity (supplied KML),False,77.7590733023577,12.9988285462643
+low_lying,SIDDHARTHA LAYOUT KADUGODI,69,,,Kadugodi,31,East,1,KSRSAC via OpenCity (supplied KML),False,77.7631919179187,12.9970066317567
+low_lying,TRIVENI NAGAR NEAR KR PURAM,70,,,Basavanapura,10,East,1,KSRSAC via OpenCity (supplied KML),False,77.7199022142409,13.023151384561
+low_lying,"KRISHNANAGARA , NEAR CHIKKADEVSANDRA",71,,,Krishnanagar,11,East,1,KSRSAC via OpenCity (supplied KML),False,77.7065480462501,13.0053442229902
+low_lying,VINAYAKA LAYOUT NEAR BASAVANAPURA MAIN ROAD,72,,,Basavanapura,10,East,1,KSRSAC via OpenCity (supplied KML),False,77.7066730094247,13.0142993398719
+low_lying,HOYSALANAGARA KR PURA,73,,,Hoysala Nagara East,5,East,1,KSRSAC via OpenCity (supplied KML),False,77.6659831346454,13.0172434237938
+low_lying,RR LAYOUT  NEAR VIJNANAPURA,74,,,Ramamurthy Nagara,15,East,1,KSRSAC via OpenCity (supplied KML),False,77.6758085923833,13.0115014743169
+low_lying,DR AMBEDKAR NAGAR NEAR VIJNANAPURA,75,,,Anandapura,8,East,1,KSRSAC via OpenCity (supplied KML),False,77.6866487764669,13.0151964152723
+low_lying,"ABBAREDDY LAYOUT ,VIJNANA NAGARA",76,,,Sangama Ward,23,East,1,KSRSAC via OpenCity (supplied KML),False,77.6808290469289,12.9803526268145
+low_lying,"Vaddara palya, Near Hennur Bande",77,,,Chellakere,3,East,1,KSRSAC via OpenCity (supplied KML),False,77.6443741089786,13.040109608308
+low_lying,BHUVANESHWARI NAGARA WARD NO 15,78,,,Chokkasandra,2,West,1,KSRSAC via OpenCity (supplied KML),False,77.5079819461216,13.0429792423788
+low_lying,BAGALKUNTE( L NARSIMHAYA LAYOUT),79,,,Bagalagunte,69,North,1,KSRSAC via OpenCity (supplied KML),False,77.5030166638335,13.0642508306955
+low_lying,KEMPEGOWDANAGAR,80,,,Nele Maheshwaramma Temple Ward,71,North,1,KSRSAC via OpenCity (supplied KML),False,77.5106455509689,13.0451117355453
+low_lying,NELEGADARANAHALLI,81,,,Nagasandra,1,West,1,KSRSAC via OpenCity (supplied KML),False,77.5021422802449,13.0336315289934
+low_lying,SHIVAPURA KERE NEAR NTTF,82,,,Shivapura,6,West,1,KSRSAC via OpenCity (supplied KML),False,77.5058579547525,13.0260111585721
+low_lying,SHAMPURA SLUM,84,,,Samadhana Nagar,26,North,1,KSRSAC via OpenCity (supplied KML),False,77.6134973249953,13.0228208475321
+low_lying,BASAVANNA NAGARA NEAR KADUGODANAHALLI,85,,,K.G.Halli,27,North,1,KSRSAC via OpenCity (supplied KML),False,77.619731194629,13.0197394058802
+low_lying,"THAMMANA LAYOUT NEAR LINGARAJAPURA,",86,,,Lingarajpura,29,North,1,KSRSAC via OpenCity (supplied KML),False,77.6287575718124,13.0099472299161
+low_lying,MUNIREDDY PALYA,87,,,Ramaswamy Palya,1,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6010257257137,13.0070649025176
+low_lying,CHINAPPA GARDEN,88,,,Jayamahal,2,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6025996341993,13.0029676087343
+low_lying,AMBEDKAR NAGAR NEAR BYAPPANAHALLI,89,,,Indiranagar,15,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6405022618689,12.9880986194854
+low_lying,"BANDAPPA COLONY , NEAR NEW BYAPPANAHALLI",90,,,Indiranagar,15,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6406788155904,12.9843178984092
+low_lying,CAMBRIDGE LAYOUT,91,,,Agaram,24,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6266700833542,12.9732903758183
+low_lying,BHARATHI NAGARA,92,,,K Kamaraj Ward,7,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6114142619749,12.9879213450881
+low_lying,"RAJIV GANDHI COLONY ,NEAR QUEENS ROAD",93,,,Jayamahal,2,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6012056646917,12.9892315908177
+low_lying,MURUGESHPALYA,94,,,Konena Agrahara,21,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6559917414575,12.9561352291091
+low_lying,SRINIVAGILU TANK BED LAYOUT,95,,,Agaram,24,Central,1,KSRSAC via OpenCity (supplied KML),False,77.63672590623,12.9362383124114
+low_lying,SHANTHI NAGARA,96,,,Shanthinagar,31,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5995507450686,12.9564860857783
+low_lying,SAMPANGI RAMA NAGARA,97,,,Sampangirama Nagar,4,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5922263953977,12.9729386784169
+low_lying,SEETHAPPA LAYOUT NEAR RABINDRANATH TAGORE LAYOUT,98,,,Dinnur,50,North,1,KSRSAC via OpenCity (supplied KML),False,77.6037671559015,13.0338719413767
+low_lying,BAMBOO BAZAR,99,,,Jayamahal,2,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6038238812386,12.9926509102014
+low_lying,munireddypalya anekappa block,100,,,Jaya Chamarajendra Nagara,49,North,1,KSRSAC via OpenCity (supplied KML),False,77.5944385482952,13.0131255526489
+low_lying,SHANKAR NAGAR,101,,,Geddalahalli,59,North,1,KSRSAC via OpenCity (supplied KML),False,77.5711870842795,13.0311184601201
+low_lying,"Govindapura,Nesar Nagavara",102,,,Govindapura,25,North,1,KSRSAC via OpenCity (supplied KML),False,77.6150247006031,13.0336836305647
+low_lying,ILLIYAS NAGAR KUMARSWAMY LAYOUT,103,,,Chandranagara,47,South,1,KSRSAC via OpenCity (supplied KML),False,77.5697855769244,12.9058296131737
+low_lying,MUNISUBBAREDDY LAYOUT HONGASANDRA,104,,,Hongasandra,64,South,1,KSRSAC via OpenCity (supplied KML),False,77.6284697894838,12.8989336873366
+low_lying,AMBEDKAR COLONY NEAR HONGASANDRA,105,,,Devarachikkanahalli,62,South,1,KSRSAC via OpenCity (supplied KML),False,77.6281468991609,12.892686607447
+low_lying,MICO LAYOUT,106,,,Vishwapriya Nagara,35,South,1,KSRSAC via OpenCity (supplied KML),False,77.6269561383418,12.887502662661
+low_lying,ROYQAL MERIDIAN LAYOUT,107,,,Beguru,36,South,1,KSRSAC via OpenCity (supplied KML),False,77.6243630245224,12.8875862464811
+low_lying,VISHWA PRIYA NAGARA NEAR BEGUR MAIN RAOD,108,,,Vishwapriya Nagara,35,South,1,KSRSAC via OpenCity (supplied KML),False,77.6290511776546,12.8820505434111
+low_lying,BEGUR KERE AREA,109,,,Beguru,36,South,1,KSRSAC via OpenCity (supplied KML),False,77.624941297316,12.8764046160013
+low_lying,SUBASH NAGARA,110,,,Chikkathoguru,34,South,1,KSRSAC via OpenCity (supplied KML),False,77.6395408230583,12.8698824764384
+low_lying,GARVE BHAVI PALYA,111,,,Bandepalya,67,South,1,KSRSAC via OpenCity (supplied KML),False,77.637980096622,12.8944407153102
+low_lying,PARAPPAN AGRAHARA,112,,,Naganathapura,33,South,1,KSRSAC via OpenCity (supplied KML),False,77.6611585673198,12.880294295714
+low_lying,G K LAYOUT,113,,,Naganathapura,33,South,1,KSRSAC via OpenCity (supplied KML),False,77.6603268039859,12.8736972746511
+low_lying,KUDLU VILLAGE,114,,,Kudlu,32,South,1,KSRSAC via OpenCity (supplied KML),False,77.6575038153887,12.8894267732205
+low_lying,B.T.R GARDEN LAYOUT,115,,,Bandepalya,67,South,1,KSRSAC via OpenCity (supplied KML),False,77.6423639181386,12.8885118028988
+low_lying,RAGHAVENDRA SLUM NEAR LAKSHMI LAYOUT,116,,,Vishwapriya Nagara,35,South,1,KSRSAC via OpenCity (supplied KML),False,77.631708269581,12.89072551613
+low_lying,MUNIREDDY LAYOUT NEAR MANGAMMNAPALYA,117,,,Mangammana Palya,68,South,1,KSRSAC via OpenCity (supplied KML),False,77.6371421706667,12.905056828351
+low_lying,VYSHYA BANK COLONY NEAR AREKERE,118,,,Arakere,58,South,1,KSRSAC via OpenCity (supplied KML),False,77.6042850230189,12.8833498614989
+low_lying,KRISHNA LAYOUT NEAR HULIMAVU KERE,119,,,Hulimavu,57,South,1,KSRSAC via OpenCity (supplied KML),False,77.605805171246,12.8778216573113
+low_lying,BDA LAYOUT,120,,,Doddakammanahalli,38,South,1,KSRSAC via OpenCity (supplied KML),False,77.5914921841584,12.8578442680614
+low_lying,PUTTENHALLI,121,,,Kengal Hanumanthaiah South,54,South,1,KSRSAC via OpenCity (supplied KML),False,77.5849201458667,12.9011915440869
+low_lying,"ASHTA LAKSHMI LAYOUT ,PUTTENHALLI",122,,,Kengal Hanumanthaiah South,54,South,1,KSRSAC via OpenCity (supplied KML),False,77.5866124577705,12.901838949215
+low_lying,GANAPATHPURA NEAR CHUNCHANGHATTA MAIN RAOD,123,,,Bheereshwara Nagar,43,South,1,KSRSAC via OpenCity (supplied KML),False,77.5703904084562,12.8863083535853
+low_lying,HARI NAGAR NEAR KONANKUNTTE,124,,,RBI Layout,42,South,1,KSRSAC via OpenCity (supplied KML),False,77.5752011006453,12.8832966341697
+low_lying,"VITTAL NAGAR NEAR ISRO LAYOUT,UTTARAHALLI",125,,,Uttarahalli,49,South,1,KSRSAC via OpenCity (supplied KML),False,77.5538648525391,12.9026252348706
+low_lying,sanjaynagar,126,,,Sarvabhouma Nagar,50,South,1,KSRSAC via OpenCity (supplied KML),False,77.5450093250347,12.9178341662909
+low_lying,Yelechenahalli,127,,,Yelachenahalli,46,South,1,KSRSAC via OpenCity (supplied KML),False,77.5712721864802,12.9056508417207
+low_lying,Kanakanagar-Near kumaraswamylayout,128,,,Yelachenahalli,46,South,1,KSRSAC via OpenCity (supplied KML),False,77.5717608637709,12.9024803332078
+low_lying,Dorakere,129,,,Uttarahalli,49,South,1,KSRSAC via OpenCity (supplied KML),False,77.5457117499136,12.9033576655262
+flood_vulnerable,Mantri Lake view Appartment Next to Talagattapura Lake,1,Hemmigepura,198,Talagattapura,52,South,1,KSRSAC via OpenCity (supplied KML),False,77.5324350003062,12.867499000001
+flood_vulnerable,Kendriya nagara,2,Hemmigepura,198,Talagattapura,52,South,1,KSRSAC via OpenCity (supplied KML),False,77.5280829995545,12.8717750001904
+flood_vulnerable,Raghuvanahalli,3,Hemmigepura,198,Talagattapura,52,South,1,KSRSAC via OpenCity (supplied KML),False,77.5426940003978,12.8777110000686
+flood_vulnerable,"Balaji Layout, Kanakapura Road",4,Hemmigepura,198,Talagattapura,52,South,1,KSRSAC via OpenCity (supplied KML),False,77.5412729999903,12.877864999889
+flood_vulnerable,Singasandra Country club road,5,Begur,192,Vishwapriya Nagara,35,South,1,KSRSAC via OpenCity (supplied KML),False,77.6374179998471,12.8789069996308
+flood_vulnerable,Someshwara layout Arekere,6,Arakere,193,Hulimavu,57,South,1,KSRSAC via OpenCity (supplied KML),False,77.6040510003254,12.8799690003176
+flood_vulnerable,BDA layout Hulimavu,7,Arakere,193,Hulimavu,57,South,1,KSRSAC via OpenCity (supplied KML),False,77.6039869998664,12.8805180001676
+flood_vulnerable,Kempamma layout RSD Arekere,8,Arakere,193,Hulimavu,57,South,1,KSRSAC via OpenCity (supplied KML),False,77.6044149998363,12.8805860001823
+flood_vulnerable,Hulimavu Sri Lanka colony,9,Arakere,193,Arakere,58,South,1,KSRSAC via OpenCity (supplied KML),False,77.608253000444,12.8817559999585
+flood_vulnerable,Hosur road near Royal Enfield show room,10,Singasandra,191,Kudlu,32,South,1,KSRSAC via OpenCity (supplied KML),False,77.6420749998582,12.8859370001465
+flood_vulnerable,Anugraha layout Billekahalli,11,Bilekhalli,188,Kodi Chikkanahalli,61,South,1,KSRSAC via OpenCity (supplied KML),False,77.611508000245,12.8965700001818
+flood_vulnerable,Doddakannelli,12,Bellandur,150,,,,0,KSRSAC via OpenCity (supplied KML),False,77.6929070003515,12.8978170003302
+flood_vulnerable,Garebhavipalya NH  service road junction,13,Hongasandra,189,Bandepalya,67,South,1,KSRSAC via OpenCity (supplied KML),False,77.6331209998401,12.9009220002675
+flood_vulnerable,Oxford college NH Junction,14,Hongasandra,189,Garvebavi Palya,65,South,1,KSRSAC via OpenCity (supplied KML),False,77.6314429996222,12.9013600001532
+flood_vulnerable,Anugraha layout RSD phase 1,15,Bilekhalli,188,Bilekahalli,60,South,1,KSRSAC via OpenCity (supplied KML),False,77.6112620004318,12.9018859997625
+flood_vulnerable,Dollars Colony JP Nagar,16,JP Nagar,177,J.P Nagar,14,South,1,KSRSAC via OpenCity (supplied KML),False,77.5988530001048,12.9033309997057
+flood_vulnerable,Dollars Colony NS palya (BTM 2nd stage),17,Bilekhalli,188,Bilekahalli,60,South,1,KSRSAC via OpenCity (supplied KML),False,77.6028070002702,12.9044550001162
+flood_vulnerable,Hongasandara Ambedkar Nagar,18,Bommanahalli,175,Bommanahalli,63,South,1,KSRSAC via OpenCity (supplied KML),False,77.6267580001024,12.9047820003245
+flood_vulnerable,NS palya RSD,19,Bilekhalli,188,Bilekahalli,60,South,1,KSRSAC via OpenCity (supplied KML),False,77.6030360002863,12.9049030001327
+flood_vulnerable,HSR sector 2 Garden layout,20,HSR Layout,174,Agara,71,South,1,KSRSAC via OpenCity (supplied KML),False,77.6449330003609,12.909073000038
+flood_vulnerable,HSR 3rd sector lead off drains,21,HSR Layout,174,Agara,71,South,1,KSRSAC via OpenCity (supplied KML),False,77.6415849997452,12.9093590002885
+flood_vulnerable,BEML layout,22,Hemmigepura,198,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.5127089997889,12.9110659996409
+flood_vulnerable,Sector 6 lead off drains surrounding 5th and 9th main,23,HSR Layout,174,HSR Layout,72,South,1,KSRSAC via OpenCity (supplied KML),False,77.6324019996395,12.911655000009
+flood_vulnerable,HSR layout 9th and 5th main,24,HSR Layout,174,HSR Layout,72,South,1,KSRSAC via OpenCity (supplied KML),False,77.6324019996395,12.911655000009
+flood_vulnerable,Navodaya Layout,25,Shakambari Nagar,179,Shakambarinagara,15,South,1,KSRSAC via OpenCity (supplied KML),False,77.574917000122,12.9140560001083
+flood_vulnerable,BTM layout,26,BTM Layout,176,Viswamanava Kuvempu Ward,18,South,1,KSRSAC via OpenCity (supplied KML),False,77.6167499995868,12.9157499999453
+flood_vulnerable,"Near Kapi Katte hotel, BEML Layout, 3rd Stage",27,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5205070003507,12.9157930001939
+flood_vulnerable,Shankarappa Layout to BEML gate,28,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5225559997874,12.9164060001552
+flood_vulnerable,RR nagar BEML 5th stage near Kapi katte hotel,29,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5208829999744,12.9164329997018
+flood_vulnerable,Hosur road Jayadeva flyover to Udupi Garden Signal,30,JP Nagar,177,J.P Nagar,14,South,1,KSRSAC via OpenCity (supplied KML),False,77.599888999588,12.9164720003761
+flood_vulnerable,Silk Board junction,31,Bommanahalli,175,Kodi Chikkanahalli,61,South,1,KSRSAC via OpenCity (supplied KML),False,77.6227219995918,12.9171940003384
+flood_vulnerable,Global Village Joining V Valley at Global Village Property,32,Hemmigepura,198,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.5019910002475,12.918066999854
+flood_vulnerable,Silk Board,33,Jakkasandra,173,Kormangala West,29,South,1,KSRSAC via OpenCity (supplied KML),False,77.6218890001268,12.9186389995745
+flood_vulnerable,Gunjur,34,Varthuru,149,Gunjur,50,East,1,KSRSAC via OpenCity (supplied KML),False,77.7324980001139,12.9210900003641
+flood_vulnerable,Bannerghatta road near Oakyard Apartment,35,Jayanagar East,170,Abdul Kalam Nagar,10,South,1,KSRSAC via OpenCity (supplied KML),False,77.5999439997024,12.9216939998662
+flood_vulnerable,"Heorhalli, Mahadeshwara Nagara",36,Hemmigepura,198,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.5114800003827,12.9222039999469
+flood_vulnerable,Basaveshwara Circle BEML 3rd stage,37,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5185219998343,12.9228170001818
+flood_vulnerable,Gurappanapalya Banneragatta main road,38,Gurappanapalya,171,Abdul Kalam Nagar,10,South,1,KSRSAC via OpenCity (supplied KML),False,77.6004439997076,12.9230000002928
+flood_vulnerable,Gurudutta Layout to Sapthagiri Layout,39,Rajarajeshwari Nagar,160,Bangarappa Nagara,22,West,1,KSRSAC via OpenCity (supplied KML),False,77.5389369996774,12.9232390000653
+flood_vulnerable,Pattanagere main road beside RV college,40,Hemmigepura,198,Kengeri,21,West,1,KSRSAC via OpenCity (supplied KML),False,77.5050029996364,12.9234149999601
+flood_vulnerable,"Near Dattarthraya Temple, Hosakerehalli",41,Hosakerehalli,161,Ittamadu,111,West,1,KSRSAC via OpenCity (supplied KML),False,77.5391330000573,12.9246960001373
+flood_vulnerable,Halagevadeyarahalli lake to Kenchenahalli  lake,42,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5215560001489,12.9248170004001
+flood_vulnerable,Tavarekere Main road,43,Madivala,172,New Tavarekere,19,South,1,KSRSAC via OpenCity (supplied KML),False,77.6090279999762,12.9249439996397
+flood_vulnerable,Bellandur,44,Bellandur,150,Shivanasamudra Ward,49,East,1,KSRSAC via OpenCity (supplied KML),False,77.6781159995721,12.926463999968
+flood_vulnerable,"Jawaregowdana Doddi, Bangarappa Nagara",45,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5203309995722,12.9285690002317
+flood_vulnerable,Sarjapura road,46,Varthuru,149,Panathur,48,East,1,KSRSAC via OpenCity (supplied KML),False,77.7179079998361,12.9287960003197
+flood_vulnerable,Bannerghatta Road near spar super market,47,Suddgunte Palya,152,S.G Palya,22,South,1,KSRSAC via OpenCity (supplied KML),False,77.6010279998388,12.9302500000676
+flood_vulnerable,Near DIAT college,48,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5129919999065,12.9315919998495
+flood_vulnerable,Gulbarga Calony RBI extension,49,Jayanagar,153,BHEL Ward,37,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5939170002161,12.9319170000067
+flood_vulnerable,"Hosakerehalli, near D'souza Nagara",50,Hosakerehalli,161,Hosakerehalli,112,West,1,KSRSAC via OpenCity (supplied KML),False,77.5353230002493,12.9320229995686
+flood_vulnerable,Ideal Homes beside Akkamahadevi choultry,51,Rajarajeshwari Nagar,160,Rajarajeshwari Nagara,23,West,1,KSRSAC via OpenCity (supplied KML),False,77.5168580003841,12.9327910000653
+flood_vulnerable,Byrasandara Fire station,52,Byrasandra,169,Byrasandra,7,South,1,KSRSAC via OpenCity (supplied KML),False,77.5889720000425,12.9329440004321
+flood_vulnerable,Koramangala 4 th block,53,Ejipura,148,Kormangala East,28,South,1,KSRSAC via OpenCity (supplied KML),False,77.6303889996797,12.9338059995997
+flood_vulnerable,ST Bed Koramangala,54,Ejipura,148,Kormangala East,28,South,1,KSRSAC via OpenCity (supplied KML),False,77.6301390003163,12.9347220002171
+flood_vulnerable,Panathur,55,Varthuru,149,Panathur,48,East,1,KSRSAC via OpenCity (supplied KML),False,77.7050130001721,12.9363549996158
+flood_vulnerable,Sony Signal to Maharaja signal in Koramangala,56,Koramangala,151,Sri Lakshmi Devi Ward,27,South,1,KSRSAC via OpenCity (supplied KML),False,77.6264169996428,12.9368889998067
+flood_vulnerable,Varthur police station,57,Varthuru,149,Varthur,40,East,1,KSRSAC via OpenCity (supplied KML),False,77.7468440000649,12.9380780003797
+flood_vulnerable,Ejipura Ashwini layout,58,Ejipura,148,Sri Lakshmi Devi Ward,27,South,1,KSRSAC via OpenCity (supplied KML),False,77.6287500002291,12.9386389997591
+flood_vulnerable,Balagere,59,Varthuru,149,Panathur,48,East,1,KSRSAC via OpenCity (supplied KML),False,77.7231780003678,12.9389319999565
+flood_vulnerable,Sonnenahalli Bridge Upstream  Gollarahatti,60,Ullalu,130,Ullal,16,West,1,KSRSAC via OpenCity (supplied KML),False,77.4829419999122,12.9420450004498
+flood_vulnerable,RV Teachers College,61,Jayanagar,153,Ashoka Pillar,40,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5814719998392,12.943583000005
+flood_vulnerable,Nayandahalli and near Railway track,62,Nayandahalli,131,Nayanda Halli,81,West,1,KSRSAC via OpenCity (supplied KML),False,77.525586000155,12.944652999721
+flood_vulnerable,Ranganatha Colony,63,Deepanjali Nagar,158,Deepanjali Nagara,94,West,1,KSRSAC via OpenCity (supplied KML),False,77.5350700000603,12.9453019997598
+flood_vulnerable,"Nayandahalli Junction, Mysore road",64,Deepanjali Nagar,158,Deepanjali Nagara,94,West,1,KSRSAC via OpenCity (supplied KML),False,77.5289369997109,12.9454799999144
+flood_vulnerable,Siddpapura gate,65,Siddapura,144,Venkat Reddy Nagara,39,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5896389996749,12.9463060000123
+flood_vulnerable,Kempegowda Nagar,66,Hanumanth Nagar,155,Kempambudhi Ward,101,West,1,KSRSAC via OpenCity (supplied KML),False,77.5633780004369,12.9472350000525
+flood_vulnerable,Anjanappa Layout to Kempegowda Nagara,67,Hanumanth Nagar,155,Kempambudhi Ward,101,West,1,KSRSAC via OpenCity (supplied KML),False,77.5633749999135,12.9473279997002
+flood_vulnerable,Rajendra Nagar slum opp KPWD quarters,68,Nilasandra,116,Ambedkarnagar,27,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6191940003729,12.9478609998277
+flood_vulnerable,Vinayaka layout,69,Ullalu,130,Ullal,16,West,1,KSRSAC via OpenCity (supplied KML),False,77.4876939998255,12.9495949995645
+flood_vulnerable,S G R Dental college,70,Bellandur,150,Munnenkolalu,41,East,1,KSRSAC via OpenCity (supplied KML),False,77.7006789995642,12.9499429997715
+flood_vulnerable,Ejipura opp army land,71,Vannarpet,115,Ambedkarnagar,27,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6258889999632,12.9503890003974
+flood_vulnerable,Kavika Bridge to Nice road bridge,72,Gali Anjanaya Temple,157,Gali Anjaneya Temple Ward,91,West,1,KSRSAC via OpenCity (supplied KML),False,77.538597000007,12.9505679997939
+flood_vulnerable,Anepalya junction,73,Shanthi Nagar,117,Vinayakanagar,30,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6056110001208,12.9509999995556
+flood_vulnerable,JK Pura,74,Shanthi Nagar,117,Shanthinagar,31,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5989999996095,12.9511669997171
+flood_vulnerable,Anepalya Gajendranagar SWD surroundings,75,Shanthi Nagar,117,Vinayakanagar,30,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6059440001871,12.951944000318
+flood_vulnerable,Wilson garden PWD quarters,76,Shanthi Nagar,117,Shanthinagar,31,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5968330003742,12.9529720003271
+flood_vulnerable,"Sri Galianjaneya  swamy temple, Mysore road",77,Hampinagar,133,Gali Anjaneya Temple Ward,91,West,1,KSRSAC via OpenCity (supplied KML),False,77.5412530000206,12.9530350001226
+flood_vulnerable,VV Puram Law College to Mallathhali tank,78,Vishveshwara Puram,143,V.V Puram,41,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5742830002665,12.9537479997871
+flood_vulnerable,Deepa nursing home,79,Marathahalli,86,Marathahalli,45,East,1,KSRSAC via OpenCity (supplied KML),False,77.6905489997383,12.9550209998133
+flood_vulnerable,BDA Layout Konena Agrahara,80,Konena Agrahara,113,Jeevan Bhimanagar,19,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6490480004463,12.9556239996646
+flood_vulnerable,Thubarahalli,81,Doddanekkundi,85,Kundalahalli,37,East,1,KSRSAC via OpenCity (supplied KML),False,77.7205450004042,12.9556519996609
+flood_vulnerable,Micheal church,82,Shanthi Nagar,117,Shanthinagar,31,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5970280003726,12.9561390000171
+flood_vulnerable,Ramagondanahalli,83,Hagadur,84,Whitefield,38,East,1,KSRSAC via OpenCity (supplied KML),False,77.7410439996623,12.9561819998388
+flood_vulnerable,"Hosaguddadahalli, Bapujinagara",84,Bapuji Nagar,134,Bapuji Nagara,89,West,1,KSRSAC via OpenCity (supplied KML),False,77.5425799995643,12.9563169999223
+flood_vulnerable,Varthur,85,Hagadur,84,Whitefield,38,East,1,KSRSAC via OpenCity (supplied KML),False,77.7359389999681,12.9569400002218
+flood_vulnerable,Chamarajapet,86,Chamrajpet,140,Chamarajpet,44,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5620830002074,12.9570390000152
+flood_vulnerable,Nari Halla,87,Chamrajpet,140,Chamarajpet,44,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5686809997419,12.957241999757
+flood_vulnerable,NGEF layout,88,Nagarbhavi,128,Nagarbhavi,79,West,1,KSRSAC via OpenCity (supplied KML),False,77.5144290004146,12.9576869996214
+flood_vulnerable,Varthur Columbia Asia hospital,89,Hagadur,84,Whitefield,38,East,1,KSRSAC via OpenCity (supplied KML),False,77.7449189996862,12.9584879997902
+flood_vulnerable,Backside Fortis Hospital NGEF Layout,90,Jnana Bharathi,129,Vinayaka Layout,25,West,1,KSRSAC via OpenCity (supplied KML),False,77.5113029995796,12.9592619996094
+flood_vulnerable,Munnekolalu,91,Doddanekkundi,85,Priyadarshini Ward,42,East,1,KSRSAC via OpenCity (supplied KML),False,77.7080749997724,12.9598240002569
+flood_vulnerable,Nandhini hotel backside on 100 feet road Indiranagar,92,Jeevanbhima Nagar,88,Kodihalli,20,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6430559997718,12.96111100043
+flood_vulnerable,Kumbaragundi,93,Dharmaraya Swamy Temple Ward,119,SilverJubilee Park Ward,32,Central,1,KSRSAC via OpenCity (supplied KML),False,77.582806000285,12.9621110002995
+flood_vulnerable,Mallathahalli lake inlet Muddaiahna palya road,94,Herohalli,72,Ullal,16,West,1,KSRSAC via OpenCity (supplied KML),False,77.4919100002234,12.9624099995629
+flood_vulnerable,Kumbargundi lead off drains,95,Dharmaraya Swamy Temple Ward,119,SilverJubilee Park Ward,32,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5839720004376,12.9624170000544
+flood_vulnerable,Osaman Khan  road near KR Market,96,Dharmaraya Swamy Temple Ward,119,SilverJubilee Park Ward,32,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5798060002524,12.9630000001948
+flood_vulnerable,Palm grove road,97,Shantala Nagar,111,Ashokanagar,25,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6146390004251,12.9637220001151
+flood_vulnerable,Cheluvadipalya Near by  Good Shed Road,98,Chalavadipalya,138,Cheluvadi Palya,46,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5665249996156,12.9653170002783
+flood_vulnerable,"Siddartha Nagar, Cheluvadipalya",99,Chalavadipalya,138,Cheluvadi Palya,46,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5665249996156,12.9653170002783
+flood_vulnerable,Bande Maramma Temple behind Nagarabhavi 10th cross Bus Stop,100,Kottegepalya,73,Vinayaka Layout,25,West,1,KSRSAC via OpenCity (supplied KML),False,77.517394000081,12.9657029995558
+flood_vulnerable,Rayapuram near Govt. Maternity Hospital,101,Rayapuram,137,Padarayanapura,52,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5526190001116,12.9658829998577
+flood_vulnerable,Malagala main road to Vrishabhavathi Valley,102,Kottegepalya,73,Vinayaka Layout,25,West,1,KSRSAC via OpenCity (supplied KML),False,77.5174889995426,12.9659500000668
+flood_vulnerable,Talakaveri layout,103,Vijnana Nagar,81,Vignananagara,24,East,1,KSRSAC via OpenCity (supplied KML),False,77.6827779996137,12.9663889997484
+flood_vulnerable,Vrishabhavthi main valley near Cholurapalya,104,Hosahalli,124,Vidyaranyanagara,86,West,1,KSRSAC via OpenCity (supplied KML),False,77.5496969995646,12.9684050002546
+flood_vulnerable,Doddenakundi near Gururaja layout,105,Doddanekkundi,85,Dodda Nekkundi,43,East,1,KSRSAC via OpenCity (supplied KML),False,77.6921780002252,12.969065999681
+flood_vulnerable,Nellurahalli,106,Hagadur,84,S.M Krishna Ward,33,East,1,KSRSAC via OpenCity (supplied KML),False,77.7366859995484,12.9692999997563
+flood_vulnerable,Magrath road and brigade road junction,107,Shantala Nagar,111,Ashokanagar,25,Central,1,KSRSAC via OpenCity (supplied KML),False,77.609667000206,12.9706109999042
+flood_vulnerable,Cambridge layout near Jogupalya,108,Jogupalya,89,Jogpalya,23,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6336109997223,12.9708330001648
+flood_vulnerable,"Kalyannagar, Moodalapalya",109,Mudalapalya,127,Moodalapalya,76,West,1,KSRSAC via OpenCity (supplied KML),False,77.5186560004364,12.9711689997559
+flood_vulnerable,Jogupalya in Ulsoor,110,Jogupalya,89,Jogpalya,23,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6333329999603,12.9716670001861
+flood_vulnerable,"Kempapura Agrahara Secondary Drain, Magadi road",111,Kempapura,122,Sangolli Rayanna Ward,88,West,1,KSRSAC via OpenCity (supplied KML),False,77.5541089999492,12.9722480000324
+flood_vulnerable,K P Agrahara 7th Cross  Road,112,Cottonpete,120,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5628830003884,12.972618999646
+flood_vulnerable,"Manuvana, Pipeline road",113,Vijayanagar,123,Adi Chunchanagiri Ward,85,West,1,KSRSAC via OpenCity (supplied KML),False,77.5466510000851,12.9737299998207
+flood_vulnerable,Gopalpura area,114,Binnypete,121,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5604169997079,12.9752170001849
+flood_vulnerable,Gopalpura,115,Binnypete,121,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5604169997079,12.9752170001849
+flood_vulnerable,Netaji Nagara in  KP Agrahara,116,Okalipuram,96,Gopalpura,56,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5627040001008,12.9756190003332
+flood_vulnerable,Binnymill Road  near Belimath,117,Subhash Nagar,95,Cottonpete,57,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5673469998796,12.9765969995814
+flood_vulnerable,MV garden & Murphy market,118,Halsoor,90,Halasuru,8,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6272219997728,12.9783330001697
+flood_vulnerable,Pattandur agrahara,119,Garudachar Palya,82,S.M Krishna Ward,33,East,1,KSRSAC via OpenCity (supplied KML),False,77.7337530001081,12.9788889998589
+flood_vulnerable,Nagamma nagara Near Binny mill road,120,Subhash Nagar,95,Cottonpete,57,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5697720002867,12.9799999996435
+flood_vulnerable,"Gandi Statue, Oklipuram.",121,Okalipuram,96,Okalipuram,63,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5655249998615,12.9834499997698
+flood_vulnerable,"Rajajinagar  Industrial  Area ,1st Cross Road",122,Dr. Rajkumar,106,Dr Rajkumar Ward,70,West,1,KSRSAC via OpenCity (supplied KML),False,77.5460639998798,12.9841170002625
+flood_vulnerable,Broadway road junction,123,Shivaji Nagar,92,Shivajinagar,5,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6041670001918,12.9863889998184
+flood_vulnerable,Armstrong road junction in Shivajinagar,124,Bharathi Nagar,91,K Kamaraj Ward,7,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6102780001299,12.9863890001152
+flood_vulnerable,Herohalli lake inlet Handrahalli main road,125,Herohalli,72,Herohalli,14,West,1,KSRSAC via OpenCity (supplied KML),False,77.4895020004309,12.9870139997285
+flood_vulnerable,"Sri Rammandir, Gubbanna Industrial Estate",126,Sri Ramamandir,108,Rama Mandira,62,West,1,KSRSAC via OpenCity (supplied KML),False,77.5592970002844,12.987563999594
+flood_vulnerable,Shivaganga layout,127,Vijnana Nagar,81,Mahadevapura,22,East,1,KSRSAC via OpenCity (supplied KML),False,77.6902780000745,12.9888890003729
+flood_vulnerable,Pai Layout,128,A Narayanapura,56,K.S. Nissar Ahmed Ward,19,East,1,KSRSAC via OpenCity (supplied KML),False,77.6683329996398,12.990277999831
+flood_vulnerable,Netaji ground & Saneguruvanalli,129,Basaveshwaranagar,100,Sane Guruvana Halli,66,West,1,KSRSAC via OpenCity (supplied KML),False,77.5440499997635,12.990871999651
+flood_vulnerable,Near summanahalli bridge (up stream),130,Vrisabhavathi Nagar,102,Vrishabhavathi Nagar,47,West,1,KSRSAC via OpenCity (supplied KML),False,77.5214369999444,12.9912430000379
+flood_vulnerable,Near Mantri Mall bridge,131,Subhash Nagar,95,Dattatreya Ward,61,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5705640000386,12.9913279999354
+flood_vulnerable,Hoodi,132,Garudachar Palya,82,Kaveri Nagara,34,East,1,KSRSAC via OpenCity (supplied KML),False,77.7181370002738,12.9920149996462
+flood_vulnerable,Prakashnagar Near Mudalayar Choultry,133,Prakash Nagar,98,Prakash Nagara,60,West,1,KSRSAC via OpenCity (supplied KML),False,77.557166999634,12.9934829997549
+flood_vulnerable,Railway parallel road Sadanadanagar,134,Benniganahalli,50,Krishnaiahnapalya,13,Central,1,KSRSAC via OpenCity (supplied KML),False,77.6588889998819,12.9947220001824
+flood_vulnerable,Maheshwari nagar,135,Garudachar Palya,82,Garudachar Palya,35,East,1,KSRSAC via OpenCity (supplied KML),False,77.6928709998418,12.9949200004422
+flood_vulnerable,"Link Road, Malleshwaram",136,Dattatreya Temple,77,Seshadripuram,60,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5733829999703,12.9960140000966
+flood_vulnerable,Syndicate Layout beside park,137,Herohalli,72,Nada prabhu Kempegowda Nagara,13,West,1,KSRSAC via OpenCity (supplied KML),False,77.4881040000855,12.9964130000207
+flood_vulnerable,"Guttahalli Circle, Malleshwaram",138,Dattatreya Temple,77,Seshadripuram,60,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5780420000429,12.9974140000488
+flood_vulnerable,Near by 2nd Cross Ring Road,139,Dattatreya Temple,77,Dattatreya Ward,61,Central,1,KSRSAC via OpenCity (supplied KML),False,77.5731080003203,12.9976689998968
+flood_vulnerable,Pillappanakatte valley (KTG Roads to DWCC),140,Kottegepalya,73,Chowdeshwari Nagar,29,West,1,KSRSAC via OpenCity (supplied KML),False,77.5167400001607,12.998219999936
+flood_vulnerable,1st main road bridge down stream,141,Shankar Matt,75,Raja Mayura Varma Ward,42,West,1,KSRSAC via OpenCity (supplied KML),False,77.5278780003759,13.0010000003161
+flood_vulnerable,Lavakushanagara to Vrishabhavathi Valley,142,Rajagopal Nagar,70,Hegganahalli,8,West,1,KSRSAC via OpenCity (supplied KML),False,77.5164540000044,13.0015319999151
+flood_vulnerable,Jai Maruthi nagar and Nandini layout bridge ( up and down stream),143,Shankar Matt,75,Raja Mayura Varma Ward,42,West,1,KSRSAC via OpenCity (supplied KML),False,77.5325529996695,13.0017559998102
+flood_vulnerable,Munikrishnappa layout area of Kaveripura,144,Kadu Malleshwar,65,Malleshwaram,53,West,1,KSRSAC via OpenCity (supplied KML),False,77.5636110003156,13.0033059997124
+flood_vulnerable,Sandeep bar,145,Shankar Matt,75,Raja Mayura Varma Ward,42,West,1,KSRSAC via OpenCity (supplied KML),False,77.5290469997468,13.0035669996389
+flood_vulnerable,Kemegowda bridge,146,Laggere,69,Raja Mayura Varma Ward,42,West,1,KSRSAC via OpenCity (supplied KML),False,77.5294920002743,13.0041169998666
+flood_vulnerable,17th and 19th main in Kamalanagar,147,Laggere,69,Kempegowda Layout,30,West,1,KSRSAC via OpenCity (supplied KML),False,77.5293170001005,13.0041750002618
+flood_vulnerable,Laggere 40-vent Bridge,148,Laggere,69,Kempegowda Layout,30,West,1,KSRSAC via OpenCity (supplied KML),False,77.5290939999229,13.0044060003846
+flood_vulnerable,Nandini Layout Junction,149,Nandini Layout,43,Jai Maruthi Nagar,39,West,1,KSRSAC via OpenCity (supplied KML),False,77.5300419997567,13.0058639995654
+flood_vulnerable,RR layout & Ambedkar Nagar,150,Vijnanapura,51,Vijinapura,17,East,1,KSRSAC via OpenCity (supplied KML),False,77.6722220004205,13.0066670000632
+flood_vulnerable,Devasandra (Nethravathi Badavane),151,Devasandra,55,K.R Pura,14,East,1,KSRSAC via OpenCity (supplied KML),False,77.6963890001064,13.0066669998917
+flood_vulnerable,Kalyananagar,152,Kammanahalli,28,Subbayanapalya,34,North,1,KSRSAC via OpenCity (supplied KML),False,77.6369440003274,13.0088889996928
+flood_vulnerable,Near ward office ( circular road),153,Nandini Layout,43,Jai Maruthi Nagar,39,West,1,KSRSAC via OpenCity (supplied KML),False,77.5355280001312,13.0095110001703
+flood_vulnerable,Back of Presidency school,154,Nandini Layout,43,Jai Maruthi Nagar,39,West,1,KSRSAC via OpenCity (supplied KML),False,77.5355280001312,13.0095110001703
+flood_vulnerable,3rd circular road Nandini layout,155,Nandini Layout,43,Jai Maruthi Nagar,39,West,1,KSRSAC via OpenCity (supplied KML),False,77.5355280001312,13.0095110001703
+flood_vulnerable,ITI Layout,156,Vijnanapura,51,Kotthur,16,East,1,KSRSAC via OpenCity (supplied KML),False,77.6802779998802,13.0105559999868
+flood_vulnerable,Ambedkar Nagar near Ramamurthy Nagar,157,K R Puram,52,Ramamurthy Nagara,15,East,1,KSRSAC via OpenCity (supplied KML),False,77.6813890003321,13.0108329998322
+flood_vulnerable,Down stream of Aggere bridge (Sakamma badavane),158,Nandini Layout,43,Jai Maruthi Nagar,39,West,1,KSRSAC via OpenCity (supplied KML),False,77.5280640003205,13.0109529999659
+flood_vulnerable,Koudenahalli (Ramamurthy Nagar main road),159,Vijnanapura,51,Kotthur,16,East,1,KSRSAC via OpenCity (supplied KML),False,77.6791670000031,13.0113890001174
+flood_vulnerable,Government School & Durgalamma Temple,160,Rajagopal Nagar,70,Rajagopala Nagara,7,West,1,KSRSAC via OpenCity (supplied KML),False,77.5117799998828,13.0126399999882
+flood_vulnerable,NRI layout,161,Rammurthynagar,26,Ramamurthy Nagara,15,East,1,KSRSAC via OpenCity (supplied KML),False,77.6788889999928,13.0127779998621
+flood_vulnerable,Near Yashavanthpur TTMC,162,Malleshwaram,45,Malleshwaram,53,West,1,KSRSAC via OpenCity (supplied KML),False,77.5613889997101,13.0128949999045
+flood_vulnerable,Hoysala nagar in Hormavu,163,Horamavu,25,Hoysala Nagara East,5,East,1,KSRSAC via OpenCity (supplied KML),False,77.6655560003485,13.0186110004055
+flood_vulnerable,HRBR Lyt,164,Kacharakanahalli,29,Kacharakanahalli,30,North,1,KSRSAC via OpenCity (supplied KML),False,77.6347219997556,13.0188889999146
+flood_vulnerable,Jala Dharshani Layout of Hebbal,165,Ganganagar,20,Bhoopasandra,57,North,1,KSRSAC via OpenCity (supplied KML),False,77.5824999999099,13.0247220002418
+flood_vulnerable,Vasanthappa block  Hebbal,166,Ganganagar,20,Bhoopasandra,57,North,1,KSRSAC via OpenCity (supplied KML),False,77.5846359999877,13.0297769996971
+flood_vulnerable,Peenya industrial  area 3rd phase 1st  main road,167,HMT,38,Peenya,34,West,1,KSRSAC via OpenCity (supplied KML),False,77.5201420002763,13.0330969996944
+flood_vulnerable,Bhavani nagara Doddabidarakallu,168,Dodda Bidarakallu,40,Dodda Bidarakallu,11,West,1,KSRSAC via OpenCity (supplied KML),False,77.4905820000948,13.033173000101
+flood_vulnerable,A Block of  Hebbal,169,Hebbala,21,Hebbal,56,North,1,KSRSAC via OpenCity (supplied KML),False,77.5902780004546,13.0333329999155
+flood_vulnerable,Low Laying areas of Chamundi nagar of Hebbal,170,Hebbala,21,R.T Nagar,53,North,1,KSRSAC via OpenCity (supplied KML),False,77.6002779999901,13.0333329997996
+flood_vulnerable,Sun Rise colony of Hebbal,171,Hebbala,21,R.T Nagar,53,North,1,KSRSAC via OpenCity (supplied KML),False,77.5972219997212,13.0355560000782
+flood_vulnerable,Richi's Garden,172,Rammurthynagar,26,K Chennasandra,7,East,1,KSRSAC via OpenCity (supplied KML),False,77.6811109998455,13.0366669997307
+flood_vulnerable,Andanappa layout Doddabidarakallu,173,Dodda Bidarakallu,40,Dodda Bidarakallu,11,West,1,KSRSAC via OpenCity (supplied KML),False,77.4871170004473,13.0366980002346
+flood_vulnerable,Near bescom office Mattikere,174,J P Park,17,Brundavana Nagara,62,North,1,KSRSAC via OpenCity (supplied KML),False,77.55670599993,13.0367360000285
+flood_vulnerable,HBR Layout,175,HBR Layout,24,Hennur,23,North,1,KSRSAC via OpenCity (supplied KML),False,77.6380559998534,13.0391669999123
+flood_vulnerable,Near Jalahalli Metro station,176,HMT,38,Peenya,34,West,1,KSRSAC via OpenCity (supplied KML),False,77.5199260002574,13.0397289999055
+flood_vulnerable,Veerannapalya,177,Nagavara,23,Nagavara,22,North,1,KSRSAC via OpenCity (supplied KML),False,77.61222199988,13.0411110003888
+flood_vulnerable,Shambhavinagar,178,,40,,,,0,KSRSAC via OpenCity (supplied KML),False,77.4780799999728,13.0413700000185
+flood_vulnerable,Veerannapalya drain near Manpho convention center,179,Thanisandra,6,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.6155559996975,13.0424999996035
+flood_vulnerable,Near Shani mahathma temple beside Hebbal Flyover,180,Byatarayanapura,7,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.5913889998385,13.0425000003776
+flood_vulnerable,Vaddera Palya (Railway track),181,Horamavu,25,Chellakere,3,East,1,KSRSAC via OpenCity (supplied KML),False,77.6447219998583,13.0427780001412
+flood_vulnerable,"Kariyannapalya outer ring road, near Varun motors",182,Byatarayanapura,7,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.5988889997057,13.0430560002637
+flood_vulnerable,Nanda gokula,183,HBR Layout,24,Hennur,23,North,1,KSRSAC via OpenCity (supplied KML),False,77.6280559999516,13.0436110002171
+flood_vulnerable,Kariyannapalya Bridge over flowed ORR,184,Byatarayanapura,7,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.6002780002857,13.0436109999325
+flood_vulnerable,Upstreams of Devinagar (junction of Ring road and railway track)  of Hebbal,185,Radhakrishna Temple,18,Geddalahalli,59,North,1,KSRSAC via OpenCity (supplied KML),False,77.5708330003102,13.0466670000846
+flood_vulnerable,Gundappa Layout & Belmar Layout,186,Chokkasandra,39,Nagasandra,1,West,1,KSRSAC via OpenCity (supplied KML),False,77.500740000131,13.0468099997455
+flood_vulnerable,"Manyata tech park, MS Ramaiah north city To element mall",187,Thanisandra,6,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.6236110002089,13.0472219998923
+flood_vulnerable,From Esteem mall beside Dhobi Ghat to Yogesh nagar bridge,188,Byatarayanapura,7,Kempapura,18,North,1,KSRSAC via OpenCity (supplied KML),False,77.5933330000545,13.0472220002583
+flood_vulnerable,TATA nagar 8th cross,189,Kodigehalli,8,Kodigehalli,13,North,1,KSRSAC via OpenCity (supplied KML),False,77.5716669996158,13.0550000002269
+flood_vulnerable,Near Rachanahalli lake inlet,190,Thanisandra,6,Jakkur,17,North,1,KSRSAC via OpenCity (supplied KML),False,77.6147219998168,13.0577779997751
+flood_vulnerable,"Aaimatha layout, Mallasandra",191,Shettihalli,12,Shettihalli,67,North,1,KSRSAC via OpenCity (supplied KML),False,77.5117799995436,13.0606799996662
+flood_vulnerable,MEI layout,192,Bagalakunte,14,Bagalagunte,69,North,1,KSRSAC via OpenCity (supplied KML),False,77.5011599998644,13.0608700000336
+flood_vulnerable,Kammagondanahalli near MNTI Polytechnic,193,Kuvempu Nagar,11,Kuvempunagara,9,North,1,KSRSAC via OpenCity (supplied KML),False,77.5347100003529,13.0640699996863
+flood_vulnerable,Shettihalli & Chikkasandra Village,194,Shettihalli,12,Shettihalli,67,North,1,KSRSAC via OpenCity (supplied KML),False,77.5117800000453,13.0663400000601
+flood_vulnerable,Siddeswara Layout,195,Bagalakunte,14,Bagalagunte,69,North,1,KSRSAC via OpenCity (supplied KML),False,77.5006499998342,13.0672400001178
+flood_vulnerable,Shivapura tank,196,Bagalakunte,14,Bagalagunte,69,North,1,KSRSAC via OpenCity (supplied KML),False,77.5006499998342,13.0672400001178
+flood_vulnerable,Thindlu  to Doddabommasandra tank,197,Vidyaranyapura,9,Thindlu,12,North,1,KSRSAC via OpenCity (supplied KML),False,77.5627780001287,13.0691669998851
+flood_vulnerable,LBSnagar Yelahanka,198,Yelahanka Satellite Town,4,Nyayanga Badavane,4,North,1,KSRSAC via OpenCity (supplied KML),False,77.5936109999906,13.0925000001134
+flood_vulnerable,Kogilu cross behind Udupi Grand hotel,199,Kempegowda,1,Aerocity,2,North,1,KSRSAC via OpenCity (supplied KML),False,77.6011110002963,13.1030559999236
+flood_vulnerable,Kondappa layout,200,Kempegowda,1,Aerocity,2,North,1,KSRSAC via OpenCity (supplied KML),False,77.5933329998893,13.1102779998028

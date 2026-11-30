@@ -1,0 +1,5 @@
+
+> floodwatch-ai-frontend@0.2.0 test
+> vitest run
+
+sh: 1: vitest: Permission denied

@@ -1,0 +1,9 @@
+corporation,project_ward_id,project_ward_name,best_reference_ward_id,best_reference_name,best_iou
+North,3,Chowdeshwari ward,1,Raja Kempegowda Ward,1.0
+North,1,Raja Kempegowda ward,3,Yelahanka Old Town,1.0
+South,65,Garvebavi Palya,65,Garvebavi Palya,0.9654418766472354
+South,56,Doresanipalya,56,Doresanipalya,0.9344929975406512
+South,66,Singasandra,66,Singasandra,0.9769564182531072
+South,60,Bilekahalli,60,Bilekahalli,0.928780470211108
+Central,15,Indiranagar,15,Indiranagar,0.960118980582381
+Central,16,New Thippasandra,16,New Thippasandra,0.9374252814674412

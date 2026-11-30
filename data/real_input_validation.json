@@ -1,0 +1,139 @@
+{
+  "checks": {
+    "zone_count": 12,
+    "valid_geometry_count": 12,
+    "overlapping_zone_pairs": 5,
+    "accepted_event_rows": 0,
+    "covered_event_rows": 0,
+    "coverage_intervals": 0
+  },
+  "errors": [
+    "Independent reference boundary file missing",
+    "Bellandur: illustrative zone cannot pass real-layer preflight",
+    "Bellandur: missing source_url provenance",
+    "Bellandur: missing terrain attribute provenance",
+    "Varthur: illustrative zone cannot pass real-layer preflight",
+    "Varthur: missing source_url provenance",
+    "Varthur: missing terrain attribute provenance",
+    "Silk Board: illustrative zone cannot pass real-layer preflight",
+    "Silk Board: missing source_url provenance",
+    "Silk Board: missing terrain attribute provenance",
+    "Mahadevapura: illustrative zone cannot pass real-layer preflight",
+    "Mahadevapura: missing source_url provenance",
+    "Mahadevapura: missing terrain attribute provenance",
+    "Koramangala: illustrative zone cannot pass real-layer preflight",
+    "Koramangala: missing source_url provenance",
+    "Koramangala: missing terrain attribute provenance",
+    "HSR Layout: illustrative zone cannot pass real-layer preflight",
+    "HSR Layout: missing source_url provenance",
+    "HSR Layout: missing terrain attribute provenance",
+    "Marathahalli: illustrative zone cannot pass real-layer preflight",
+    "Marathahalli: missing source_url provenance",
+    "Marathahalli: missing terrain attribute provenance",
+    "Hebbal: illustrative zone cannot pass real-layer preflight",
+    "Hebbal: missing source_url provenance",
+    "Hebbal: missing terrain attribute provenance",
+    "Yelahanka: illustrative zone cannot pass real-layer preflight",
+    "Yelahanka: missing source_url provenance",
+    "Yelahanka: missing terrain attribute provenance",
+    "KR Puram: illustrative zone cannot pass real-layer preflight",
+    "KR Puram: missing source_url provenance",
+    "KR Puram: missing terrain attribute provenance",
+    "Whitefield: illustrative zone cannot pass real-layer preflight",
+    "Whitefield: missing source_url provenance",
+    "Whitefield: missing terrain attribute provenance",
+    "Jayanagar: illustrative zone cannot pass real-layer preflight",
+    "Jayanagar: missing source_url provenance",
+    "Jayanagar: missing terrain attribute provenance",
+    "Zone polygons overlap; resolve assignment ambiguity before operational use",
+    "Verified observation coverage file missing",
+    "Event row 2: invalid, duplicate, unverified or missing exact hours",
+    "Event row 3: invalid, duplicate, unverified or missing exact hours",
+    "Event row 4: invalid, duplicate, unverified or missing exact hours",
+    "Event row 5: invalid, duplicate, unverified or missing exact hours",
+    "Event row 6: invalid, duplicate, unverified or missing exact hours",
+    "No accepted timed flood events",
+    "No accepted observation intervals"
+  ],
+  "warnings": [],
+  "zone_details": [
+    {
+      "name": "Bellandur",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Varthur",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Silk Board",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Mahadevapura",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Koramangala",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "HSR Layout",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Marathahalli",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Hebbal",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Yelahanka",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "KR Puram",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Whitefield",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    },
+    {
+      "name": "Jayanagar",
+      "geometry_valid": true,
+      "illustrative": true,
+      "reference_overlap_fraction_approx": null
+    }
+  ],
+  "input_sha256": {
+    "zones": "764350b7d6b8374d639a0a4cf8dbce3c8ae94fb5a78d6d254b1e6f96540fa6c3",
+    "events": "321b4dab4d86e49bad8d5c14baed1117fcfe499d412fab128b1bc9c878b6e24d"
+  },
+  "status": "BLOCKED",
+  "limitations": "Geometry overlap uses geographic-coordinate area as an approximate screening ratio. Source authenticity, observation completeness, reference vintage, DEM/drainage/land-cover accuracy and model performance require independent review. A pass is not certification."
+}

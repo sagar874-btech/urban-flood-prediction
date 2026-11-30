@@ -1,0 +1,54 @@
+{
+  "version": "exam_revision_v2",
+  "features": [
+    {
+      "path": "data/geojson/gba_wards_2025_analysis.geojson",
+      "meaning": "Dec 2025 wards, unresolved boundary variants",
+      "source": "https://github.com/urbanmorph/notf",
+      "sha256": "33758e5b8391e2964a1e7f1d0fca9d2213b70951b35e5b40d7d0e8f446a83ec7"
+    },
+    {
+      "path": "data/geojson/stormwater_drains.geojson",
+      "meaning": "Mapped drains, no capacity",
+      "source": "https://data.opencity.in/dataset/bengaluru-stormwater-drains-maps",
+      "sha256": "063e073d280c66f9aec29ed6111347f62bc5d50ecdaf923cd31e83acee1a8d12"
+    },
+    {
+      "path": "data/terrain/elevation_m.tif",
+      "meaning": "30 m derived DEM; lineage/vertical datum not independently confirmed",
+      "source": "https://registry.opendata.aws/terrain-tiles/",
+      "sha256": "0fe16d718315cb10550b5f25e361ba1e618649aca9b3da22746d8a470e42d4c0"
+    },
+    {
+      "path": "data/landcover/ward_landcover_statistics.csv",
+      "meaning": "WorldCover 2021 derived built-up fraction; not imperviousness",
+      "source": "https://esa-worldcover.org/en/data-access",
+      "sha256": "89a946b65b4e429f238992fa905ff07d8cba8b35d653b64d84c9eec23641e5e0"
+    },
+    {
+      "path": "data/historical_evidence/groundsource/city_intersecting_reports.csv",
+      "meaning": "Date-level report polygons, not verified observations",
+      "source": "https://zenodo.org/records/18647054",
+      "sha256": "07c1b4801cb10f4403c10e5f3cc8fd4ac365fd7e4e55143b53049067154139a4"
+    },
+    {
+      "path": "data/historical_evidence/multi_zone_weather/corrected_weather_file_audit.csv",
+      "meaning": "12 unique files; 2 rainfall series; assignment unconfirmed",
+      "source": "https://open-meteo.com/en/docs/historical-weather-api",
+      "sha256": "372b98ca677e439111829ede197e5fbaf07359f21397e28cdf67e77db7769dac"
+    },
+    {
+      "path": "data/geojson/ward_research_features.csv",
+      "meaning": "Mapped drainage density and local relief",
+      "source": "derived locally",
+      "sha256": "61b0232d91559e3cfd814667820bb0b168afdded75e969028d6bdefcf515378e"
+    },
+    {
+      "path": "data/terrain/hydrology/ward_hydrology.csv",
+      "meaning": "Exploratory cropped DEM routing",
+      "source": "derived locally",
+      "sha256": "3fe7fc4723ab0f7e27b1b8e3e9170a7d73484397d1fcda5baa276b2c0b2e1cc2"
+    }
+  ],
+  "warning": "Research only; source licensing/authoritative boundaries require confirmation."
+}

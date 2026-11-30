@@ -1,0 +1,2 @@
+# Revised IEEE-style manuscript
+The current `FloodWatchAI_IEEE_paper.docx` and `ieee_paper.tex` are research drafts generated from `content.py`, which reads the current evaluation artifacts. Actual GIS maps are included. The earlier synthetic-only paper is archived in `legacy/` and is not current. Review manuscript formatting and source citations with the supervisor before academic submission. `python paper/build_paper.py` rebuilds Word and LaTeX sources using python-docx. See `docs/REPORT_REVISION_ADDENDUM.md` for university report changes.

@@ -1,0 +1,7 @@
+# Corrected historical weather upload — final batch
+
+13 supplied corrected CSVs are preserved under `data/historical_evidence/multi_zone_weather/corrected_source/`. One exact duplicate (896m (3), identical to 896m (2)) is retained for provenance but excluded from unique totals. There are 12 distinct files and 1,052,064 unique file-hour rows. Each contains 87,672 continuous UTC hours from 2016–2025, finite temperature, humidity in [0,100], and nonnegative precipitation with no missing values. Six returned coordinate pairs and two distinct precipitation series were found. The original incomplete ERA5-Land files remain in `source/` for evidence only.
+
+The intended request configuration is ERA5-Seamless; the CSV headers alone do not prove model selection. The file count is complete; named-zone assignments are not verified because requested coordinates are absent from headers. A saved request-to-filename mapping or named downloads is required before assigning records to zones. Do not infer mappings solely from elevations. Distinct rainfall time series are stored once in `corrected_distinct_rainfall_series.csv`; the file audit identifies each series, hashes, and duplicate. These reanalysis data are not independent local rain gauges.
+
+No model, application code or training pipeline was changed. No new application tests were run. Hourly flood observations and continuous coverage are missing; date-level Groundsource reports cannot establish hourly positives or negatives. GIS reconciliation and independent ground-reference validation remain outstanding.

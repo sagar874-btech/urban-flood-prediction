@@ -1,0 +1,10 @@
+{
+  "name": "FLOODWATCH AI",
+  "short_name": "FloodWatch",
+  "description": "Urban flood risk monitoring and alerts for Bengaluru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#031B1B",
+  "theme_color": "#031B1B",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

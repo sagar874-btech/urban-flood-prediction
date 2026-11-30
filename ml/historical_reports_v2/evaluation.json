@@ -1,0 +1,561 @@
+{
+  "target": "Date-level Groundsource report onset in a monitoring ward (retrospective)",
+  "data_kind": "real-source weak labels; not confirmed flood/no-flood observations",
+  "weather": {
+    "unique_files": 12,
+    "temperature_humidity_grid_pairs": 6,
+    "rainfall_series": 2
+  },
+  "selection": "Mean 2023 rolling and 2024 validation AP; F2 threshold on 2024 validation; 2025 was evaluated in prior release and is not a fresh test",
+  "selected_model": "Weather LR",
+  "models": [
+    {
+      "model": "Seasonal LR",
+      "features": [
+        "season_sin",
+        "season_cos"
+      ],
+      "threshold": 0.04,
+      "rolling_2023_ap": 0.08106980727295005,
+      "validation": {
+        "average_precision": 0.16114786288497984,
+        "roc_auc": 0.6982695139911634,
+        "precision": 0.14158576051779936,
+        "recall": 0.9020618556701031,
+        "f1": 0.24475524475524477,
+        "brier": 0.08058076445400231,
+        "confusion_matrix": {
+          "tn": 1798,
+          "fp": 2122,
+          "fn": 38,
+          "tp": 350
+        },
+        "f2": 0.43489065606361826,
+        "uncalibrated_brier": 0.08125754998653861
+      },
+      "test": {
+        "average_precision": 0.19585812701048297,
+        "roc_auc": 0.7231014335739766,
+        "precision": 0.17718446601941748,
+        "recall": 0.8993839835728953,
+        "f1": 0.2960459614734708,
+        "brier": 0.09820130672852556,
+        "confusion_matrix": {
+          "tn": 1859,
+          "fp": 2034,
+          "fn": 49,
+          "tp": 438
+        },
+        "f2": 0.49547511312217196,
+        "uncalibrated_brier": 0.09916347961866985
+      }
+    },
+    {
+      "model": "Rainfall logistic",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d"
+      ],
+      "threshold": 0.01,
+      "rolling_2023_ap": 0.10784556412092522,
+      "validation": {
+        "average_precision": 0.12966914748427327,
+        "roc_auc": 0.6488796549547654,
+        "precision": 0.09006499535747446,
+        "recall": 1.0,
+        "f1": 0.16524701873935263,
+        "brier": 0.08365173215803152,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 3920,
+          "fn": 0,
+          "tp": 388
+        },
+        "f2": 0.3310580204778157,
+        "uncalibrated_brier": 0.08459756522411128
+      },
+      "test": {
+        "average_precision": 0.17040517038220315,
+        "roc_auc": 0.64166637217013,
+        "precision": 0.11118721461187214,
+        "recall": 1.0,
+        "f1": 0.20012327922745018,
+        "brier": 0.10136521921648002,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 3893,
+          "fn": 0,
+          "tp": 487
+        },
+        "f2": 0.38479772439949433,
+        "uncalibrated_brier": 0.10236927762189121
+      }
+    },
+    {
+      "model": "GIS only",
+      "features": [
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m",
+        "mapped_drain_density_km_km2",
+        "local_relief_210m_mean",
+        "ward_area_km2",
+        "fill_depth_mean_m",
+        "flow_accumulation_p95_cells",
+        "twi_proxy_mean"
+      ],
+      "threshold": 0.01,
+      "rolling_2023_ap": 0.055607408642108114,
+      "validation": {
+        "average_precision": 0.08881989847730881,
+        "roc_auc": 0.4919748053860719,
+        "precision": 0.09006499535747446,
+        "recall": 1.0,
+        "f1": 0.16524701873935263,
+        "brier": 0.08324973181589941,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 3920,
+          "fn": 0,
+          "tp": 388
+        },
+        "f2": 0.3310580204778157,
+        "uncalibrated_brier": 0.08371948661801623
+      },
+      "test": {
+        "average_precision": 0.1067613494553665,
+        "roc_auc": 0.48642722603778377,
+        "precision": 0.11118721461187214,
+        "recall": 1.0,
+        "f1": 0.20012327922745018,
+        "brier": 0.10208835551285739,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 3893,
+          "fn": 0,
+          "tp": 487
+        },
+        "f2": 0.38479772439949433,
+        "uncalibrated_brier": 0.10276882725769503
+      }
+    },
+    {
+      "model": "Weather LR",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos"
+      ],
+      "threshold": 0.05,
+      "rolling_2023_ap": 0.12370411607838207,
+      "validation": {
+        "average_precision": 0.18419614828823108,
+        "roc_auc": 0.7207000841573743,
+        "precision": 0.16445916114790288,
+        "recall": 0.7680412371134021,
+        "f1": 0.27090909090909093,
+        "brier": 0.08082536195206022,
+        "confusion_matrix": {
+          "tn": 2406,
+          "fp": 1514,
+          "fn": 90,
+          "tp": 298
+        },
+        "f2": 0.44292508917954815,
+        "uncalibrated_brier": 0.07987554250081103
+      },
+      "test": {
+        "average_precision": 0.22352091007257208,
+        "roc_auc": 0.713949008671912,
+        "precision": 0.23521505376344087,
+        "recall": 0.3593429158110883,
+        "f1": 0.2843216896831844,
+        "brier": 0.1012355317517298,
+        "confusion_matrix": {
+          "tn": 3324,
+          "fp": 569,
+          "fn": 312,
+          "tp": 175
+        },
+        "f2": 0.325037147102526,
+        "uncalibrated_brier": 0.09990120247971229
+      }
+    },
+    {
+      "model": "GIS + weather LR",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m",
+        "mapped_drain_density_km_km2",
+        "local_relief_210m_mean",
+        "ward_area_km2",
+        "fill_depth_mean_m",
+        "flow_accumulation_p95_cells",
+        "twi_proxy_mean"
+      ],
+      "threshold": 0.05,
+      "rolling_2023_ap": 0.10450333615416911,
+      "validation": {
+        "average_precision": 0.17333627406436466,
+        "roc_auc": 0.715979381443299,
+        "precision": 0.1625269978401728,
+        "recall": 0.7757731958762887,
+        "f1": 0.26875,
+        "brier": 0.080817637064398,
+        "confusion_matrix": {
+          "tn": 2369,
+          "fp": 1551,
+          "fn": 87,
+          "tp": 301
+        },
+        "f2": 0.4421269095182139,
+        "uncalibrated_brier": 0.07988998428733948
+      },
+      "test": {
+        "average_precision": 0.21556766110320819,
+        "roc_auc": 0.7151524006390663,
+        "precision": 0.2044917257683215,
+        "recall": 0.35523613963039014,
+        "f1": 0.2595648912228057,
+        "brier": 0.10123280777282335,
+        "confusion_matrix": {
+          "tn": 3220,
+          "fp": 673,
+          "fn": 314,
+          "tp": 173
+        },
+        "f2": 0.3095919828203293,
+        "uncalibrated_brier": 0.09982308790246158
+      }
+    },
+    {
+      "model": "GIS + weather LR weighted",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m",
+        "mapped_drain_density_km_km2",
+        "local_relief_210m_mean",
+        "ward_area_km2",
+        "fill_depth_mean_m",
+        "flow_accumulation_p95_cells",
+        "twi_proxy_mean"
+      ],
+      "threshold": 0.060000000000000005,
+      "rolling_2023_ap": 0.0978616493599242,
+      "validation": {
+        "average_precision": 0.16768846773785961,
+        "roc_auc": 0.7126505628024405,
+        "precision": 0.1567732115677321,
+        "recall": 0.7963917525773195,
+        "f1": 0.2619754133107249,
+        "brier": 0.07923428937416392,
+        "confusion_matrix": {
+          "tn": 2258,
+          "fp": 1662,
+          "fn": 79,
+          "tp": 309
+        },
+        "f2": 0.4385466931592393,
+        "uncalibrated_brier": 0.272131802546696
+      },
+      "test": {
+        "average_precision": 0.2121291711850949,
+        "roc_auc": 0.7092659862829667,
+        "precision": 0.19514472455648926,
+        "recall": 0.42915811088295686,
+        "f1": 0.2682926829268293,
+        "brier": 0.09987922083368089,
+        "confusion_matrix": {
+          "tn": 3031,
+          "fp": 862,
+          "fn": 278,
+          "tp": 209
+        },
+        "f2": 0.3461411063265982,
+        "uncalibrated_brier": 0.17552537895192538
+      }
+    },
+    {
+      "model": "GIS + weather LR regularized",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m",
+        "mapped_drain_density_km_km2",
+        "local_relief_210m_mean",
+        "ward_area_km2",
+        "fill_depth_mean_m",
+        "flow_accumulation_p95_cells",
+        "twi_proxy_mean"
+      ],
+      "threshold": 0.060000000000000005,
+      "rolling_2023_ap": 0.11239154765121415,
+      "validation": {
+        "average_precision": 0.15150437257738475,
+        "roc_auc": 0.7050560172522617,
+        "precision": 0.1618464961067853,
+        "recall": 0.75,
+        "f1": 0.26623970722781337,
+        "brier": 0.08453423263139169,
+        "confusion_matrix": {
+          "tn": 2413,
+          "fp": 1507,
+          "fn": 97,
+          "tp": 291
+        },
+        "f2": 0.4343283582089552,
+        "uncalibrated_brier": 0.08132918193116001
+      },
+      "test": {
+        "average_precision": 0.20732643382493945,
+        "roc_auc": 0.7161603699790758,
+        "precision": 0.20422535211267606,
+        "recall": 0.41683778234086244,
+        "f1": 0.27413909520594193,
+        "brier": 0.10008391630698327,
+        "confusion_matrix": {
+          "tn": 3102,
+          "fp": 791,
+          "fn": 284,
+          "tp": 203
+        },
+        "f2": 0.3450033990482665,
+        "uncalibrated_brier": 0.0996993428656153
+      }
+    },
+    {
+      "model": "GIS + weather RF weighted",
+      "features": [
+        "rain_1d",
+        "rain_3d",
+        "rain_7d",
+        "rain_peak_1d",
+        "temp_1d",
+        "humidity_1d",
+        "season_sin",
+        "season_cos",
+        "dem_elevation_m",
+        "dem_slope_deg",
+        "built_up_pct",
+        "tree_cover_pct",
+        "permanent_water_pct",
+        "nearest_mapped_drain_m",
+        "mapped_drain_density_km_km2",
+        "local_relief_210m_mean",
+        "ward_area_km2",
+        "fill_depth_mean_m",
+        "flow_accumulation_p95_cells",
+        "twi_proxy_mean"
+      ],
+      "threshold": 0.06999999999999999,
+      "rolling_2023_ap": 0.10392109923013507,
+      "validation": {
+        "average_precision": 0.16807443060215663,
+        "roc_auc": 0.6933002840311383,
+        "precision": 0.1467065868263473,
+        "recall": 0.7577319587628866,
+        "f1": 0.24581939799331104,
+        "brier": 0.07875791507408232,
+        "confusion_matrix": {
+          "tn": 2210,
+          "fp": 1710,
+          "fn": 94,
+          "tp": 294
+        },
+        "f2": 0.41338582677165353,
+        "uncalibrated_brier": 0.163026750678611
+      },
+      "test": {
+        "average_precision": 0.20810448003451543,
+        "roc_auc": 0.7206827818687889,
+        "precision": 0.18255578093306288,
+        "recall": 0.7392197125256673,
+        "f1": 0.2928019520130134,
+        "brier": 0.09471748176874344,
+        "confusion_matrix": {
+          "tn": 2281,
+          "fp": 1612,
+          "fn": 127,
+          "tp": 360
+        },
+        "f2": 0.45918367346938777,
+        "uncalibrated_brier": 0.15482055119778274
+      }
+    }
+  ],
+  "test_prevalence": 0.11118721461187214,
+  "splits": {
+    "train": {
+      "rows": 8676,
+      "positive": 419,
+      "start": "2022-01-01",
+      "end": "2023-12-24"
+    },
+    "validation": {
+      "rows": 4308,
+      "positive": 388,
+      "start": "2024-01-01",
+      "end": "2024-12-24"
+    },
+    "test": {
+      "rows": 4380,
+      "positive": 487,
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    }
+  },
+  "spatial_validation": [
+    {
+      "heldout_corporation": "East",
+      "model": "Weather LR",
+      "rows": 2154,
+      "wards": 6,
+      "ap": 0.17947404724511243
+    },
+    {
+      "heldout_corporation": "East",
+      "model": "GIS + weather LR weighted",
+      "rows": 2154,
+      "wards": 6,
+      "ap": 0.15451704938023497
+    },
+    {
+      "heldout_corporation": "North",
+      "model": "Weather LR",
+      "rows": 718,
+      "wards": 2,
+      "ap": 0.17150365860868066
+    },
+    {
+      "heldout_corporation": "North",
+      "model": "GIS + weather LR weighted",
+      "rows": 718,
+      "wards": 2,
+      "ap": 0.16216203356216996
+    },
+    {
+      "heldout_corporation": "South",
+      "model": "Weather LR",
+      "rows": 1436,
+      "wards": 4,
+      "ap": 0.18466352823678778
+    },
+    {
+      "heldout_corporation": "South",
+      "model": "GIS + weather LR weighted",
+      "rows": 1436,
+      "wards": 4,
+      "ap": 0.17900548145027034
+    }
+  ],
+  "test_7day_block_bootstrap_95pct": {
+    "average_precision": [
+      0.14310808509602457,
+      0.3321527455762064
+    ],
+    "roc_auc": [
+      0.6183280113434605,
+      0.7848383289233791
+    ],
+    "recall": [
+      0.18264708290390005,
+      0.5383717488385261
+    ]
+  },
+  "test_reliability": {
+    "bins": [
+      {
+        "count": 4260,
+        "mean_score": 0.0434169469862227,
+        "report_fraction": 0.1056338028169014
+      },
+      {
+        "count": 108,
+        "mean_score": 0.13989473129482605,
+        "report_fraction": 0.3333333333333333
+      },
+      {
+        "count": 12,
+        "mean_score": 0.24078414245936386,
+        "report_fraction": 0.08333333333333333
+      }
+    ],
+    "ece": 0.06571337547222887
+  },
+  "label_sensitivity": {
+    "at_least_5pct_ward_intersection_positive": 460,
+    "ap_against_alternate_label": 0.20647896870173582,
+    "note": "Different report matching definition, not flood truth."
+  },
+  "ward_report_onset_clusters_7day": 505,
+  "validation_permutation_importance": {
+    "rain_1d": 0.0014899265371620604,
+    "rain_3d": 0.01702258527614904,
+    "rain_7d": 0.005814035850363851,
+    "rain_peak_1d": -0.009394763566777854,
+    "temp_1d": 0.0642393445249346,
+    "humidity_1d": 0.07172807666668025,
+    "season_sin": 0.032622196911183926,
+    "season_cos": 0.009647481748058191
+  },
+  "distinct_scores_per_test_day": {
+    "minimum": 1,
+    "maximum": 1
+  },
+  "limitations": [
+    "2025 test is reused for revision assessment; no fresh blind or external test is available.",
+    "Zeros mean no matched report, not verified no flood. Extent sensitivity and ward-date deduplication do not recover unreported events.",
+    "Reanalysis from prior local days does not establish real-time data availability; pooled weather avoids unverified neighbourhood assignments. Two rainfall series only.",
+    "Retrospective 2025 wards; eight boundary discrepancies unresolved. Static 2021 land cover and drainage maps not historical time series.",
+    "GIS features include mapped drain density, terrain relief, priority-flood fill depth, D8 accumulation and TWI proxy, and built-up fraction. These are not calibrated hydraulic capacity, floodwater depth or imperviousness. Cropped DEM limits catchment routing.",
+    "Calibration and uncertainty measure report labels only; block bootstrap assumes 7-day groups, not physical independent events.",
+    "Never used for live alerts. No verified three-hour performance."
+  ],
+  "gis_comparator": "GIS + weather LR",
+  "gis_comparator_distinct_scores_per_day": 12
+}

@@ -1,0 +1,13 @@
+{
+  "files_received": 13,
+  "unique_files": 12,
+  "duplicate_files": 1,
+  "unique_file_hour_rows": 1052064,
+  "all_uploaded_file_hour_rows": 1139736,
+  "missing_values": 0,
+  "continuous_files": 13,
+  "unique_returned_coordinate_pairs": 6,
+  "distinct_precipitation_series": 2,
+  "zone_mapping_status": "Unconfirmed; original requested coordinates are not embedded; all 12 unique files acquired by count, do not assign to named zones without request-to-file mapping.",
+  "model_updated": false
+}

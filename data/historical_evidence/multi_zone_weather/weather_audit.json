@@ -1,0 +1,10 @@
+{
+  "files": 12,
+  "total_rows": 1052064,
+  "unique_files": 11,
+  "unique_grid_coordinates": 5,
+  "missing_precipitation_rows": 1052064,
+  "complete_precipitation_files": 0,
+  "reason": "ERA5-Land-only does not expose precipitation in Open-Meteo; filenames and returned grid coordinates cannot uniquely establish request-to-zone mapping. Do not replace missing rainfall with zero.",
+  "model_updated": false
+}

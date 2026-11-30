@@ -1,0 +1,139 @@
+{
+  "sources": {
+    "wards": {
+      "original_name": "Pasted text(2).txt",
+      "sha256": "2764c0f0976119c5d0cb2f7f4fe2902d9483b326d84198aa64839a884cf19eaa"
+    },
+    "prone": {
+      "original_name": "00fb1229-dcfd-4f59-813f-885e0c629add.kml",
+      "sha256": "b9a2df47c412401b811dacd895cb2abc05603fbbe3a915ce97064521309c8207"
+    },
+    "low": {
+      "original_name": "8e87a2fc-e014-4c6e-81f1-d5cb4db57a46.kml",
+      "sha256": "72e0cea9febaca1e849a14b62f52682c0112ab839675fe443650092e656feab0"
+    },
+    "vulnerable": {
+      "original_name": "6b3c63b0-f461-4e9c-a2c2-006f734c5b41.kml",
+      "sha256": "a10ee4c2b647f61b5a373f3eba2ba9dbf2f8a43cb79dd39853da9b11b8d10e5e"
+    }
+  },
+  "metadata": {
+    "city": "Bengaluru",
+    "source": "gba-369-wards-december-2025.kml",
+    "convertedAt": "2026-01-18T04:15:17.266Z",
+    "featureCount": 369
+  },
+  "ward_count": 369,
+  "corporations": {
+    "West": 112,
+    "North": 72,
+    "East": 50,
+    "Central": 63,
+    "South": 72
+  },
+  "invalid_original": 8,
+  "normalised_geometry_collections": 4,
+  "valid_derived": 369,
+  "repairs": [
+    {
+      "id": "ward_369_final.2",
+      "original_type": "GeometryCollection",
+      "original_valid": true,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.22",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.18",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    },
+    {
+      "id": "ward_369_final.37",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    },
+    {
+      "id": "ward_369_final.72",
+      "original_type": "GeometryCollection",
+      "original_valid": true,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.115",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.144",
+      "original_type": "GeometryCollection",
+      "original_valid": true,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.153",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    },
+    {
+      "id": "ward_369_final.163",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    },
+    {
+      "id": "ward_369_final.171",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    },
+    {
+      "id": "ward_369_final.290",
+      "original_type": "GeometryCollection",
+      "original_valid": true,
+      "derived_type": "MultiPolygon"
+    },
+    {
+      "id": "ward_369_final.326",
+      "original_type": "Polygon",
+      "original_valid": false,
+      "derived_type": "Polygon"
+    }
+  ],
+  "overlap_pairs_gt_0_01_m2": 0,
+  "overlap_pairs_gt_1_m2": 0,
+  "overlap_pairs_gt_100_m2": 0,
+  "largest_overlap_m2": 0,
+  "hotspot_counts": {
+    "flood_prone": {
+      "records": 70,
+      "unique_match": 70,
+      "distinct_coordinates": 70
+    },
+    "low_lying": {
+      "records": 128,
+      "unique_match": 128,
+      "excluded_out_of_region": 1,
+      "distinct_coordinates": 127
+    },
+    "flood_vulnerable": {
+      "records": 200,
+      "unique_match": 198,
+      "outside": 2,
+      "distinct_coordinates": 194
+    }
+  },
+  "distinct_coordinates_across_layers": 391,
+  "sample_centroids_unique_ward": 12,
+  "timed_flood_labels": 0,
+  "independent_boundary_comparison": "not performed",
+  "training_model_changed": false
+}

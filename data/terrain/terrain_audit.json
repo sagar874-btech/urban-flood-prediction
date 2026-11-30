@@ -1,0 +1,37 @@
+{
+  "source_tiles": [
+    {
+      "filename": "N12E077.hgt.gz",
+      "sha256": "9485ba04696bbe2074a0b6cab79d0f12ecca79ad05b19d676ea35056beafd14e",
+      "samples": 12967201,
+      "missing": 0,
+      "min_m": 233,
+      "max_m": 1505
+    },
+    {
+      "filename": "N13E077.hgt.gz",
+      "sha256": "9df6fb12a3a13bee6dfa8d3666869e0e2cca3688ac9005c42654be415689363a",
+      "samples": 12967201,
+      "missing": 0,
+      "min_m": 579,
+      "max_m": 1474
+    }
+  ],
+  "crs": "EPSG:32643",
+  "resolution_m": 30,
+  "raster_width": 1295,
+  "raster_height": 1265,
+  "ward_count": 369,
+  "wards_with_complete_pixel_coverage": 369,
+  "centroid_count": 12,
+  "ward_elevation_range_m": [
+    762.776,
+    972.696
+  ],
+  "ward_slope_range_deg": [
+    0.0,
+    29.612
+  ],
+  "model_updated": false,
+  "note": "Source product is AWS Terrain Tiles HGT; exact underlying DEM version/vertical datum not independently verified. Not surveyed bare-earth elevations."
+}

@@ -1,0 +1,46 @@
+file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:599
+			const error = /* @__PURE__ */ new Error("Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.");
+			                              ^
+
+Error: Cannot find native binding. npm has a bug related to optional dependencies (https://github.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+    at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:599:34
+    at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs:9:49
+    ... 2 lines matching cause stack trace ...
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26) {
+  cause: Error: Cannot find module '@rolldown/binding-wasm32-wasi'
+  Require stack:
+  - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+      at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+      ... 6 lines matching cause stack trace ...
+      at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26) {
+    cause: Error: Cannot find module './rolldown-binding.wasi.cjs'
+    Require stack:
+    - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+        at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+        ... 6 lines matching cause stack trace ...
+        at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26) {
+      cause: Error: Cannot find module '@rolldown/binding-linux-x64-gnu'
+      Require stack:
+      - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+          at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+          ... 6 lines matching cause stack trace ...
+          at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26) {
+        cause: Error: Cannot find module '../rolldown-binding.linux-x64-gnu.node'
+        Require stack:
+        - /mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs
+            at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:487:18
+            at Array.reduce (<anonymous>)
+            at createLoadErrorChain (file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:480:17)
+            at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/binding-BXYS21Tf.mjs:600:18
+            at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/rolldown-runtime-DYf_mQCB.mjs:9:49
+            at file:///mnt/data/dem_work/urban-flood-prediction/frontend/node_modules/rolldown/dist/shared/parse-Bgfg7ZwM.mjs:4:46
+            at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+            at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26) {
+          cause: null
+        }
+      }
+    }
+  }
+}
+
+Node.js v22.16.0

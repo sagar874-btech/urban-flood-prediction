@@ -1,0 +1,213 @@
+{
+  "data_kind": "synthetic",
+  "experimental": true,
+  "learner": "HistGradientBoosting 120 iterations",
+  "notes": "Supplemental fixed-learner experiments, not the active model. Bands are not validated severity. Zone-hours are not independent flood incidents.",
+  "chronological": {
+    "status": "ok",
+    "train_rows": 62568,
+    "validation_rows": 20652,
+    "test_rows": 20964,
+    "metrics": {
+      "n": 20964,
+      "positives": 2327,
+      "prevalence": 0.11099980919671819,
+      "threshold": 0.1935483870967742,
+      "accuracy": 0.9540164090822362,
+      "precision": 0.7470097861544037,
+      "recall": 0.8856897292651482,
+      "f1": 0.8104600865119937,
+      "false_negative_rate": 0.11431027073485174,
+      "false_positive_rate": 0.03745237967484037,
+      "confusion_matrix": {
+        "tn": 17939,
+        "fp": 698,
+        "fn": 266,
+        "tp": 2061
+      },
+      "brier": 0.027071347159003376,
+      "ece": 0.005126086439086355,
+      "roc_auc": 0.964641592237685,
+      "pr_auc": 0.8953497870925599,
+      "average_precision": 0.8953497870925599
+    }
+  },
+  "day_block_intervals": {
+    "recall": [
+      0.8337743043614985,
+      0.9281362986634385
+    ],
+    "precision": [
+      0.6417791525099377,
+      0.8198866851432431
+    ],
+    "replicates": 100,
+    "block": "UTC calendar day"
+  },
+  "false_positive_zone_hours_per_test_calendar_day": 9.561643835616438,
+  "weather_calendar_only_ablation": {
+    "status": "ok",
+    "train_rows": 62568,
+    "validation_rows": 20652,
+    "test_rows": 20964,
+    "metrics": {
+      "n": 20964,
+      "positives": 2327,
+      "prevalence": 0.11099980919671819,
+      "threshold": 0.2777777777777778,
+      "accuracy": 0.9477676016027475,
+      "precision": 0.7134442134442135,
+      "recall": 0.8848302535453374,
+      "f1": 0.7899482064070593,
+      "false_negative_rate": 0.11516974645466266,
+      "false_positive_rate": 0.04437409454311316,
+      "confusion_matrix": {
+        "tn": 17810,
+        "fp": 827,
+        "fn": 268,
+        "tp": 2059
+      },
+      "brier": 0.0308617483686949,
+      "ece": 0.004895310743574921,
+      "roc_auc": 0.9621105729786634,
+      "pr_auc": 0.8731777429401981,
+      "average_precision": 0.8731777429401981
+    }
+  },
+  "spatial_holdout": [
+    {
+      "held_out_zones": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "ok",
+      "train_rows": 41712,
+      "validation_rows": 13768,
+      "test_rows": 6988,
+      "metrics": {
+        "n": 6988,
+        "positives": 902,
+        "prevalence": 0.12907842014882656,
+        "threshold": 0.19444444444444445,
+        "accuracy": 0.9542072123640527,
+        "precision": 0.791,
+        "recall": 0.876940133037694,
+        "f1": 0.8317560462670873,
+        "false_negative_rate": 0.12305986696230599,
+        "false_positive_rate": 0.03434111074597437,
+        "confusion_matrix": {
+          "tn": 5877,
+          "fp": 209,
+          "fn": 111,
+          "tp": 791
+        },
+        "brier": 0.029412401685509886,
+        "ece": 0.007533217712758736,
+        "roc_auc": 0.9627119381984607,
+        "pr_auc": 0.8978716481970059,
+        "average_precision": 0.8978716481970059
+      }
+    },
+    {
+      "held_out_zones": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "ok",
+      "train_rows": 41712,
+      "validation_rows": 13768,
+      "test_rows": 6988,
+      "metrics": {
+        "n": 6988,
+        "positives": 790,
+        "prevalence": 0.11305094447624499,
+        "threshold": 0.25806451612903225,
+        "accuracy": 0.9615054378935318,
+        "precision": 0.8284993694829761,
+        "recall": 0.8316455696202532,
+        "f1": 0.8300694883133292,
+        "false_negative_rate": 0.16835443037974684,
+        "false_positive_rate": 0.021942562116811875,
+        "confusion_matrix": {
+          "tn": 6062,
+          "fp": 136,
+          "fn": 133,
+          "tp": 657
+        },
+        "brier": 0.029672660009528663,
+        "ece": 0.008526609193814429,
+        "roc_auc": 0.9634302204467754,
+        "pr_auc": 0.8852628033689264,
+        "average_precision": 0.8852628033689264
+      }
+    },
+    {
+      "held_out_zones": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "status": "ok",
+      "train_rows": 41712,
+      "validation_rows": 13768,
+      "test_rows": 6988,
+      "metrics": {
+        "n": 6988,
+        "positives": 635,
+        "prevalence": 0.090870062965083,
+        "threshold": 0.21739130434782608,
+        "accuracy": 0.9388952489982828,
+        "precision": 0.6099365750528541,
+        "recall": 0.9086614173228347,
+        "f1": 0.7299177735610373,
+        "false_negative_rate": 0.09133858267716535,
+        "false_positive_rate": 0.05808279552967102,
+        "confusion_matrix": {
+          "tn": 5984,
+          "fp": 369,
+          "fn": 58,
+          "tp": 577
+        },
+        "brier": 0.03442660007608132,
+        "ece": 0.027448475707715858,
+        "roc_auc": 0.9640583963680127,
+        "pr_auc": 0.8271341724911542,
+        "average_precision": 0.8271341724911542
+      }
+    }
+  ],
+  "earlier_temporal_fold": {
+    "status": "ok",
+    "train_rows": 49800,
+    "validation_rows": 16392,
+    "test_rows": 16716,
+    "metrics": {
+      "n": 16716,
+      "positives": 2728,
+      "prevalence": 0.1631969370662838,
+      "threshold": 0.22641509433962265,
+      "accuracy": 0.9396984924623115,
+      "precision": 0.7548903378778897,
+      "recall": 0.9336510263929618,
+      "f1": 0.8348082595870207,
+      "false_negative_rate": 0.06634897360703812,
+      "false_positive_rate": 0.05912210466113812,
+      "confusion_matrix": {
+        "tn": 13161,
+        "fp": 827,
+        "fn": 181,
+        "tp": 2547
+      },
+      "brier": 0.032876936252408694,
+      "ece": 0.018874260532356885,
+      "roc_auc": 0.9659034959374478,
+      "pr_auc": 0.923918838114037,
+      "average_precision": 0.923918838114037
+    }
+  }
+}

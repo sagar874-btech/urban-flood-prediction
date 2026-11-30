@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+  background-image:
+    linear-gradient(rgba(0,229,195,0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,195,0.045) 1px, transparent 1px),
+    radial-gradient(1200px 600px at 70% -10%, rgba(0,229,195,0.10), transparent 60%);
+  background-size: 56px 56px, 56px 56px, 100% 100%;
+  background-attachment: fixed;
+}
+@layer components {
+  .label { @apply font-mono text-[11px] uppercase tracking-[0.14em] text-muted; }
+  .panel { @apply rounded-2xl border border-line bg-card/90; }
+  .panel-hd { @apply flex items-center justify-between border-b border-line px-5 py-3; }
+  .row { @apply grid grid-cols-[120px_1fr] items-start gap-4 border-b border-line px-5 py-3 last:border-b-0; }
+  .pill { @apply inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 font-mono text-[11px] uppercase tracking-[0.12em]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-bg hover:brightness-110; }
+  .btn-ghost { @apply btn border border-line text-ink hover:border-accent hover:text-accent; }
+  .input { @apply w-full rounded-lg border border-line bg-bg2 px-3 py-2 text-ink placeholder:text-muted/60 focus:border-accent focus:outline-none; }
+  .h-display { @apply font-display font-bold uppercase leading-[0.88] tracking-tight; }
+}
+/* Dark-tinted OSM tiles (CSS filter, no extra tile provider needed) */
+.dark-tiles .leaflet-tile-pane { filter: invert(1) hue-rotate(168deg) saturate(0.55) brightness(0.78) contrast(0.95); }
+.leaflet-container { background: #031B1B; font-family: inherit; }
+.leaflet-control-attribution { background: rgba(3,27,27,0.8) !important; color: #A6C5C0 !important; }
+.leaflet-control-attribution a { color: #00E5C3 !important; }
+.leaflet-bar a { background: #092625 !important; color: #E7FFF9 !important; border-color: rgba(0,229,195,0.25) !important; }
+@keyframes pulse-dot { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+.live-dot { animation: pulse-dot 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } html { scroll-behavior: auto; } }

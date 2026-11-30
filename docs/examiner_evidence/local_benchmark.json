@@ -1,0 +1,9 @@
+{
+  "endpoint": "research/reports?page_size=50",
+  "requests": 100,
+  "workers": 4,
+  "median_ms": 32.187746000090556,
+  "p95_ms": 63.3371799995075,
+  "requests_per_second": 111.12568351594742,
+  "scope": "In-process TestClient, disposable SQLite, no network, not production load test"
+}

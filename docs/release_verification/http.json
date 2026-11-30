@@ -1,0 +1,50 @@
+{
+  "base": "http://127.0.0.1:18765",
+  "results": [
+    {
+      "check": "health and inference gate",
+      "status": "PASS"
+    },
+    {
+      "check": "inventory pagination and detail",
+      "status": "PASS"
+    },
+    {
+      "check": "archived day boundaries",
+      "status": "PASS"
+    },
+    {
+      "check": "default mode and unauthenticated access",
+      "status": "PASS"
+    },
+    {
+      "check": "OpenAPI and security headers",
+      "status": "PASS"
+    },
+    {
+      "check": "GIS zone collection",
+      "status": "PASS"
+    },
+    {
+      "check": "research evaluation and provenance",
+      "status": "PASS"
+    },
+    {
+      "check": "120 real HTTP read requests",
+      "status": "PASS"
+    },
+    {
+      "check": "live provider current weather",
+      "status": "BLOCKED",
+      "detail": "HTTP 503"
+    }
+  ],
+  "load": {
+    "requests": 120,
+    "workers": 8,
+    "median_ms": 16.39,
+    "p95_ms": 67.69,
+    "max_ms": 93.94
+  },
+  "scope": "local HTTP only, not a production load test"
+}

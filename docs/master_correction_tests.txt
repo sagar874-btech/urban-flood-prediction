@@ -1,0 +1,19 @@
+Final backend pytest:
+...........................................................              [100%]
+59 passed in 4.83s
+
+Offline TypeScript check: exit 0 (available dependencies, not exact new manifest).
+
+SQLite migration / downgrade / upgrade / seed: exit 0
+0003 (head)
+database initialised
+
+Legacy SQLite adoption: exit 0
+database initialised
+SQLite backup: /tmp/fw-master-legacy-1795759347.backup-20261127060229804831.db
+Legacy columns checked. Types/constraints and PostGIS extensions still require administrator review.
+Migration completed
+
+Model check: exit 0
+{'version': '20261126200822', 'model_name': 'HistGradientBoosting', 'trained_at': '2026-11-26T20:08:22.198685+00:00', 'data_kind': 'synthetic', 'experimental': True, 'target': 'flood/waterlogging event within next 3 hours (binary)', 'threshold': 0.1875}
+Model inference smoke check passed (training medians, not real weather).

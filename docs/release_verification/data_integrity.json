@@ -1,0 +1,106 @@
+{
+  "feature_checks": [
+    {
+      "path": "data/geojson/gba_wards_2025_analysis.geojson",
+      "match": true
+    },
+    {
+      "path": "data/geojson/stormwater_drains.geojson",
+      "match": true
+    },
+    {
+      "path": "data/terrain/elevation_m.tif",
+      "match": true
+    },
+    {
+      "path": "data/landcover/ward_landcover_statistics.csv",
+      "match": true
+    },
+    {
+      "path": "data/historical_evidence/groundsource/city_intersecting_reports.csv",
+      "match": true
+    },
+    {
+      "path": "data/historical_evidence/multi_zone_weather/corrected_weather_file_audit.csv",
+      "match": true
+    },
+    {
+      "path": "data/geojson/ward_research_features.csv",
+      "match": true
+    },
+    {
+      "path": "data/terrain/hydrology/ward_hydrology.csv",
+      "match": true
+    }
+  ],
+  "weather_checks": [
+    {
+      "file": "open-meteo-12.90N77.60E882m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.60E894m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.60E896m (2).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.60E896m (3).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.60E923m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.70E873m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-12.90N77.70E874m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.00N77.60E903m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.00N77.70E884m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.00N77.70E889m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.00N77.70E898m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.00N77.80E887m (1).csv",
+      "checksum_match": true,
+      "rows": 87672
+    },
+    {
+      "file": "open-meteo-13.10N77.60E905m.csv",
+      "checksum_match": true,
+      "rows": 87672
+    }
+  ],
+  "unique_weather_hashes": 12,
+  "rainfall_series": 2,
+  "warning": "Integrity, not authenticity or original request mapping."
+}

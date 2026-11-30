@@ -1,0 +1,166 @@
+INFO:     Started server process [13234]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60828 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13234]
+INFO:     Started server process [13394]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18765 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13394]
+INFO:     Started server process [13497]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51602 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page=2&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports/185d1f70a16a4c58a2068112f012a1f3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/day?day=2025-01-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/day?day=2025-07-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/day?day=2025-12-31 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/day?day=2026-01-01 HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/predictions/latest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/auth/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51610 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/flood-zones HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/evaluation HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/provenance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51686 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51610 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51690 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51632 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51672 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51640 - "GET /api/v1/research/reports?page_size=20 HTTP/1.1" 200 OK
+2026-11-27 09:45:19,196 WARNING app.services.weather_service: weather fetch failed (attempt 1): ConnectError
+2026-11-27 09:45:24,716 WARNING app.services.weather_service: weather fetch failed (attempt 2): ConnectError
+2026-11-27 09:45:25,730 WARNING app.services.weather_service: weather fetch failed (attempt 3): ConnectError
+INFO:     127.0.0.1:51610 - "GET /api/v1/weather/current?lat=12.97&lon=77.59 HTTP/1.1" 503 Service Unavailable
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13497]

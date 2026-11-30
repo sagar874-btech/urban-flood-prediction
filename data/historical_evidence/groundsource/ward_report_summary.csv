@@ -1,0 +1,370 @@
+id,corporation,ward_id,ward_name,report_polygons,distinct_start_dates,distinct_report_interval_dates
+ward_369_final.1,West,25,Vinayaka Layout,262,222,400
+ward_369_final.2,North,2,Aerocity,242,210,389
+ward_369_final.3,North,3,Chowdeshwari ward,217,199,381
+ward_369_final.17,East,15,Ramamurthy Nagara,180,176,349
+ward_369_final.4,North,58,Nagashettyhalli,223,198,372
+ward_369_final.5,North,21,Kogilu,237,208,389
+ward_369_final.6,East,46,Yamalur,313,236,419
+ward_369_final.7,Central,24,Agaram,601,322,549
+ward_369_final.8,North,72,Dasarahalli,208,191,365
+ward_369_final.67,Central,11,Old Baiyappanahalli,254,226,427
+ward_369_final.9,East,16,Kotthur,320,242,430
+ward_369_final.10,North,69,Bagalagunte,197,183,351
+ward_369_final.20,North,34,Subbayanapalya,206,194,370
+ward_369_final.11,North,68,Mallasandra,187,180,347
+ward_369_final.12,North,70,Manjunatha Nagar,193,180,349
+ward_369_final.21,South,2,Kadirenahalli,235,209,396
+ward_369_final.13,North,60,Jalahalli,183,178,345
+ward_369_final.14,East,14,K.R Pura,224,203,380
+ward_369_final.22,West,20,Kengeri Kote ward,293,236,420
+ward_369_final.25,South,39,Gottigere,194,183,358
+ward_369_final.15,South,36,Beguru,250,210,385
+ward_369_final.16,Central,41,V.V Puram,318,236,417
+ward_369_final.129,North,35,Kammanahalli,209,195,370
+ward_369_final.18,South,7,Byrasandra,268,218,404
+ward_369_final.19,South,8,Tilak Nagara,324,240,427
+ward_369_final.23,North,63,J.P PARK,222,199,367
+ward_369_final.24,Central,51,Old Guddadahalli,201,188,356
+ward_369_final.26,East,4,Babusab Palya,258,223,402
+ward_369_final.27,South,4,Banashankari Temple Ward,286,223,413
+ward_369_final.28,North,71,Nele Maheshwaramma Temple Ward,233,199,372
+ward_369_final.48,East,45,Marathahalli,216,197,374
+ward_369_final.29,South,45,Konanakunte,245,208,398
+ward_369_final.30,South,13,Marenahalli South,295,232,415
+ward_369_final.31,South,44,Harinagar,230,204,386
+ward_369_final.32,East,2,Horamavu,301,230,419
+ward_369_final.33,North,50,Dinnur,269,228,411
+ward_369_final.54,East,25,L.B Shastri Nagar,190,178,351
+ward_369_final.34,North,66,Kammagondanahalli,180,176,344
+ward_369_final.35,South,10,Abdul Kalam Nagar,318,242,430
+ward_369_final.130,North,45,Kushal Nagar,190,183,354
+ward_369_final.36,East,11,Krishnanagar,239,213,390
+ward_369_final.37,South,43,Bheereshwara Nagar,229,205,388
+ward_369_final.212,South,3,Yarab nagar,233,206,391
+ward_369_final.38,South,42,RBI Layout,284,223,401
+ward_369_final.39,East,1,K Narayanapura,280,226,418
+ward_369_final.40,East,39,Hagaduru,243,213,388
+ward_369_final.41,Central,13,Krishnaiahnapalya,277,231,424
+ward_369_final.42,South,1,Padmanabhanagara,261,217,402
+ward_369_final.106,South,48,Vasanthapura,213,190,370
+ward_369_final.43,South,6,Gowdanapalya,237,201,390
+ward_369_final.44,Central,63,Okalipuram,209,190,356
+ward_369_final.45,South,5,Kane Muneshwara Ward,212,191,373
+ward_369_final.46,Central,9,Hoysala Nagara Central,292,244,447
+ward_369_final.47,South,52,Talagattapura,203,187,361
+ward_369_final.49,South,50,Sarvabhouma Nagar,226,198,379
+ward_369_final.131,North,25,Govindapura,240,207,385
+ward_369_final.50,Central,53,Rayapuram,184,178,343
+ward_369_final.51,South,40,Anjanapura,279,220,400
+ward_369_final.52,South,59,Vijaya Bank Layout,367,251,446
+ward_369_final.53,North,41,Periyar Nagar,179,176,345
+ward_369_final.55,Central,52,Padarayanapura,184,180,344
+ward_369_final.64,South,46,Yelachenahalli,283,211,402
+ward_369_final.56,North,59,Geddalahalli,222,201,370
+ward_369_final.57,South,51,Subramanyapura,308,236,423
+ward_369_final.58,West,35,Goraguntepalya,226,201,369
+ward_369_final.59,West,28,Kottegepalya,284,227,398
+ward_369_final.60,North,62,Brundavana Nagara,222,197,366
+ward_369_final.61,North,5,Yelahanka Satellite Town,231,203,384
+ward_369_final.62,West,22,Bangarappa Nagara,377,252,432
+ward_369_final.63,South,49,Uttarahalli,242,202,385
+ward_369_final.66,North,64,Yeshwanthpura,215,197,365
+ward_369_final.65,South,37,Yelenahalli,248,204,383
+ward_369_final.68,Central,17,Kaggadasapura,197,186,365
+ward_369_final.71,South,38,Doddakammanahalli,211,188,364
+ward_369_final.72,East,28,Byrathi,246,214,401
+ward_369_final.69,South,41,Kothanur,246,210,390
+ward_369_final.73,East,19,K.S. Nissar Ahmed Ward,255,221,413
+ward_369_final.70,North,57,Bhoopasandra,299,236,423
+ward_369_final.74,South,15,Shakambarinagara,336,242,426
+ward_369_final.75,North,56,Hebbal,257,225,407
+ward_369_final.76,North,52,Vishwanatha Nagenahalli,285,234,418
+ward_369_final.77,Central,4,Sampangirama Nagar,407,255,432
+ward_369_final.83,East,10,Basavanapura,247,214,391
+ward_369_final.78,South,35,Vishwapriya Nagara,231,202,379
+ward_369_final.79,Central,8,Halasuru,219,199,375
+ward_369_final.80,South,33,Naganathapura,216,192,367
+ward_369_final.92,West,49,Aramane Nagara,235,206,376
+ward_369_final.81,Central,12,Kasturi Nagar,241,208,388
+ward_369_final.82,West,79,Nagarbhavi,357,246,430
+ward_369_final.224,East,41,Munnenkolalu,350,252,424
+ward_369_final.84,South,34,Chikkathoguru,265,219,398
+ward_369_final.85,North,6,Doddabettahalli,223,196,369
+ward_369_final.86,North,55,Ganganagar,271,230,412
+ward_369_final.250,East,17,Vijinapura,181,175,348
+ward_369_final.87,Central,49,Kasturbha Nagar,200,186,356
+ward_369_final.94,North,1,Raja Kempegowda ward,219,199,382
+ward_369_final.88,South,11,Jayanagar East,328,246,430
+ward_369_final.89,Central,33,Dharmaraya Swamy Temple Ward,284,222,394
+ward_369_final.90,Central,38,Kanakanapalya,263,219,404
+ward_369_final.91,Central,62,Swatantra Palya Ward,238,202,374
+ward_369_final.93,North,54,Gangenahalli,207,188,361
+ward_369_final.95,South,14,J.P Nagar,405,270,449
+ward_369_final.172,South,9,N.A.L Layout,316,242,427
+ward_369_final.96,South,27,Sri Lakshmi Devi Ward,348,250,434
+ward_369_final.97,North,4,Nyayanga Badavane,233,205,385
+ward_369_final.98,North,65,Abbigere,191,181,355
+ward_369_final.99,South,18,Viswamanava Kuvempu Ward,286,232,406
+ward_369_final.100,East,42,Priyadarshini Ward,239,204,383
+ward_369_final.101,North,67,Shettihalli,198,188,352
+ward_369_final.102,South,21,Chikka Adugodi,318,240,422
+ward_369_final.103,North,7,Attur,208,192,368
+ward_369_final.104,South,19,New Tavarekere,304,235,419
+ward_369_final.105,South,70,Iblur,402,274,477
+ward_369_final.107,North,61,HMT Ward,254,207,376
+ward_369_final.108,North,51,Manorayanapalya,273,231,413
+ward_369_final.116,South,65,Garvebavi Palya,284,230,415
+ward_369_final.109,South,32,Kudlu,234,208,391
+ward_369_final.110,South,25,National Games Village,315,241,423
+ward_369_final.132,North,16,Amruthahalli,218,193,367
+ward_369_final.111,South,22,S.G Palya,315,238,418
+ward_369_final.133,North,32,Banaswadi,283,230,411
+ward_369_final.112,Central,36,Someshwara Nagara,232,200,369
+ward_369_final.117,South,12,Pattabhirama Nagara,310,236,419
+ward_369_final.113,North,49,Jaya Chamarajendra Nagara,218,192,369
+ward_369_final.120,South,71,Agara,280,228,432
+ward_369_final.114,South,23,Lakkasandra,250,209,374
+ward_369_final.115,Central,27,Ambedkarnagar,311,238,429
+ward_369_final.125,North,13,Kodigehalli,214,192,357
+ward_369_final.118,West,33,Lakshmi Devi Nagar,191,184,361
+ward_369_final.126,North,37,Jeevanahalli,194,182,351
+ward_369_final.119,South,31,Kasavanahalli,324,240,444
+ward_369_final.127,North,39,Kaval Byrasandra,197,187,357
+ward_369_final.121,South,17,N.S Palya,272,224,404
+ward_369_final.122,South,55,Puttenahalli,281,222,403
+ward_369_final.123,South,56,Doresanipalya,295,228,406
+ward_369_final.128,North,42,Aruna Asif Ali Ward,190,184,354
+ward_369_final.124,North,53,R.T Nagar,273,232,415
+ward_369_final.134,North,47,Pulakeshi Nagar,217,196,369
+ward_369_final.137,North,15,Byatarayanapura,251,208,385
+ward_369_final.135,South,28,Kormangala East,336,245,431
+ward_369_final.141,North,46,Sagayapuram,215,194,364
+ward_369_final.136,North,24,HBR Layout,314,230,407
+ward_369_final.138,North,48,S.K Garden,273,219,404
+ward_369_final.146,North,14,Rajiv Gandhi Nagar,249,203,374
+ward_369_final.139,North,28,Venkateshpuram,190,182,348
+ward_369_final.140,North,36,Maruthi Seva Nagara,220,197,373
+ward_369_final.142,Central,50,JJR Nagara,198,186,355
+ward_369_final.158,South,64,Hongasandra,264,221,405
+ward_369_final.143,South,66,Singasandra,250,210,387
+ward_369_final.144,South,67,Bandepalya,240,209,403
+ward_369_final.145,North,38,Shampura,217,195,363
+ward_369_final.159,North,22,Nagavara,245,205,373
+ward_369_final.147,North,23,Hennur,323,236,415
+ward_369_final.160,Central,34,D.V Gundappa Ward,338,242,413
+ward_369_final.148,South,26,Ejipura,324,248,434
+ward_369_final.149,North,44,Doddanna Nagar,211,195,369
+ward_369_final.150,North,8,Singapura,208,196,379
+ward_369_final.161,Central,10,Cox Town,228,204,381
+ward_369_final.151,South,72,HSR Layout,533,299,496
+ward_369_final.164,West,65,Manjunath Nagara,259,210,380
+ward_369_final.152,North,10,Vidyaranyapura,218,195,380
+ward_369_final.153,South,61,Kodi Chikkanahalli,426,275,457
+ward_369_final.154,South,60,Bilekahalli,398,270,451
+ward_369_final.155,North,29,Lingarajpura,220,199,373
+ward_369_final.156,North,33,HRBR Layout,215,199,372
+ward_369_final.157,North,30,Kacharakanahalli,253,213,385
+ward_369_final.162,Central,30,Vinayakanagar,328,237,406
+ward_369_final.165,West,66,Sane Guruvana Halli,251,207,379
+ward_369_final.191,South,53,Jaraganahalli,262,212,401
+ward_369_final.163,South,24,A Adugodi,338,243,421
+ward_369_final.166,West,77,Maruthi Mandira Ward,238,210,383
+ward_369_final.167,West,71,Thimmenahalli,315,233,405
+ward_369_final.168,Central,31,Shanthinagar,317,232,406
+ward_369_final.169,South,29,Kormangala West,440,275,471
+ward_369_final.170,South,54,Kengal Hanumanthaiah South,255,210,398
+ward_369_final.171,South,20,Madiwala,366,260,444
+ward_369_final.173,West,48,Mathikere,183,179,350
+ward_369_final.174,South,62,Devarachikkanahalli,303,235,419
+ward_369_final.175,West,34,Peenya,260,215,384
+ward_369_final.177,West,7,Rajagopala Nagara,201,190,370
+ward_369_final.176,North,18,Kempapura,420,278,461
+ward_369_final.178,West,93,Avalahalli,234,205,379
+ward_369_final.183,West,87,K.P Agrahara,252,216,390
+ward_369_final.179,North,43,Varalakshmi Nagar,279,232,419
+ward_369_final.180,West,88,Sangolli Rayanna Ward,179,175,343
+ward_369_final.181,North,20,Sampigehalli,193,186,354
+ward_369_final.192,South,57,Hulimavu,231,200,377
+ward_369_final.182,North,12,Thindlu,271,210,379
+ward_369_final.184,East,21,Uday Nagar,270,231,416
+ward_369_final.185,West,9,Srigandhanagar,180,175,342
+ward_369_final.186,West,102,Hanumanthanagar,241,206,382
+ward_369_final.187,North,19,Thanisandra,303,235,422
+ward_369_final.188,North,17,Jakkur,308,227,401
+ward_369_final.189,West,54,Subedarpalya,222,198,367
+ward_369_final.190,West,3,Nelagadaranahalli,217,198,374
+ward_369_final.193,North,9,Kuvempunagara,216,200,386
+ward_369_final.194,South,47,Chandranagara,216,193,372
+ward_369_final.196,East,5,Hoysala Nagara East,206,198,374
+ward_369_final.265,West,58,Dayanand Nagara,262,217,386
+ward_369_final.195,North,11,Doddabommasandra,234,205,385
+ward_369_final.197,East,8,Anandapura,229,206,386
+ward_369_final.198,West,72,Kaveripura,276,225,398
+ward_369_final.199,South,58,Arakere,257,212,392
+ward_369_final.200,East,47,Bellanduru,293,223,410
+ward_369_final.201,East,20,A Narayanapura,303,244,425
+ward_369_final.202,East,27,Vibhootipura,333,240,431
+ward_369_final.203,East,33,S.M Krishna Ward,308,247,435
+ward_369_final.204,West,29,Chowdeshwari Nagar,197,186,354
+ward_369_final.205,East,49,Shivanasamudra Ward,295,221,405
+ward_369_final.206,East,18,Dooravaninagar,205,188,365
+ward_369_final.208,South,68,Mangammana Palya,211,192,381
+ward_369_final.209,South,16,Sarakki,244,208,391
+ward_369_final.207,East,29,Hoodi,243,212,391
+ward_369_final.210,Central,19,Jeevan Bhimanagar,207,196,365
+ward_369_final.211,West,38,Nandini Layout,187,179,355
+ward_369_final.213,South,69,Hosapalya,267,223,428
+ward_369_final.214,West,57,Kuvempu Ward,251,219,402
+ward_369_final.215,East,23,Sangama Ward,262,223,394
+ward_369_final.216,East,32,Channasandra,245,218,402
+ward_369_final.221,West,81,Nayanda Halli,241,206,381
+ward_369_final.217,West,73,Dr. Vishnuvardhan Ward,253,219,396
+ward_369_final.218,West,107,Dharmagiri Ward,328,241,425
+ward_369_final.219,West,27,Srigandada Kaval,211,197,365
+ward_369_final.222,Central,58,Chickpete,281,221,386
+ward_369_final.220,East,31,Kadugodi,272,229,420
+ward_369_final.223,East,40,Varthur,271,212,387
+ward_369_final.225,West,69,Agrahara Dasarahalli,267,217,390
+ward_369_final.226,East,36,Bharath Aikya Ward,340,252,439
+ward_369_final.227,East,35,Garudachar Palya,304,236,424
+ward_369_final.260,Central,26,Vannarpet,200,189,368
+ward_369_final.228,West,86,Vidyaranyanagara,196,185,356
+ward_369_final.229,East,37,Kundalahalli,309,231,407
+ward_369_final.230,East,34,Kaveri Nagara,289,235,407
+ward_369_final.231,Central,28,Neelasandra,242,206,391
+ward_369_final.232,East,22,Mahadevapura,270,225,412
+ward_369_final.261,Central,55,Bhuvaneshwari Nagar,190,182,350
+ward_369_final.233,East,38,Whitefield,257,215,388
+ward_369_final.234,South,30,Jakkasandra,435,271,474
+ward_369_final.235,East,50,Gunjur,347,234,424
+ward_369_final.236,East,13,Rajarajeshwari Temple ward,233,209,388
+ward_369_final.237,East,43,Dodda Nekkundi,326,243,425
+ward_369_final.238,East,9,Bhattarahalli,231,209,384
+ward_369_final.254,West,4,Parvathi Nagar,205,191,365
+ward_369_final.239,East,26,Jagadish Nagar,208,194,366
+ward_369_final.258,Central,20,Kodihalli,290,239,437
+ward_369_final.240,East,12,Devasandra,234,209,385
+ward_369_final.241,South,63,Bommanahalli,271,222,408
+ward_369_final.242,East,3,Chellakere,284,232,413
+ward_369_final.243,West,26,Mallathahalli,208,194,366
+ward_369_final.244,East,44,Ashwath Nagar,240,208,388
+ward_369_final.245,East,30,Belathur,253,222,408
+ward_369_final.246,East,48,Panathur,420,258,446
+ward_369_final.247,West,41,Nagapura,279,211,385
+ward_369_final.248,East,6,Kalkere,216,202,378
+ward_369_final.259,Central,29,Austin Town,217,199,381
+ward_369_final.249,East,7,K Chennasandra,177,174,343
+ward_369_final.264,Central,1,Ramaswamy Palya,200,184,358
+ward_369_final.251,East,24,Vignananagara,266,218,397
+ward_369_final.252,Central,46,Cheluvadi Palya,205,186,358
+ward_369_final.253,Central,43,Devaraj Urs Ward,220,198,369
+ward_369_final.255,West,15,Byadarahalli,194,185,357
+ward_369_final.256,Central,5,Shivajinagar,267,215,396
+ward_369_final.257,Central,23,Jogpalya,314,248,451
+ward_369_final.262,Central,14,Nagavarapalya,201,190,366
+ward_369_final.263,West,60,Prakash Nagara,242,209,385
+ward_369_final.266,Central,35,Hombegowda Nagara,257,211,384
+ward_369_final.267,Central,7,K Kamaraj Ward,279,225,412
+ward_369_final.268,Central,40,Ashoka Pillar,359,251,425
+ward_369_final.269,Central,37,BHEL Ward,311,239,413
+ward_369_final.270,Central,45,K.R Market,347,233,404
+ward_369_final.271,West,23,Rajarajeshwari Nagara,286,228,410
+ward_369_final.279,Central,6,Bharathi Nagar,230,203,387
+ward_369_final.272,Central,22,Domluru,268,229,432
+ward_369_final.273,Central,60,Seshadripuram,272,216,400
+ward_369_final.274,Central,39,Venkat Reddy Nagara,221,198,367
+ward_369_final.275,Central,25,Ashokanagar,312,240,414
+ward_369_final.287,West,97,Srinivasa Nagara,231,206,381
+ward_369_final.276,West,70,Dr Rajkumar Ward,273,216,390
+ward_369_final.305,West,52,Kodandarampura,247,205,382
+ward_369_final.277,West,14,Herohalli,185,176,343
+ward_369_final.278,West,59,Bandi Reddy Circle Ward,246,214,385
+ward_369_final.310,West,12,Andrahalli,228,202,377
+ward_369_final.280,West,82,Attigupe,256,213,384
+ward_369_final.281,Central,61,Dattatreya Ward,338,237,415
+ward_369_final.282,West,89,Bapuji Nagara,208,188,361
+ward_369_final.283,West,80,Chandra Layout,205,186,357
+ward_369_final.284,West,95,Swamy Vivekananda Ward,271,218,396
+ward_369_final.285,Central,42,Sunkenahalli,373,248,427
+ward_369_final.286,Central,32,SilverJubilee Park Ward,278,224,402
+ward_369_final.288,West,83,Hampi Nagar,302,231,403
+ward_369_final.289,West,63,Rajajinagara,235,206,378
+ward_369_final.290,West,21,Kengeri,292,238,423
+ward_369_final.318,West,5,Rajeshwarinagar,196,185,359
+ward_369_final.291,West,68,Kamakshipalya,221,201,374
+ward_369_final.292,Central,44,Chamarajpet,225,200,372
+ward_369_final.293,Central,15,Indiranagar,276,239,435
+ward_369_final.298,Central,3,Vasanth Nagar,321,233,414
+ward_369_final.294,West,19,Shivanapalya,186,180,349
+ward_369_final.299,West,56,Gayathri Nagara,246,214,403
+ward_369_final.295,West,92,Muneshwara Block,231,204,378
+ward_369_final.296,Central,18,G.M Palya,220,200,376
+ward_369_final.297,West,18,Kengal Hanumanthaiah West,195,187,366
+ward_369_final.300,West,55,Subramanyanagara,248,217,406
+ward_369_final.303,Central,16,New Thippasandra,218,201,377
+ward_369_final.301,West,13,Nada prabhu Kempegowda Nagara,190,180,348
+ward_369_final.304,West,24,Jnana Bharathi Ward,311,237,421
+ward_369_final.302,Central,21,Konena Agrahara,210,190,372
+ward_369_final.306,Central,2,Jayamahal,287,222,402
+ward_369_final.307,Central,59,Nehru Nagar,349,236,407
+ward_369_final.308,West,16,Ullal,207,191,369
+ward_369_final.309,West,64,Shivanagara,251,208,380
+ward_369_final.311,West,90,Krishnadevaraya ward,212,191,365
+ward_369_final.312,North,40,Shakthi Nagar,185,182,351
+ward_369_final.313,West,10,Sunkadakatte,180,175,343
+ward_369_final.314,North,27,K.G.Halli,217,199,373
+ward_369_final.315,West,51,Rajamahal,314,223,404
+ward_369_final.316,West,2,Chokkasandra,233,200,376
+ward_369_final.317,West,31,Freedom Fighter Ward,207,190,367
+ward_369_final.319,North,31,Kalyan Nagar,244,211,385
+ward_369_final.321,West,112,Hosakerehalli,234,205,378
+ward_369_final.320,West,11,Dodda Bidarakallu,237,200,372
+ward_369_final.322,West,32,Laggere,187,180,348
+ward_369_final.323,West,100,Srinagar,227,203,379
+ward_369_final.324,West,74,Pattegar Palya,266,221,394
+ward_369_final.325,North,26,Samadhana Nagar,214,198,373
+ward_369_final.326,West,96,Kathriguppe,249,208,383
+ward_369_final.327,West,17,Nagadevanahalli,196,185,352
+ward_369_final.331,West,99,T.R Shamanna Nagar,237,206,382
+ward_369_final.328,West,103,N.R Colony,283,220,398
+ward_369_final.329,West,104,Thyagarajnagar,281,221,397
+ward_369_final.330,West,105,Yediyuru,328,238,421
+ward_369_final.332,West,101,Kempambudhi Ward,218,198,369
+ward_369_final.333,West,111,Ittamadu,236,207,378
+ward_369_final.351,West,75,Marenahalli West,238,210,388
+ward_369_final.334,West,109,Kamakya Layout,266,218,401
+ward_369_final.335,West,110,Chikkalasandra,228,203,378
+ward_369_final.336,West,106,Devagiri Temple Ward,326,239,422
+ward_369_final.337,West,108,Ganesh Mandira Ward,288,225,404
+ward_369_final.338,West,76,Moodalapalya,261,219,392
+ward_369_final.355,West,53,Malleshwaram,312,238,426
+ward_369_final.339,West,91,Gali Anjaneya Temple Ward,217,191,364
+ward_369_final.340,West,40,Mahalakshmipuram,218,195,373
+ward_369_final.341,West,30,Kempegowda Layout,214,190,368
+ward_369_final.356,West,62,Rama Mandira,251,214,391
+ward_369_final.342,West,43,Kethamaranahalli,309,222,399
+ward_369_final.343,West,1,Nagasandra,235,203,377
+ward_369_final.344,West,45,Shakthi Ganapathi Nagara,200,190,357
+ward_369_final.345,West,78,Anubhava Nagara,261,219,392
+ward_369_final.346,West,94,Deepanjali Nagara,276,219,395
+ward_369_final.347,West,84,Hosahalli,245,213,386
+ward_369_final.348,West,6,Shivapura,205,192,374
+ward_369_final.349,West,42,Raja Mayura Varma Ward,201,186,365
+ward_369_final.350,West,44,Shankar Mutt,213,194,364
+ward_369_final.352,West,36,Nalwadi Krishnaraja Wadiyar Ward,305,227,404
+ward_369_final.353,West,37,Dr. Puneeth Rajkumar Ward,237,205,382
+ward_369_final.354,West,85,Adi Chunchanagiri Ward,252,217,387
+ward_369_final.357,West,67,Basaveshwara Nagara,268,213,381
+ward_369_final.358,West,39,Jai Maruthi Nagar,194,184,360
+ward_369_final.359,West,46,Kamalanagara,189,181,350
+ward_369_final.360,West,47,Vrishabhavathi Nagar,202,187,362
+ward_369_final.361,West,98,Ashoka Nagara,262,217,395
+ward_369_final.362,West,8,Hegganahalli,179,175,343
+ward_369_final.363,West,50,Sadashiva Nagara,325,228,401
+ward_369_final.364,Central,48,Azad Nagar,230,205,374
+ward_369_final.365,Central,56,Gopalpura,320,234,409
+ward_369_final.366,Central,57,Cottonpete,312,227,399
+ward_369_final.367,Central,54,Binnypete,204,187,354
+ward_369_final.368,Central,47,IPD Salappa Ward,191,181,349
+ward_369_final.369,West,61,Da.Ra. Bendre Ward,267,221,397

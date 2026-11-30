@@ -1,0 +1,13 @@
+sample_zone,longitude,latitude,ward_name,ward_id,corporation,match_count,id,report_polygons,distinct_start_dates,distinct_report_interval_dates
+Bellandur,77.6784,12.9304,Yamalur,46,East,1,ward_369_final.6,313,236,419
+Varthur,77.74100000000001,12.9395,Varthur,40,East,1,ward_369_final.223,271,212,387
+Silk Board,77.6228,12.9177,Jakkasandra,30,South,1,ward_369_final.234,435,271,474
+Mahadevapura,77.697,12.9913,Garudachar Palya,35,East,1,ward_369_final.227,304,236,424
+Koramangala,77.6245,12.935199999999998,Kormangala East,28,South,1,ward_369_final.135,336,245,431
+HSR Layout,77.64740000000002,12.9116,Agara,71,South,1,ward_369_final.120,280,228,432
+Marathahalli,77.7011,12.9569,Marathahalli,45,East,1,ward_369_final.48,216,197,374
+Hebbal,77.597,13.0358,Hebbal,56,North,1,ward_369_final.75,257,225,407
+Yelahanka,77.5963,13.100700000000002,Raja Kempegowda ward,1,North,1,ward_369_final.94,219,199,382
+KR Puram,77.696,13.0071,K.R Pura,14,East,1,ward_369_final.14,224,203,380
+Whitefield,77.75,12.9698,Hagaduru,39,East,1,ward_369_final.40,243,213,388
+Jayanagar,77.5938,12.925000000000002,Tilak Nagara,8,South,1,ward_369_final.19,324,240,427

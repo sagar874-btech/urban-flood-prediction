@@ -1,0 +1,31 @@
+# Mode A - Docker.  Usage:  copy .env.example .env  ->  edit secrets  ->  docker compose up --build
+# NOT VERIFIED: authored without a Docker daemon available.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: floodwatch
+      POSTGRES_USER: floodwatch
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U floodwatch -d floodwatch"]
+      interval: 5s
+      retries: 10
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://floodwatch:${POSTGRES_PASSWORD}@db:5432/floodwatch
+      APP_ENV: production
+      DEMO_MODE: "false"
+      SECRET_KEY: ${SECRET_KEY:?set a strong SECRET_KEY in .env}
+      CORS_ORIGINS: http://localhost:8080,http://localhost:5173
+    depends_on: { db: { condition: service_healthy } }
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [uploads:/app/backend/uploads]
+  frontend:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    depends_on: [backend]
+    ports: ["127.0.0.1:8080:80"]
+volumes: { pgdata: {}, uploads: {} }

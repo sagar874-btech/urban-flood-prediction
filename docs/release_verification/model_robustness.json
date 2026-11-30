@@ -1,0 +1,89 @@
+{
+  "scope": "Artificial input perturbations; not external flood validation. Missing inputs must not be silently supplied to any operational predictor.",
+  "results": [
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "dry input",
+      "mean_score": 0.04076569503509927,
+      "mean_absolute_change": 0.005570888264138681,
+      "score_min": 0.035339434183611906,
+      "score_max": 0.058269944707049624,
+      "outside_training_feature_ranges": 0
+    },
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "double rainfall",
+      "mean_score": 0.06734288377906227,
+      "mean_absolute_change": 0.021006300479824307,
+      "score_min": 0.035339434183611906,
+      "score_max": 0.8663478900083372,
+      "outside_training_feature_ranges": 456
+    },
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "fivefold rainfall",
+      "mean_score": 0.1595062450672657,
+      "mean_absolute_change": 0.11316966176802776,
+      "score_min": 0.035339434183611906,
+      "score_max": 0.9334557741236457,
+      "outside_training_feature_ranges": 1692
+    },
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "missing rain_1d",
+      "result": "rejected missing inputs"
+    },
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "missing temp_1d",
+      "result": "rejected missing inputs"
+    },
+    {
+      "model": "historical_report_model.joblib",
+      "scenario": "missing humidity_1d",
+      "result": "rejected missing inputs"
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "dry input",
+      "mean_score": 0.041604586564250444,
+      "mean_absolute_change": 0.005111336621292559,
+      "score_min": 0.03643452216302413,
+      "score_max": 0.06388954422923566,
+      "outside_training_feature_ranges": 0
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "double rainfall",
+      "mean_score": 0.06551796442720853,
+      "mean_absolute_change": 0.018802041241665523,
+      "score_min": 0.03643452216302413,
+      "score_max": 0.8381491345907934,
+      "outside_training_feature_ranges": 456
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "fivefold rainfall",
+      "mean_score": 0.14963914392708702,
+      "mean_absolute_change": 0.102923220741544,
+      "score_min": 0.03643452216302413,
+      "score_max": 0.903693381115399,
+      "outside_training_feature_ranges": 1692
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "missing rain_1d",
+      "result": "rejected missing inputs"
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "missing temp_1d",
+      "result": "rejected missing inputs"
+    },
+    {
+      "model": "gis_comparator.joblib",
+      "scenario": "missing humidity_1d",
+      "result": "rejected missing inputs"
+    }
+  ]
+}

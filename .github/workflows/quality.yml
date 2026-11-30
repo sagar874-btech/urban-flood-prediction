@@ -1,4 +1,3 @@
-
 name: Research prototype quality checks
 
 on: [push, pull_request]

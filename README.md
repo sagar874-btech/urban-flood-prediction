@@ -196,3 +196,69 @@ The project is distributed under the [MIT license](LICENSE). Weather data attrib
 **Repository maintained by [Sagar P](https://github.com/sagar874-btech).** See the research manuscript for research authorship and contributions.
 
 For detailed configuration, troubleshooting and previous release notes, see the [original technical README](docs/README_DETAILED.md).
+---
+## Verified Technical Results
+### Experimental Three-Hour Risk Model
+**Model:** Histogram Gradient Boosting  
+**Data:** Synthetic rainfall and rule-derived event labels  
+**Features:** 18  
+**Evaluation:** Chronological 60/20/20 split with 26-hour gaps
+| Metric | Result |
+|---|---:|
+| Training samples | 188,712 |
+| Validation samples | 62,700 |
+| Test samples | 63,012 |
+| Accuracy (calculated) | 95.15% |
+| Precision | 82.73% |
+| Recall | 92.17% |
+| F1-score | 87.20% |
+| ROC-AUC | 0.9681 |
+| Average precision | 0.9362 |
+| Brier score | 0.03074 |
+The model uses isotonic probability calibration and an
+F2-optimized classification threshold of 0.1875.
+These results demonstrate experimental pipeline performance
+on synthetic data, not validated real-world flood forecasting.
+[Evaluation results](ml/reports/metrics_latest.json)
+### Historical Research Experiment
+A separate retrospective study evaluates date-level flood
+report onset using real-source weak labels.
+| Metric | Result |
+|---|---:|
+| Selected model | Weather Logistic Regression |
+| Evaluation records | 4,380 |
+| ROC-AUC | 0.7139 |
+| Average precision | 0.2235 |
+| Precision | 23.52% |
+| Recall | 35.93% |
+| F1-score | 28.43% |
+The GIS and weather model variants were also evaluated.
+Adding GIS features did not improve average precision over
+the selected weather-only model in the reported 2025 results.
+The 2025 evaluation period was reused during revision.
+Unmatched reports are not verified flood-free observations.
+This research model is not used for live alerts.
+[Research evaluation](ml/historical_reports_v2/evaluation.json)
+### Software Testing and Performance
+| Verification | Recorded result |
+|---|---:|
+| Backend regression tests | 67 passed |
+| Test execution time | 8.75 seconds |
+| HTTP endpoint check groups | 7 successful |
+| Concurrent read requests | 120 successful |
+| Median local API latency | 16.39 ms |
+| P95 local API latency | 67.69 ms |
+| Maximum local API latency | 93.94 ms |
+| Diagnostic stress scenarios | 12 |
+| GIS/research file hash checks | 8 matched |
+These are recorded local verification results, not production
+capacity measurements or safety certifications.
+Full browser testing, external service reliability,
+Docker/PostGIS deployment and independent real-world flood
+forecast validation remain subject to further verification.
+### Reproducible Evidence
+- [Model evaluation](ml/reports/metrics_latest.json)
+- [Historical research results](ml/historical_reports_v2/evaluation.json)
+- [Backend test results](docs/release_verification/backend_tests.txt)
+- [Final verification report](docs/FINAL_VERIFICATION.md)
+- [Model card](docs/model_card.md)
